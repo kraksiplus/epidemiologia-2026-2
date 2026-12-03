@@ -1,0 +1,1559 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigilancia Epidemiológica y Notificación Obligatoria · Epidemiología UBB</title>
+<meta name="description" content="Vigilancia Epidemiológica y Notificación Obligatoria. Guía del Certamen 2 con citas por diapositiva.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' fill='%23ccfbf1' text-anchor='middle'%3EEP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Vigilancia Epidemiológica y Notificación Obligatoria · Epidemiología UBB">
+<meta property="og:description" content="Vigilancia Epidemiológica y Notificación Obligatoria. Guía del Certamen 2 con citas por diapositiva.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#0f766e;
+    --brand-2:#0d9488;
+    --brand-3:#ccfbf1;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#06201f 0%,#0b3b38 55%,#0d9488 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#0f766e;background:#ccfbf1;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#0f766e;
+  --brand-2:#0d9488;
+  --brand-3:#ccfbf1;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Epidemiología y Salud Pública</p>
+    <h1>Vigilancia Epidemiológica y Notificación Obligatoria</h1>
+    <p class="lede">Guía 03 de 03. Ciclo, modalidades, DS N°7/2019, EPIVIGILA, brotes, canal endémico y atributos. 76 citas por diapositiva y 128 filas de tabla.</p>
+    <div class="meta-grid"><div><span>Guía</span><strong>03 de 03</strong></div><div><span>Diapositivas</span><strong>1-65</strong></div><div><span>Citas</span><strong>76</strong></div><div><span>Filas de tabla</span><strong>128</strong></div><div><span>Fuente</span><strong>Vigilancia y ENO, 65 diapositivas</strong></div><div><span>Ramo</span><strong>Epidemiología y Salud Pública · UBB 2026-2</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="#alcance">Empezar por el alcance</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-lo-esencial-en-60-segundos">Lo esencial en 60 segundos</a></li>
+        <li><a href="#alcance">Alcance y método</a></li>
+        <li><a href="#sec-03-1-concepto-las-tres-palabras-clave">1. Concepto: las tres palabras clave</a></li>
+        <li><a href="#sec-04-2-el-ciclo-de-la-vigilancia">2. El ciclo de la vigilancia</a></li>
+        <li><a href="#sec-05-3-objetivos-de-la-vigilancia">3. Objetivos de la vigilancia</a></li>
+        <li><a href="#sec-06-4-breve-historia">4. Breve historia</a></li>
+        <li><a href="#sec-07-5-modalidades-de-vigilancia">5. Modalidades de vigilancia</a></li>
+        <li><a href="#sec-08-6-organizacion-de-la-vigilancia-en-chile">6. Organización de la vigilancia en Chile</a></li>
+        <li><a href="#sec-09-7-marco-normativo">7. Marco normativo</a></li>
+        <li><a href="#sec-10-8-ds-n-7-2019-las-cuatro-categorias-de-notificacion">8. DS N°7/2019: las cuatro categorías de notificación</a></li>
+        <li><a href="#sec-11-9-quien-esta-obligado-a-notificar">9. Quién está obligado a notificar</a></li>
+        <li><a href="#sec-12-10-funciones-del-delegado-de-epidemiologia">10. Funciones del delegado de epidemiología</a></li>
+        <li><a href="#sec-13-11-laboratorio-confidencialidad-y-sanciones-arts-4-a-9">11. Laboratorio, confidencialidad y sanciones (arts. 4 a 9)</a></li>
+        <li><a href="#sec-14-12-epivigila-y-el-formulario-eno">12. EPIVIGILA y el formulario ENO</a></li>
+        <li><a href="#sec-15-13-vigilancia-de-enfermedades-cronicas-no-transmisibles">13. Vigilancia de enfermedades crónicas no transmisibles</a></li>
+        <li><a href="#sec-16-14-brotes-y-canal-endemico">14. Brotes y canal endémico</a></li>
+        <li><a href="#sec-17-15-atributos-para-evaluar-un-sistema-de-vigilancia">15. Atributos para evaluar un sistema de vigilancia</a></li>
+        <li><a href="#sec-18-16-la-vigilancia-en-accion-ejemplos-chilenos">16. La vigilancia en acción: ejemplos chilenos</a></li>
+        <li><a href="#sec-19-17-el-rol-del-medico-y-el-problema-central">17. El rol del médico y el problema central</a></li>
+        <li><a href="#sec-20-18-ejercicio-de-aplicacion-resuelto">18. Ejercicio de aplicación resuelto</a></li>
+        <li><a href="#sec-21-19-sintesis-de-la-clase">19. Síntesis de la clase</a></li>
+        <li><a href="#sec-22-20-conceptos-clave-y-siglas">20. Conceptos clave y siglas</a></li>
+        <li><a href="#sec-23-21-preguntas-probables">21. Preguntas probables</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html" title="Índice C2">Índice C2</a>
+        <a href="02_Diagnostico_Situacion_Salud.html" title="Diagnóstico de la Situación de Salud">02</a>
+        <a href="../repaso/index.html" title="Repaso general">Repaso</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-lo-esencial-en-60-segundos" class="card">
+<div class="section-kicker"><span class="n">★</span> Repaso rápido</div>
+<h2>Lo esencial en 60 segundos</h2>
+<div class="keybox"><span class="box-title">Si solo te llevas estas ideas</span><ul>
+<li>Vigilancia es <strong>información para la acción</strong>: debe ser <strong>sistemática</strong>, <strong>continua</strong> y <strong>útil para decidir</strong>; un dato que no se analiza ni se usa es solo un registro <span class="cite">diapo 5, 7</span>.</li>
+<li>Su ciclo es recolección, análisis, interpretación, difusión y acción, y se cierra con <strong>retroalimentación</strong> a quienes notifican y a la comunidad <span class="cite">diapo 6-7</span>.</li>
+<li><strong>Objetivos:</strong> detectar brotes precozmente, estimar magnitud, describir tendencia, identificar grupos y factores de riesgo, evaluar programas y orientar la planificación <span class="cite">diapo 8-9</span>.</li>
+<li>Modalidades: <strong>pasiva</strong> (el establecimiento notifica) y <strong>activa</strong> (el equipo busca los casos); además centinela, sindrómica, de laboratorio y basada en eventos <span class="cite">diapo 13-16</span>.</li>
+<li>En Chile el flujo es <strong>médico tratante → delegado de epidemiología → SEREMI → MINSAL → OPS/OMS</strong>, todo registrado en <strong>EPIVIGILA</strong> desde 2019 <span class="cite">diapo 17-19</span>.</li>
+<li>El <strong>DS N°7/2019</strong> (vigente desde el 23-04-2020, derogó el DS N°158/2004) define <strong>4 categorías</strong>: notificación inmediata (<strong>25</strong> eventos), dentro de 24 horas (<strong>22</strong>), centinela semanal (<strong>4</strong>) y otros eventos de notificación inmediata (<strong>5</strong>) <span class="cite">diapo 20, 23-24</span>.</li>
+<li>La <strong>subnotificación</strong> es el principal problema de la vigilancia pasiva <span class="cite">diapo 58</span>.</li>
+</ul></div>
+
+</section><section id="alcance" class="card">
+<div class="section-kicker"><span class="n">00</span> Alcance y método</div>
+<h2>Alcance y método</h2>
+<blockquote>
+<p><strong>Fuente:</strong> <code>VIGILANCIA EPIDEMIOLÓGICA Y NOTIFICACIÓN OBLIGATORIA DE ENFERMEDADES 01.12.2026.pdf</code>, 65 diapositivas (clases del lunes 30 de noviembre y martes 1 de diciembre de 2026, Mg. Trinidad Cifuentes Muñoz). <strong>Cubre:</strong> diapositivas 1 a 65: concepto y objetivos, historia, modalidades, organización en Chile, marco normativo, DS N°7/2019 con sus cuatro categorías y listas, delegado de epidemiología, EPIVIGILA, vigilancia de ECNT, brotes, canal endémico, atributos del sistema y el ejercicio de aplicación. <strong>Queda fuera:</strong> el texto completo del DS N°7/2019 y de las normas técnicas por enfermedad (disponibles en epi.minsal.cl), y el detalle de los 33 agentes de vigilancia de laboratorio. <strong>Diapositivas sin texto extraíble:</strong> 4 (mapa conceptual de vigilancia, resuelto por lectura visual en la sección 1) y 50 (canal endémico, resuelto en la sección 14). Las diapositivas 12, 22, 41, 46 y 51 son separadores o preguntas de transición <span class="cite">diapo 12, 22, 41, 46, 51</span>.</p>
+</blockquote>
+
+</section><section id="sec-03-1-concepto-las-tres-palabras-clave" class="card">
+<div class="section-kicker"><span class="n">03</span> diapos 4-5</div>
+<h2>1. Concepto: las tres palabras clave</h2>
+<p>La vigilancia epidemiológica es <strong>sistemática</strong> (métodos, definiciones de caso y plazos estandarizados), <strong>continua</strong> (permanente en el tiempo, permite ver tendencias y cambios) y <strong>para la acción</strong> ("información para la acción": si no lleva a decisiones, no es vigilancia) <span class="cite">diapo 5</span>.</p>
+<p>El mapa conceptual de la clase la define como el proceso que <strong>consiste en</strong> recolección sistemática y continua, análisis e interpretación de datos sobre eventos de salud, y difusión oportuna a quienes deben tomar decisiones, <strong>para</strong> prevenir y controlar enfermedades <span class="cite">diapo 4</span>.</p>
+
+</section><section id="sec-04-2-el-ciclo-de-la-vigilancia" class="card">
+<div class="section-kicker"><span class="n">04</span> diapos 6-7</div>
+<h2>2. El ciclo de la vigilancia</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 2. El ciclo de la vigilancia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Paso</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recolección</td>
+<td>Notificación de casos, laboratorio, registros</td>
+</tr>
+<tr>
+<td>Análisis</td>
+<td>Tiempo, lugar y persona; tasas</td>
+</tr>
+<tr>
+<td>Interpretación</td>
+<td>¿Es más de lo esperado? ¿Por qué?</td>
+</tr>
+<tr>
+<td>Difusión</td>
+<td>Boletines, alertas, informes</td>
+</tr>
+<tr>
+<td>Acción</td>
+<td>Control, prevención, políticas</td>
+</tr>
+</tbody>
+</table></div>
+<p>El ciclo se cierra con la <strong>retroalimentación</strong>: la información vuelve a quienes notifican y a la comunidad, y el ciclo se reinicia <span class="cite">diapo 6-7</span>. La consecuencia práctica es que la vigilancia no termina en el informe: termina en la acción, y sin retroalimentación el notificador pierde el incentivo para seguir notificando <span class="cite">diapo 7</span>.</p>
+
+</section><section id="sec-05-3-objetivos-de-la-vigilancia" class="card">
+<div class="section-kicker"><span class="n">05</span> diapos 8-9</div>
+<h2>3. Objetivos de la vigilancia</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 3. Objetivos de la vigilancia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Objetivo</th>
+<th>Qué busca</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Detectar</td>
+<td>Brotes y epidemias de forma precoz</td>
+</tr>
+<tr>
+<td>Estimar</td>
+<td>La magnitud del problema: incidencia, prevalencia, mortalidad</td>
+</tr>
+<tr>
+<td>Describir</td>
+<td>La historia natural y las tendencias en el tiempo</td>
+</tr>
+<tr>
+<td>Identificar</td>
+<td>Grupos y factores de riesgo</td>
+</tr>
+<tr>
+<td>Evaluar</td>
+<td>Programas e intervenciones (por ejemplo, vacunación)</td>
+</tr>
+<tr>
+<td>Orientar</td>
+<td>La planificación y la asignación de recursos</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los tres primeros son descriptivos y los tres últimos, evaluativos y de gestión <span class="cite">diapo 8-9</span>.</p>
+
+</section><section id="sec-06-4-breve-historia" class="card">
+<div class="section-kicker"><span class="n">06</span> diapos 10-11</div>
+<h2>4. Breve historia</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 4. Breve historia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Época</th>
+<th>Hito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Siglo XVII</td>
+<td>J. Graunt analiza las "tablas de mortalidad" de Londres</td>
+</tr>
+<tr>
+<td>Siglo XIX</td>
+<td>W. Farr sistematiza las estadísticas vitales</td>
+</tr>
+<tr>
+<td>Década de 1950</td>
+<td>A. Langmuir (CDC): vigilancia de enfermedades, no de personas</td>
+</tr>
+<tr>
+<td>2005</td>
+<td>Reglamento Sanitario Internacional (OMS)</td>
+</tr>
+<tr>
+<td>2019-2020</td>
+<td>Chile: DS N°7/2019 y plataforma EPIVIGILA</td>
+</tr>
+</tbody>
+</table></div>
+<p>El giro de Langmuir es conceptual: la vigilancia deja de ser un conteo de muertes y pasa a ser el seguimiento de <strong>eventos de salud</strong> en poblaciones <span class="cite">diapo 10-11</span>.</p>
+
+</section><section id="sec-07-5-modalidades-de-vigilancia" class="card">
+<div class="section-kicker"><span class="n">07</span> diapos 13-16</div>
+<h2>5. Modalidades de vigilancia</h2>
+<h3 id="pasiva-y-activa">Pasiva y activa</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 5. Modalidades de vigilancia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Característica</th>
+<th>Pasiva</th>
+<th>Activa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Quién inicia</td>
+<td>El establecimiento notifica a la autoridad sanitaria</td>
+<td>El equipo de vigilancia busca los casos</td>
+</tr>
+<tr>
+<td>Cómo</td>
+<td>Notificación rutinaria según norma</td>
+<td>Revisión de registros, visitas, llamadas, búsqueda en terreno</td>
+</tr>
+<tr>
+<td>Ventajas</td>
+<td>Simple, barata, amplia cobertura</td>
+<td>Más completa y oportuna</td>
+</tr>
+<tr>
+<td>Desventajas</td>
+<td>Subnotificación y menor oportunidad</td>
+<td>Costosa, requiere personal</td>
+</tr>
+<tr>
+<td>Ejemplo</td>
+<td>Notificación de tuberculosis o sífilis en EPIVIGILA</td>
+<td>Búsqueda activa de casos en un brote de sarampión</td>
+</tr>
+</tbody>
+</table></div>
+<p>La vigilancia pasiva es la base del sistema chileno: se apoya en que el médico notifique. Su punto débil estructural es la subnotificación, no la falta de normas <span class="cite">diapo 13-14</span>.</p>
+<h3 id="otras-cuatro-modalidades">Otras cuatro modalidades</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 5. Modalidades de vigilancia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Modalidad</th>
+<th>Cómo funciona</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Centinela</td>
+<td>Establecimientos seleccionados notifican semanalmente con datos de calidad</td>
+<td>ETI e IRAG en hospitales centinela</td>
+</tr>
+<tr>
+<td>Sindrómica</td>
+<td>Vigila síndromes antes del diagnóstico (fiebre, diarrea, síntomas respiratorios)</td>
+<td>Detección de señales tempranas</td>
+</tr>
+<tr>
+<td>De laboratorio</td>
+<td>Confirma agentes, caracteriza cepas y resistencia</td>
+<td>ISP como referencia nacional en Chile</td>
+</tr>
+<tr>
+<td>Basada en eventos</td>
+<td>Capta señales no estructuradas</td>
+<td>Rumores, medios de comunicación, alertas internacionales</td>
+</tr>
+</tbody>
+</table></div>
+<p>La sindrómica detecta antes porque no espera el diagnóstico etiológico; la centinela gana calidad a cambio de cobertura; la de laboratorio aporta la confirmación; y la basada en eventos capta lo que no llega por los canales formales <span class="cite">diapo 15-16</span>.</p>
+
+</section><section id="sec-08-6-organizacion-de-la-vigilancia-en-chile" class="card">
+<div class="section-kicker"><span class="n">08</span> diapos 17-19</div>
+<h2>6. Organización de la vigilancia en Chile</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 6. Organización de la vigilancia en Chile" tabindex="0"><table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Rol</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Médico tratante</td>
+<td>Sospecha y notifica</td>
+</tr>
+<tr>
+<td>Delegado de epidemiología</td>
+<td>Valida y consolida la información en el establecimiento</td>
+</tr>
+<tr>
+<td>SEREMI de Salud</td>
+<td>Autoridad Sanitaria Regional: investiga y controla</td>
+</tr>
+<tr>
+<td>MINSAL (Depto. de Epidemiología)</td>
+<td>Análisis nacional</td>
+</tr>
+<tr>
+<td>OPS/OMS</td>
+<td>Reglamento Sanitario Internacional</td>
+</tr>
+</tbody>
+</table></div>
+<p>En paralelo, el <strong>laboratorio clínico</strong> informa los resultados de ENO al delegado y envía cepas semanalmente al <strong>ISP</strong>, laboratorio nacional de referencia para confirmación, caracterización y resistencia. Toda la red registra en <strong>EPIVIGILA</strong>, plataforma electrónica de notificación de ENO del MINSAL, en uso desde 2019 <span class="cite">diapo 17-19</span>.</p>
+
+</section><section id="sec-09-7-marco-normativo" class="card">
+<div class="section-kicker"><span class="n">09</span> diapos 20-21</div>
+<h2>7. Marco normativo</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 7. Marco normativo" tabindex="0"><table>
+<thead>
+<tr>
+<th>Norma</th>
+<th>Qué regula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Código Sanitario (DFL 725/1967)</td>
+<td>Facultades de la autoridad sanitaria ante enfermedades transmisibles (Libro I, Título II) y sanciones (Libro X)</td>
+</tr>
+<tr>
+<td>DS N°7/2019 (MINSAL)</td>
+<td>Reglamento de notificación de enfermedades transmisibles de declaración obligatoria y su vigilancia; vigente desde el 23-04-2020, derogó el DS N°158/2004</td>
+</tr>
+<tr>
+<td>Reglamento Sanitario Internacional (2005)</td>
+<td>Compromisos de detección y notificación de eventos de importancia internacional (Decreto N°230/2008, RREE)</td>
+</tr>
+<tr>
+<td>Leyes N°19.628 y N°20.584</td>
+<td>Protección de datos personales y derechos del paciente: confidencialidad de la información notificada</td>
+</tr>
+<tr>
+<td>Normas técnicas y circulares MINSAL</td>
+<td>Definiciones de caso, formularios y flujos por enfermedad (epi.minsal.cl)</td>
+</tr>
+</tbody>
+</table></div>
+<p>La distinción práctica: el Código Sanitario da la facultad y la sanción; el DS N°7/2019 da la lista, el plazo y el formulario; las normas técnicas dan la definición de caso <span class="cite">diapo 20-21</span>.</p>
+
+</section><section id="sec-10-8-ds-n-7-2019-las-cuatro-categorias-de-notificacion" class="card">
+<div class="section-kicker"><span class="n">10</span> diapos 23-31</div>
+<h2>8. DS N°7/2019: las cuatro categorías de notificación</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 8. DS N°7/2019: las cuatro categorías de notificación" tabindex="0"><table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Plazo</th>
+<th>N° de eventos del art. 1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Notificación inmediata</td>
+<td>Ante la sospecha clínica, por la vía más expedita</td>
+<td>25</td>
+</tr>
+<tr>
+<td>Dentro de 24 horas</td>
+<td>Desde la confirmación o clasificación final</td>
+<td>22</td>
+</tr>
+<tr>
+<td>Centinela</td>
+<td>Semanal, solo establecimientos centinela</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Otros eventos inmediatos</td>
+<td>Inmediata</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<p>La diferencia entre las dos primeras es el <strong>momento</strong>: la inmediata se dispara con la sospecha, sin esperar el resultado; la de 24 horas se cuenta desde la confirmación o clasificación final del diagnóstico <span class="cite">diapo 23-24</span>.</p>
+<h3 id="notificación-inmediata-25-eventos-ante-la-sospecha">Notificación inmediata (25 eventos, ante la sospecha)</h3>
+<p>Se avisa de inmediato a la SEREMI y, dentro de 24 horas, se completa la notificación en EPIVIGILA <span class="cite">diapo 25-26</span>.</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 8. DS N°7/2019: las cuatro categorías de notificación" tabindex="0"><table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Eventos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zoonosis y vectoriales</td>
+<td>Carbunco (ántrax), Chagas agudo, Chikungunya, Dengue, Fiebre amarilla, Hantavirus, Leptospirosis, Malaria, Peste, Rabia, Triquinosis, Virus del Nilo Occidental, Zika</td>
+</tr>
+<tr>
+<td>Entéricas y ambientales</td>
+<td>Botulismo, Cólera</td>
+</tr>
+<tr>
+<td>Inmunoprevenibles y respiratorias</td>
+<td>Difteria, Haemophilus influenzae invasora, IRAG inusitada, Meningitis bacterianas, Neisseria meningitidis invasora, Parálisis flácida aguda (poliomielitis), Rubéola, Sarampión, Síndrome de rubéola congénita</td>
+</tr>
+<tr>
+<td>Hemorrágicas virales</td>
+<td>Ébola, Marburg, Lassa</td>
+</tr>
+</tbody>
+</table></div>
+<p>En el conteo oficial, las fiebres hemorrágicas virales (Ébola, Marburg y Lassa) son <strong>un solo evento</strong>, y las hepatitis A, B, C y E de la lista de 24 horas también cuentan como uno <span class="cite">diapo 25-28</span>.</p>
+<h3 id="dentro-de-24-horas-22-eventos-desde-la-confirmación">Dentro de 24 horas (22 eventos, desde la confirmación)</h3>
+<p>El plazo corre desde la confirmación o clasificación final del diagnóstico <span class="cite">diapo 27-28</span>.</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 8. DS N°7/2019: las cuatro categorías de notificación" tabindex="0"><table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Eventos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bacterianas y micobacterias</td>
+<td>Brucelosis, Coqueluche (tos ferina), Fiebre Q, Lepra (Hansen), Listeriosis, Psitacosis, Rickettsiosis, Sífilis, Tétanos, Tuberculosis</td>
+</tr>
+<tr>
+<td>Parasitarias y micóticas</td>
+<td>Cisticercosis, Hidatidosis, Leishmaniasis</td>
+</tr>
+<tr>
+<td>Virales</td>
+<td>Chagas crónico, Creutzfeldt-Jakob, Hepatitis virales A, B, C y E, Parotiditis (paperas), VIH</td>
+</tr>
+<tr>
+<td>Otras</td>
+<td>Fiebre tifoidea y paratifoidea, Infección gonocócica, Síndrome hemolítico urémico, Streptococcus pneumoniae invasora</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="centinela-semanal-solo-establecimientos-definidos-por-la-seremi">Centinela (semanal, solo establecimientos definidos por la SEREMI)</h3>
+<p>Cuatro eventos <span class="cite">diapo 29</span>:</p>
+<ul>
+<li>Diarrea aguda en menores de 5 años.</li>
+<li>Influenza y otras infecciones respiratorias agudas virales.</li>
+<li>Virus papiloma humano.</li>
+<li>Varicela.</li>
+</ul>
+<h3 id="otros-eventos-de-notificación-inmediata-5">Otros eventos de notificación inmediata (5)</h3>
+<ul>
+<li>Brotes de cualquier etiología transmisible, incluidos ETA e IAAS <span class="cite">diapo 30</span>.</li>
+<li>Enfermedad o brote de causa desconocida de presunto origen infeccioso <span class="cite">diapo 30</span>.</li>
+<li>Muertes por presunta causa infecciosa no identificada <span class="cite">diapo 30</span>.</li>
+<li>Sospecha de contaminación de fármacos o insumos clínicos <span class="cite">diapo 31</span>.</li>
+<li>Sospecha de enfermedades erradicadas o en vías de erradicación (viruela, poliomielitis) <span class="cite">diapo 31</span>.</li>
+</ul>
+
+</section><section id="sec-11-9-quien-esta-obligado-a-notificar" class="card">
+<div class="section-kicker"><span class="n">11</span> diapo 32</div>
+<h2>9. Quién está obligado a notificar</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 9. Quién está obligado a notificar" tabindex="0"><table>
+<thead>
+<tr>
+<th>Actor</th>
+<th>Obligación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Médico cirujano</td>
+<td>Todo médico que atiende a un paciente con una ENO debe notificar</td>
+</tr>
+<tr>
+<td>Director del establecimiento</td>
+<td>Vela por la notificación y nombra al delegado de epidemiología</td>
+</tr>
+<tr>
+<td>Laboratorios clínicos</td>
+<td>Comunican los resultados de las ENO (art. 5)</td>
+</tr>
+</tbody>
+</table></div>
+<p>La obligación es <strong>personal del médico</strong> y no se delega en el establecimiento: el director garantiza el sistema, pero quien notifica es quien atiende <span class="cite">diapo 32</span>.</p>
+
+</section><section id="sec-12-10-funciones-del-delegado-de-epidemiologia" class="card">
+<div class="section-kicker"><span class="n">12</span> diapos 33-34</div>
+<h2>10. Funciones del delegado de epidemiología</h2>
+<p>Ocho funciones <span class="cite">diapo 33-34</span>:</p>
+<ul>
+<li>Integrar y validar la información epidemiológica del establecimiento.</li>
+<li>Supervisar la calidad de los datos de todas las unidades.</li>
+<li>Velar por la notificación oportuna a la SEREMI.</li>
+<li>Iniciar la investigación y el bloqueo: visitas, contactos, muestras, quimioprofilaxis.</li>
+<li>Colaborar en la investigación y el control de brotes.</li>
+<li>Apoyar el funcionamiento como centro centinela.</li>
+<li>Detectar excesos de morbilidad o mortalidad y avisar de inmediato.</li>
+<li>Difundir boletines, alertas y normativas al equipo.</li>
+</ul>
+<p>El delegado es el <strong>filtro de calidad</strong> entre el médico y la SEREMI: no reemplaza la notificación médica, la valida y la consolida <span class="cite">diapo 33</span>.</p>
+
+</section><section id="sec-13-11-laboratorio-confidencialidad-y-sanciones-arts-4-a-9" class="card">
+<div class="section-kicker"><span class="n">13</span> diapos 35-36</div>
+<h2>11. Laboratorio, confidencialidad y sanciones (arts. 4 a 9)</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 11. Laboratorio, confidencialidad y sanciones (arts. 4 a 9)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Artículo</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Art. 4</td>
+<td>Formulario de notificación definido por la norma técnica: electrónico (EPIVIGILA) o, en su defecto, en papel</td>
+</tr>
+<tr>
+<td>Art. 5</td>
+<td>Vigilancia de laboratorio: 33 agentes; cepas enviadas semanalmente al ISP para caracterización y estudio de susceptibilidad</td>
+</tr>
+<tr>
+<td>Arts. 6-7</td>
+<td>Muestras ambientales y enfoque Una Salud: agua, alimentos y fármacos en brotes; laboratorios animales y ambientales informan en 24 horas</td>
+</tr>
+<tr>
+<td>Art. 8</td>
+<td>Confidencialidad: datos protegidos por las leyes N°19.628 y N°20.584</td>
+</tr>
+<tr>
+<td>Art. 9</td>
+<td>Sanciones: el incumplimiento se sanciona según el Libro X del Código Sanitario</td>
+</tr>
+</tbody>
+</table></div>
+<p>El detalle de cada artículo está en las diapositivas 35 y 36 <span class="cite">diapo 35-36</span>.</p>
+
+</section><section id="sec-14-12-epivigila-y-el-formulario-eno" class="card">
+<div class="section-kicker"><span class="n">14</span> diapos 37-40</div>
+<h2>12. EPIVIGILA y el formulario ENO</h2>
+<p>El flujo de notificación tiene cinco pasos <span class="cite">diapo 37</span>:</p>
+<ol type="1">
+<li>Se sospecha o confirma una ENO.</li>
+<li>Se ingresa el formulario en EPIVIGILA.</li>
+<li>El delegado valida.</li>
+<li>La SEREMI investiga y actúa.</li>
+<li>El MINSAL consolida y publica.</li>
+</ol>
+<p>El <strong>formulario ENO</strong> registra identificación del caso, datos clínicos, fecha de inicio de síntomas, antecedentes de exposición, exámenes y clasificación (sospechoso, probable o confirmado) <span class="cite">diapo 40</span>. Las listas pueden ampliarse por alerta sanitaria, como ocurrió con COVID-19, mediante decretos o circulares; por eso, antes de notificar, hay que revisar epi.minsal.cl <span class="cite">diapo 40</span>.</p>
+
+</section><section id="sec-15-13-vigilancia-de-enfermedades-cronicas-no-transmisibles" class="card">
+<div class="section-kicker"><span class="n">15</span> diapos 42-45</div>
+<h2>13. Vigilancia de enfermedades crónicas no transmisibles</h2>
+<p>Las ECNT también se vigilan, con otra lógica. Las cifras de población adulta chilena de la ENS 2016-2017 son <span class="cite">diapo 42</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 13. Vigilancia de enfermedades crónicas no transmisibles" tabindex="0"><table>
+<thead>
+<tr>
+<th>Condición</th>
+<th>Prevalencia o frecuencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sospecha de hipertensión arterial</td>
+<td>27,6%</td>
+</tr>
+<tr>
+<td>Sospecha de diabetes mellitus</td>
+<td>12,3%</td>
+</tr>
+<tr>
+<td>Obesidad</td>
+<td>31,2%</td>
+</tr>
+<tr>
+<td>Sedentarismo</td>
+<td>86,7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las fuentes para vigilarlas son cuatro <span class="cite">diapo 43</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 13. Vigilancia de enfermedades crónicas no transmisibles" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fuente</th>
+<th>Aporte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Encuestas poblacionales</td>
+<td>ENS y ENCAVI: factores de riesgo</td>
+</tr>
+<tr>
+<td>Estadísticas vitales</td>
+<td>DEIS: mortalidad por causa</td>
+</tr>
+<tr>
+<td>Registros</td>
+<td>Cáncer (Ley 21.258) y egresos hospitalarios</td>
+</tr>
+<tr>
+<td>Programas y GES</td>
+<td>Población bajo control (PSCV)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="dos-lógicas-de-vigilancia">Dos lógicas de vigilancia</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 13. Vigilancia de enfermedades crónicas no transmisibles" tabindex="0"><table>
+<thead>
+<tr>
+<th>Característica</th>
+<th>Transmisibles</th>
+<th>Crónicas (ECNT)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unidad vigilada</td>
+<td>Casos individuales y brotes</td>
+<td>Factores de riesgo, prevalencia y mortalidad</td>
+</tr>
+<tr>
+<td>Fuente principal</td>
+<td>Notificación obligatoria (EPIVIGILA) y laboratorio</td>
+<td>Encuestas (ENS), estadísticas vitales y registros</td>
+</tr>
+<tr>
+<td>Oportunidad requerida</td>
+<td>Inmediata a 24 horas</td>
+<td>Años (series temporales)</td>
+</tr>
+<tr>
+<td>Acción típica</td>
+<td>Bloqueo, aislamiento, vacunación de contactos</td>
+<td>Políticas, programas y regulación (por ejemplo, etiquetado)</td>
+</tr>
+<tr>
+<td>Base legal</td>
+<td>DS N°7/2019 y Código Sanitario</td>
+<td>Leyes y programas (por ejemplo, Ley 21.258, GES)</td>
+</tr>
+</tbody>
+</table></div>
+<p>La diferencia de fondo es la <strong>escala temporal</strong>: en una enfermedad transmisible la acción se mide en horas porque el contagio es inmediato; en una crónica se mide en años porque lo que cambia es la exposición poblacional <span class="cite">diapo 44-45</span>.</p>
+
+</section><section id="sec-16-14-brotes-y-canal-endemico" class="card">
+<div class="section-kicker"><span class="n">16</span> diapos 47-50</div>
+<h2>14. Brotes y canal endémico</h2>
+<h3 id="definición">Definición</h3>
+<p>Un <strong>brote</strong> es la presencia de dos o más casos relacionados epidemiológicamente; en sarampión o poliomielitis, <strong>un solo caso basta</strong> <span class="cite">diapo 47</span>. La regla operativa que acompaña la definición: <strong>las medidas de control no esperan al final de la investigación</strong> <span class="cite">diapo 47</span>.</p>
+<h3 id="los-siete-pasos-de-la-investigación">Los siete pasos de la investigación</h3>
+<ol type="1">
+<li>Confirmar que existe el brote <span class="cite">diapo 48</span>.</li>
+<li>Verificar el diagnóstico <span class="cite">diapo 48</span>.</li>
+<li>Definir caso y buscar casos <span class="cite">diapo 48</span>.</li>
+<li>Describir tiempo, lugar y persona mediante la curva epidémica <span class="cite">diapo 48</span>.</li>
+<li>Plantear y probar hipótesis <span class="cite">diapo 49</span>.</li>
+<li>Aplicar medidas de control y prevención <span class="cite">diapo 49</span>.</li>
+<li>Comunicar los hallazgos <span class="cite">diapo 49</span>.</li>
+</ol>
+<h3 id="canal-endémico">Canal endémico</h3>
+<p>El canal endémico responde a la pregunta "¿más casos de lo esperado?" comparando los casos del año actual con la distribución histórica por semana epidemiológica <span class="cite">diapo 50</span>. Se construye con cuartiles y define cuatro zonas:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 14. Brotes y canal endémico" tabindex="0"><table>
+<thead>
+<tr>
+<th>Zona</th>
+<th>Rango</th>
+<th>Lectura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Éxito o bajo</td>
+<td>Bajo el cuartil 1</td>
+<td>Menos casos de lo habitual</td>
+</tr>
+<tr>
+<td>Seguridad</td>
+<td>Entre el cuartil 1 y la mediana</td>
+<td>Comportamiento esperado</td>
+</tr>
+<tr>
+<td>Alarma</td>
+<td>Entre la mediana y el cuartil 3</td>
+<td>Aumento que exige vigilancia</td>
+</tr>
+<tr>
+<td>Epidemia</td>
+<td>Sobre el cuartil 3</td>
+<td>Más casos de lo esperado: brote o epidemia</td>
+</tr>
+</tbody>
+</table></div>
+<p>La línea de casos del año actual es la que se ubica en una de las cuatro zonas; la decisión se toma por la zona, no por el número absoluto <span class="cite">diapo 50</span>.</p>
+
+</section><section id="sec-17-15-atributos-para-evaluar-un-sistema-de-vigilancia" class="card">
+<div class="section-kicker"><span class="n">17</span> diapos 52-54</div>
+<h2>15. Atributos para evaluar un sistema de vigilancia</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 15. Atributos para evaluar un sistema de vigilancia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Atributo</th>
+<th>Pregunta que responde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensibilidad</td>
+<td>¿Detecta los casos reales?</td>
+</tr>
+<tr>
+<td>Valor predictivo positivo</td>
+<td>¿Los notificados son casos reales?</td>
+</tr>
+<tr>
+<td>Oportunidad</td>
+<td>¿La información llega a tiempo para actuar?</td>
+</tr>
+<tr>
+<td>Representatividad</td>
+<td>¿Refleja a la población y su distribución?</td>
+</tr>
+<tr>
+<td>Calidad de los datos</td>
+<td>¿Están completos y son válidos?</td>
+</tr>
+<tr>
+<td>Simplicidad</td>
+<td>¿Es fácil de operar?</td>
+</tr>
+<tr>
+<td>Flexibilidad</td>
+<td>¿Se adapta a nuevos eventos, como COVID-19?</td>
+</tr>
+<tr>
+<td>Aceptabilidad</td>
+<td>¿Los equipos están dispuestos a participar?</td>
+</tr>
+<tr>
+<td>Estabilidad</td>
+<td>¿Funciona de forma confiable y continua?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sensibilidad y valor predictivo positivo son complementarios: un sistema puede detectar todos los casos y a la vez notificar muchos falsos positivos. La evaluación se hace con los nueve atributos en conjunto, no con uno solo <span class="cite">diapo 52-54</span>.</p>
+
+</section><section id="sec-18-16-la-vigilancia-en-accion-ejemplos-chilenos" class="card">
+<div class="section-kicker"><span class="n">18</span> diapos 55-56</div>
+<h2>16. La vigilancia en acción: ejemplos chilenos</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 16. La vigilancia en acción: ejemplos chilenos" tabindex="0"><table>
+<thead>
+<tr>
+<th>Evento</th>
+<th>Qué se hizo</th>
+<th>Atributo clave</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COVID-19 (2020)</td>
+<td>Alerta sanitaria, notificación masiva en EPIVIGILA, búsqueda activa y trazabilidad de contactos</td>
+<td>Flexibilidad y oportunidad</td>
+</tr>
+<tr>
+<td>Sarampión</td>
+<td>Enfermedad en eliminación: un caso sospechoso activa notificación inmediata, bloqueo y vacunación de contactos</td>
+<td>Sensibilidad</td>
+</tr>
+<tr>
+<td>Hantavirus</td>
+<td>Zoonosis de alta letalidad: notificación ante sospecha y estudio ambiental con enfoque Una Salud</td>
+<td>Oportunidad</td>
+</tr>
+<tr>
+<td>Influenza e IRAG</td>
+<td>Vigilancia centinela de ETI e IRAG que orienta la campaña de vacunación y la gestión de camas en invierno</td>
+<td>Representatividad</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cada ejemplo ilustra un atributo distinto: no hay un sistema "mejor" en abstracto, sino sistemas que priorizan atributos según el evento <span class="cite">diapo 55-56</span>.</p>
+
+</section><section id="sec-19-17-el-rol-del-medico-y-el-problema-central" class="card">
+<div class="section-kicker"><span class="n">19</span> diapos 57-58</div>
+<h2>17. El rol del médico y el problema central</h2>
+<p>El rol del médico en la vigilancia tiene cinco pasos <span class="cite">diapo 57</span>:</p>
+<ol type="1">
+<li><strong>Sospechar:</strong> conocer las definiciones de caso.</li>
+<li><strong>Notificar:</strong> en el plazo correcto, en EPIVIGILA.</li>
+<li><strong>Tomar muestras:</strong> y coordinar con el laboratorio.</li>
+<li><strong>Controlar:</strong> aislamiento, profilaxis, educación.</li>
+<li><strong>Comunicar:</strong> al delegado y a la familia.</li>
+</ol>
+<p>El principal problema es la <strong>subnotificación</strong>: un caso que no se notifica no existe para el sistema. Es el defecto estructural de la vigilancia pasiva, porque depende de que cada médico reconozca y registre el caso <span class="cite">diapo 58</span>.</p>
+
+</section><section id="sec-20-18-ejercicio-de-aplicacion-resuelto" class="card">
+<div class="section-kicker"><span class="n">20</span> diapos 59-62</div>
+<h2>18. Ejercicio de aplicación resuelto</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 18. Ejercicio de aplicación resuelto" tabindex="0"><table>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Presentación</th>
+<th>Sospecha</th>
+<th>Categoría DS N°7</th>
+<th>Plazo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Niña de 7 años con fiebre, exantema maculopapular, tos y conjuntivitis, sin antecedente de vacunación</td>
+<td>Sarampión</td>
+<td>Notificación inmediata</td>
+<td>Ante la sospecha</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Hombre de 45 años con tuberculosis pulmonar confirmada por baciloscopía positiva</td>
+<td>Tuberculosis</td>
+<td>Dentro de 24 horas</td>
+<td>24 horas desde la confirmación</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Doce asistentes a un matrimonio con vómitos y diarrea seis horas después de la cena</td>
+<td>Brote de ETA</td>
+<td>Otros eventos (brote)</td>
+<td>Inmediata</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Niño de 3 años con diarrea aguda atendido en un CESFAM que no es centro centinela</td>
+<td>Diarrea aguda en menor de 5 años</td>
+<td>Centinela</td>
+<td>No se notifica de forma individual, salvo brote</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Trabajador forestal de la zona sur con fiebre, mialgias y dificultad respiratoria progresiva</td>
+<td>Hantavirus</td>
+<td>Notificación inmediata</td>
+<td>Ante la sospecha</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los casos A y E se notifican sin esperar confirmación porque son eventos de notificación inmediata; el B espera la confirmación porque es de 24 horas; el C es un brote y activa la vía inmediata de "otros eventos"; y el D solo se notifica si el establecimiento es centinela o si se transforma en brote <span class="cite">diapo 59-62</span>.</p>
+
+</section><section id="sec-21-19-sintesis-de-la-clase" class="card">
+<div class="section-kicker"><span class="n">21</span> diapos 63-64</div>
+<h2>19. Síntesis de la clase</h2>
+<p>La vigilancia es información para la acción: sistemática, continua y oportuna <span class="cite">diapo 63</span>. Existen modalidades pasiva, activa, centinela, sindrómica, de laboratorio y basada en eventos; el DS N°7/2019 define cuatro categorías: inmediata, 24 horas, centinela y otros eventos <span class="cite">diapo 63</span>. El médico notifica, el delegado de epidemiología valida y coordina con la SEREMI, todo en EPIVIGILA; y las ECNT se vigilan con encuestas, registros y estadísticas vitales, con la evaluación del sistema por sus atributos <span class="cite">diapo 64</span>.</p>
+
+</section><section id="sec-22-20-conceptos-clave-y-siglas" class="card">
+<div class="section-kicker"><span class="n">22</span> diapos 1-65</div>
+<h2>20. Conceptos clave y siglas</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 20. Conceptos clave y siglas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sigla o término</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ENO</td>
+<td>Enfermedad de Notificación Obligatoria</td>
+</tr>
+<tr>
+<td>DS N°7/2019</td>
+<td>Reglamento sobre notificación de enfermedades transmisibles de declaración obligatoria y su vigilancia</td>
+</tr>
+<tr>
+<td>EPIVIGILA</td>
+<td>Plataforma electrónica de notificación de ENO del MINSAL (desde 2019)</td>
+</tr>
+<tr>
+<td>ISP</td>
+<td>Instituto de Salud Pública, laboratorio nacional de referencia</td>
+</tr>
+<tr>
+<td>SEREMI</td>
+<td>Secretaría Regional Ministerial de Salud, Autoridad Sanitaria Regional</td>
+</tr>
+<tr>
+<td>DEIS</td>
+<td>Departamento de Estadísticas e Información de Salud</td>
+</tr>
+<tr>
+<td>ECNT</td>
+<td>Enfermedades Crónicas No Transmisibles</td>
+</tr>
+<tr>
+<td>ENS</td>
+<td>Encuesta Nacional de Salud</td>
+</tr>
+<tr>
+<td>ENCAVI</td>
+<td>Encuesta Nacional de Calidad de Vida y Salud</td>
+</tr>
+<tr>
+<td>PSCV</td>
+<td>Programa de Salud Cardiovascular (población bajo control)</td>
+</tr>
+<tr>
+<td>ETI</td>
+<td>Enfermedad Tipo Influenza</td>
+</tr>
+<tr>
+<td>IRAG</td>
+<td>Infección Respiratoria Aguda Grave</td>
+</tr>
+<tr>
+<td>ETA</td>
+<td>Enfermedad Transmitida por Alimentos</td>
+</tr>
+<tr>
+<td>IAAS</td>
+<td>Infección Asociada a la Atención de Salud</td>
+</tr>
+<tr>
+<td>RSI</td>
+<td>Reglamento Sanitario Internacional (2005)</td>
+</tr>
+<tr>
+<td>Una Salud</td>
+<td>Enfoque que integra salud humana, animal y ambiental</td>
+</tr>
+<tr>
+<td>Canal endémico</td>
+<td>Comparación de los casos actuales con la distribución histórica por semana epidemiológica</td>
+</tr>
+<tr>
+<td>Subnotificación</td>
+<td>Casos que ocurren pero no se registran en el sistema</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las siglas se definen según su uso en las diapositivas citadas en esta parte <span class="cite">diapo 1-65</span>.</p>
+
+</section><section id="sec-23-21-preguntas-probables" class="card">
+<div class="section-kicker"><span class="n">?</span> Autoevaluación</div>
+<h2>21. Preguntas probables</h2>
+<ol class="exam-list">
+<li><strong>¿Cuáles son las tres palabras clave de la vigilancia?</strong> Sistemática, continua y para la acción <span class="cite">diapo 5</span>.</li>
+<li><strong>¿Cuál es el ciclo de la vigilancia y cómo se cierra?</strong> Recolección, análisis, interpretación, difusión y acción; se cierra con retroalimentación a quienes notifican y a la comunidad <span class="cite">diapo 6-7</span>.</li>
+<li><strong>Enumere los seis objetivos de la vigilancia.</strong> Detectar brotes precozmente, estimar magnitud, describir tendencias, identificar grupos y factores de riesgo, evaluar programas y orientar la planificación <span class="cite">diapo 8-9</span>.</li>
+<li><strong>¿Qué diferencia la vigilancia pasiva de la activa?</strong> En la pasiva el establecimiento notifica; en la activa el equipo de vigilancia busca los casos. La activa es más completa y oportuna, pero más costosa <span class="cite">diapo 13-14</span>.</li>
+<li><strong>¿Qué es la vigilancia centinela y qué eventos vigila en Chile?</strong> Notificación semanal de establecimientos seleccionados: diarrea aguda en menores de 5 años, influenza y otras IRA virales, VPH y varicela <span class="cite">diapo 15, 29</span>.</li>
+<li><strong>Ordene el flujo de notificación en Chile.</strong> Médico tratante, delegado de epidemiología, SEREMI de Salud, MINSAL y OPS/OMS <span class="cite">diapo 17-18</span>.</li>
+<li><strong>¿Qué norma rige la notificación obligatoria y desde cuándo?</strong> El DS N°7/2019, vigente desde el 23-04-2020; derogó el DS N°158/2004 <span class="cite">diapo 20</span>.</li>
+<li><strong>¿Cuáles son las cuatro categorías del DS N°7/2019 y cuántos eventos tiene cada una?</strong> Inmediata (25), dentro de 24 horas (22), centinela (4) y otros eventos inmediatos (5) <span class="cite">diapo 23-24</span>.</li>
+<li><strong>¿Cuándo se notifica una enfermedad de notificación inmediata?</strong> Ante la sospecha clínica, por la vía más expedita; luego se completa en EPIVIGILA dentro de 24 horas <span class="cite">diapo 23, 25</span>.</li>
+<li><strong>¿Quiénes están obligados a notificar?</strong> Todo médico que atiende a un paciente con una ENO, el director del establecimiento (que vela por la notificación y nombra al delegado) y los laboratorios clínicos <span class="cite">diapo 32</span>.</li>
+<li><strong>¿Cuáles son las funciones del delegado de epidemiología?</strong> Integrar y validar la información, supervisar calidad, velar por la notificación oportuna, iniciar investigación y bloqueo, colaborar en brotes, apoyar la función centinela, detectar excesos de morbilidad o mortalidad y difundir normativa <span class="cite">diapo 33-34</span>.</li>
+<li><strong>¿Qué es un brote y cuándo basta un solo caso?</strong> Dos o más casos relacionados epidemiológicamente; en sarampión y poliomielitis basta un caso <span class="cite">diapo 47</span>.</li>
+<li><strong>Enumere los siete pasos de la investigación de brote.</strong> Confirmar el brote, verificar el diagnóstico, definir caso y buscar casos, describir tiempo-lugar-persona, plantear y probar hipótesis, aplicar control y prevención, y comunicar hallazgos <span class="cite">diapo 48-49</span>.</li>
+<li><strong>¿Qué es el canal endémico y qué zonas define?</strong> Comparación con la distribución histórica por semana epidemiológica; define zonas de éxito, seguridad, alarma y epidemia según los cuartiles 1, la mediana y el cuartil 3 <span class="cite">diapo 50</span>.</li>
+<li><strong>Nombre los nueve atributos de un sistema de vigilancia.</strong> Sensibilidad, valor predictivo positivo, oportunidad, representatividad, calidad de los datos, simplicidad, flexibilidad, aceptabilidad y estabilidad <span class="cite">diapo 52-54</span>.</li>
+<li><strong>¿Cuál es el principal problema de la vigilancia pasiva y por qué?</strong> La subnotificación: un caso no notificado no existe para el sistema, y la notificación depende de cada médico <span class="cite">diapo 58</span>.</li>
+<li><strong>¿Cómo se vigilan las ECNT y qué las diferencia de las transmisibles?</strong> Con encuestas, estadísticas vitales, registros y programas; se vigilan factores de riesgo y tendencias a lo largo de años, no casos individuales en horas <span class="cite">diapo 43-45</span>.</li>
+<li><strong>Caso: niño con diarrea aguda en un CESFAM no centinela, ¿se notifica?</strong> No de forma individual: la diarrea aguda en menores de 5 años es evento centinela; solo se notifica si el establecimiento es centinela o si constituye brote <span class="cite">diapo 29, 62</span>.</li>
+</ol>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Epidemiología y Salud Pública · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en las tres clases del Certamen 2 (143 diapositivas) y en el DS N°7/2019. No se distribuyen los PDF originales.</p>
+  <p><a href="index.html">Índice del Certamen 2</a> &nbsp;·&nbsp; <a href="../index.html">Portada</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>

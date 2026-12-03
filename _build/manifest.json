@@ -1,0 +1,40 @@
+{
+  "pages": [
+    {
+      "id": "c2-01",
+      "num": 1,
+      "of": 3,
+      "title": "Promoción de la Salud y Participación Comunitaria",
+      "file": "c2/01_Promocion_Salud.html",
+      "source": "01_promocion.md",
+      "diapos": "1-53",
+      "short": "Promoción de la Salud, 53 diapositivas",
+      "lede": "Alma-Ata, Ottawa, las tres metodologías, los cuatro espacios y las buenas prácticas.",
+      "topics": ["Alma-Ata y Ottawa", "tres metodologías", "cuatro espacios", "buenas prácticas"]
+    },
+    {
+      "id": "c2-02",
+      "num": 2,
+      "of": 3,
+      "title": "Diagnóstico de la Situación de Salud",
+      "file": "c2/02_Diagnostico_Situacion_Salud.html",
+      "source": "02_diagnostico.md",
+      "diapos": "1-25",
+      "short": "Diagnóstico de Salud, 25 diapositivas",
+      "lede": "Componentes, fuentes, las cuatro etapas y el caso aplicado de Ñuble.",
+      "topics": ["seis componentes", "cuatro etapas", "diagnóstico participativo", "caso Ñuble"]
+    },
+    {
+      "id": "c2-03",
+      "num": 3,
+      "of": 3,
+      "title": "Vigilancia Epidemiológica y Notificación Obligatoria",
+      "file": "c2/03_Vigilancia_Epidemiologica.html",
+      "source": "03_vigilancia.md",
+      "diapos": "1-65",
+      "short": "Vigilancia y ENO, 65 diapositivas",
+      "lede": "Ciclo, modalidades, DS N°7/2019, EPIVIGILA, brotes, canal endémico y atributos.",
+      "topics": ["DS N°7/2019", "categorías y plazos", "EPIVIGILA", "brotes y canal endémico"]
+    }
+  ]
+}

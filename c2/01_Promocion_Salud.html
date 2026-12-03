@@ -1,0 +1,1218 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promoción de la Salud y Participación Comunitaria · Epidemiología UBB</title>
+<meta name="description" content="Promoción de la Salud y Participación Comunitaria. Guía del Certamen 2 con citas por diapositiva.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' fill='%23ccfbf1' text-anchor='middle'%3EEP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Promoción de la Salud y Participación Comunitaria · Epidemiología UBB">
+<meta property="og:description" content="Promoción de la Salud y Participación Comunitaria. Guía del Certamen 2 con citas por diapositiva.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#0f766e;
+    --brand-2:#0d9488;
+    --brand-3:#ccfbf1;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#06201f 0%,#0b3b38 55%,#0d9488 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#0f766e;background:#ccfbf1;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#0f766e;
+  --brand-2:#0d9488;
+  --brand-3:#ccfbf1;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Epidemiología y Salud Pública</p>
+    <h1>Promoción de la Salud y Participación Comunitaria</h1>
+    <p class="lede">Guía 01 de 03. Alma-Ata, Ottawa, las tres metodologías, los cuatro espacios y las buenas prácticas. 79 citas por diapositiva y 74 filas de tabla.</p>
+    <div class="meta-grid"><div><span>Guía</span><strong>01 de 03</strong></div><div><span>Diapositivas</span><strong>1-53</strong></div><div><span>Citas</span><strong>79</strong></div><div><span>Filas de tabla</span><strong>74</strong></div><div><span>Fuente</span><strong>Promoción de la Salud, 53 diapositivas</strong></div><div><span>Ramo</span><strong>Epidemiología y Salud Pública · UBB 2026-2</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="#alcance">Empezar por el alcance</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-lo-esencial-en-60-segundos">Lo esencial en 60 segundos</a></li>
+        <li><a href="#alcance">Alcance y método</a></li>
+        <li><a href="#sec-03-1-origen-del-movimiento-de-alma-ata-a-ottawa">1. Origen del movimiento: de Alma-Ata a Ottawa</a></li>
+        <li><a href="#sec-04-2-las-conferencias-mundiales-y-sus-aportes">2. Las conferencias mundiales y sus aportes</a></li>
+        <li><a href="#sec-05-3-la-promocion-de-la-salud-en-chile">3. La Promoción de la Salud en Chile</a></li>
+        <li><a href="#sec-06-4-que-es-la-promocion-de-la-salud-tres-definiciones">4. Qué es la Promoción de la Salud: tres definiciones</a></li>
+        <li><a href="#sec-07-5-la-ps-como-funcion-esencial-de-salud-publica-n-9">5. La PS como Función Esencial de Salud Pública N° 9</a></li>
+        <li><a href="#sec-08-6-metodologias-las-tres-estrategias-de-la-ps">6. Metodologías: las tres estrategias de la PS</a></li>
+        <li><a href="#sec-09-7-los-enfoques-transversales">7. Los enfoques transversales</a></li>
+        <li><a href="#sec-10-8-el-marco-operativo-donde-que-y-como">8. El marco operativo: dónde, qué y cómo</a></li>
+        <li><a href="#sec-11-9-los-cuatro-espacios-para-promover-la-salud">9. Los cuatro espacios para promover la salud</a></li>
+        <li><a href="#sec-12-10-entornos-saludables-y-modelo-socioecologico">10. Entornos saludables y modelo socioecológico</a></li>
+        <li><a href="#sec-13-11-buenas-practicas-en-promocion-de-la-salud">11. Buenas prácticas en Promoción de la Salud</a></li>
+        <li><a href="#sec-14-12-sintesis-de-la-clase">12. Síntesis de la clase</a></li>
+        <li><a href="#sec-15-13-conceptos-clave-y-siglas">13. Conceptos clave y siglas</a></li>
+        <li><a href="#sec-16-14-preguntas-probables">14. Preguntas probables</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html" title="Índice C2">Índice C2</a>
+        <a href="02_Diagnostico_Situacion_Salud.html" title="Diagnóstico de la Situación de Salud">02</a>
+        <a href="../repaso/index.html" title="Repaso general">Repaso</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-lo-esencial-en-60-segundos" class="card">
+<div class="section-kicker"><span class="n">★</span> Repaso rápido</div>
+<h2>Lo esencial en 60 segundos</h2>
+<div class="keybox"><span class="box-title">Si solo te llevas estas ideas</span><ul>
+<li>La Promoción de la Salud (PS) nace con la <strong>Declaración de Alma-Ata (1978)</strong>, que llama a "Salud para Todos" con enfoque comunitario e intersectorial, y se consolida con la <strong>Carta de Ottawa (1986)</strong>, que la define y fija <strong>5 líneas de acción</strong> <span class="cite">diapo 4-6</span>.</li>
+<li>Ottawa define la PS como el "proceso que proporciona a las poblaciones los medios necesarios para ejercer un mayor control sobre su propia salud y así mejorarla" <span class="cite">diapo 10</span>.</li>
+<li>La PS es la <strong>FESP N° 9</strong>: crea habilidades y capacidades en las personas para aumentar su control sobre los determinantes sociales, y suma el empoderamiento comunitario al fortalecimiento individual <span class="cite">diapo 11</span>.</li>
+<li>Tiene <strong>3 estrategias metodológicas</strong> complementarias: abogacía y políticas públicas saludables, educación y comunicación para la salud, y participación comunitaria con empoderamiento <span class="cite">diapo 16</span>.</li>
+<li>Se cruza con <strong>5 enfoques transversales</strong>: desarrollo humano, derechos en salud, equidad en salud, equidad de género e interculturalidad <span class="cite">diapo 17</span>.</li>
+<li>En Chile se organiza en <strong>4 espacios</strong>: EEPS (educacional), IESPS (educación superior), LTPS (trabajo) y PCPS/MCCS (municipio y comunidad) <span class="cite">diapo 19</span>.</li>
+<li>Las <strong>buenas prácticas</strong> son experiencias con resultados valiosos que se sostienen en el tiempo; se formulan en 5 pasos: identificar el problema, definir objetivos, diseñar la estrategia, implementar, evaluar y sistematizar <span class="cite">diapo 47-50</span>.</li>
+</ul></div>
+
+</section><section id="alcance" class="card">
+<div class="section-kicker"><span class="n">00</span> Alcance y método</div>
+<h2>Alcance y método</h2>
+<blockquote>
+<p><strong>Fuente:</strong> <code>Promoción de la Salud y Participación Comunitaria 19.10.2026.pdf</code>, 53 diapositivas (clase del lunes 19 de octubre de 2026, Mg. Trinidad Cifuentes Muñoz). <strong>Cubre:</strong> diapositivas 1 a 53, es decir, historia de la PS, definiciones, metodologías, enfoques transversales, los 4 espacios, entornos saludables y buenas prácticas. <strong>Queda fuera:</strong> el detalle de los programas internacionales de la OPS/OMS posteriores a 2019, las Guías Alimentarias para Chile (GABAs) y el detalle normativo de cada ordenanza municipal, que la clase solo menciona como ejemplo. <strong>Diapositivas sin texto extraíble:</strong> 12, 14, 15, 20, 21, 22, 42 y 43. Se resolvieron por lectura visual; su contenido aparece citado en las secciones 8 y 10.</p>
+</blockquote>
+<p>Cada afirmación lleva la diapositiva de origen. Las diapositivas 3, 9, 13, 18 y 46 son separadores de sección sin contenido evaluable <span class="cite">diapo 3, 9, 13, 18, 46</span>.</p>
+
+</section><section id="sec-03-1-origen-del-movimiento-de-alma-ata-a-ottawa" class="card">
+<div class="section-kicker"><span class="n">03</span> diapos 4-10</div>
+<h2>1. Origen del movimiento: de Alma-Ata a Ottawa</h2>
+<h3 id="alma-ata-1978">Alma-Ata, 1978</h3>
+<p>La <strong>Declaración de Alma-Ata</strong> (Conferencia Internacional de Atención Primaria de Salud, Kazajistán, 1978) fue el primer llamado global a "Salud para Todos" y estableció las bases de la promoción de la salud <span class="cite">diapo 4-5</span>. Su contexto fue triple <span class="cite">diapo 4</span>:</p>
+<ul>
+<li>Enfermedades crónicas en aumento.</li>
+<li>Crisis del modelo biomédico centrado en la enfermedad.</li>
+<li>Reconocimiento del papel de los determinantes sociales en la salud de la población.</li>
+</ul>
+<p>La conferencia, organizada con apoyo de la OMS, fijó la meta de "salud para todos al año 2000" para enfrentar las profundas inequidades económicas y sociales de la época <span class="cite">diapo 5</span>.</p>
+<h3 id="carta-de-ottawa-1986">Carta de Ottawa, 1986</h3>
+<p>La <strong>Primera Conferencia Mundial de Promoción de la Salud</strong> (Ottawa, Canadá, 1986) es el hito fundacional de la PS moderna: establece que la salud se construye donde las personas viven, trabajan y se desarrollan <span class="cite">diapo 6</span>. Define la PS como "proceso que proporciona a las poblaciones los medios necesarios para ejercer un mayor control sobre su propia salud y así mejorarla" <span class="cite">diapo 6, 10</span> y fija <strong>5 líneas de acción</strong> <span class="cite">diapo 6</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 1. Origen del movimiento: de Alma-Ata a Ottawa" tabindex="0"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Línea de acción</th>
+<th>Qué implica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Políticas públicas saludables</td>
+<td>Que la salud esté en la agenda de todos los sectores</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Entornos saludables</td>
+<td>Proteger el ambiente físico y social</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Participación comunitaria</td>
+<td>Que la comunidad decida sobre su salud</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Desarrollo de habilidades</td>
+<td>Capacitar a las personas</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Reorientación de los servicios</td>
+<td>Servicios orientados a promover, no solo a curar</td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-04-2-las-conferencias-mundiales-y-sus-aportes" class="card">
+<div class="section-kicker"><span class="n">04</span> diapo 7</div>
+<h2>2. Las conferencias mundiales y sus aportes</h2>
+<p>Las conferencias posteriores precisaron el contenido de cada línea de Ottawa. La clase sintetiza seis hitos <span class="cite">diapo 7</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 2. Las conferencias mundiales y sus aportes" tabindex="0"><table>
+<thead>
+<tr>
+<th>Año y ciudad</th>
+<th>Aporte central</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1988, Adelaide</td>
+<td>Políticas públicas saludables: los gobiernos son responsables de las consecuencias en salud de sus políticas</td>
+</tr>
+<tr>
+<td>1991, Sundsvall</td>
+<td>Ambientes favorables a la salud: el entorno físico, socioeconómico y político debe apoyar la salud</td>
+</tr>
+<tr>
+<td>1997, Jakarta</td>
+<td>Primera conferencia en un país en desarrollo; 5 prioridades: responsabilidad social, inversión, alianzas, empoderamiento e infraestructura</td>
+</tr>
+<tr>
+<td>2000, México</td>
+<td>La PS como estrategia fundamental en la agenda política y de desarrollo de los países</td>
+</tr>
+<tr>
+<td>2009, Nairobi</td>
+<td>Estrategias para subsanar deficiencias en salud y desarrollo a través de la PS</td>
+</tr>
+<tr>
+<td>2013, Helsinki</td>
+<td>"Salud en Todas las Políticas": la salud está determinada por factores externos al ámbito sanitario</td>
+</tr>
+</tbody>
+</table></div>
+<p>La progresión es clara: de las políticas públicas (Adelaide) al entorno (Sundsvall), de la responsabilidad social y las alianzas (Jakarta) a la institucionalización en la agenda de desarrollo (México, Nairobi) y, finalmente, al reconocimiento de que la salud se decide fuera del sector salud (Helsinki) <span class="cite">diapo 7</span>.</p>
+
+</section><section id="sec-05-3-la-promocion-de-la-salud-en-chile" class="card">
+<div class="section-kicker"><span class="n">05</span> diapos 8-12</div>
+<h2>3. La Promoción de la Salud en Chile</h2>
+<p>La clase ordena seis hitos nacionales <span class="cite">diapo 8</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 3. La Promoción de la Salud en Chile" tabindex="0"><table>
+<thead>
+<tr>
+<th>Año</th>
+<th>Hito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1990</td>
+<td>Restauración democrática: punto de partida del desarrollo de la PS en Chile</td>
+</tr>
+<tr>
+<td>1998</td>
+<td>Planes de Promoción de Salud</td>
+</tr>
+<tr>
+<td>1999</td>
+<td>Estrategia EEPS (Escuelas Promotoras de Salud)</td>
+</tr>
+<tr>
+<td>2005</td>
+<td>Incorporación del enfoque de Determinantes Sociales de la Salud (DSS)</td>
+</tr>
+<tr>
+<td>2007</td>
+<td>Programa de PS y Determinantes Sociales</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>Estrategia Nacional de Promoción de la Salud</td>
+</tr>
+</tbody>
+</table></div>
+<p>El objetivo del MINSAL es "contribuir al desarrollo de políticas públicas que construyan oportunidades para que las personas, familias y comunidades accedan a entornos y estilos de vida saludables" <span class="cite">diapo 8</span>. El programa chileno define sus desafíos estratégicos como la creación e impulso de políticas públicas saludables e intersectoriales que generen entornos de apoyo para una vida saludable <span class="cite">diapo 12</span>.</p>
+
+</section><section id="sec-06-4-que-es-la-promocion-de-la-salud-tres-definiciones" class="card">
+<div class="section-kicker"><span class="n">06</span> diapo 10</div>
+<h2>4. Qué es la Promoción de la Salud: tres definiciones</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 4. Qué es la Promoción de la Salud: tres definiciones" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fuente</th>
+<th>Definición</th>
+<th>Énfasis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OMS</td>
+<td>"Proceso político y social global que comprende acciones encaminadas a fortalecer habilidades de los individuos y a modificar condiciones sociales, ambientales y económicas para mejorar la salud pública e individual"</td>
+<td>Proceso político y social, con dos frentes: habilidades y condiciones</td>
+</tr>
+<tr>
+<td>Carta de Ottawa (1986)</td>
+<td>"Proceso que proporciona a las poblaciones los medios necesarios para ejercer un mayor control sobre su propia salud y así mejorarla"</td>
+<td>Control sobre la propia salud</td>
+</tr>
+<tr>
+<td>MINSAL Chile</td>
+<td>"Proceso mediante el cual se crean capacidades para que los individuos y comunidades ejerzan un mayor control sobre los determinantes de la salud y de este modo puedan mejorarla"</td>
+<td>Control sobre los determinantes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las tres comparten la estructura de <strong>proceso</strong> (no una intervención puntual), el objetivo de <strong>aumentar el control</strong> y la doble escala <strong>individual y colectiva</strong> <span class="cite">diapo 10</span>.</p>
+
+</section><section id="sec-07-5-la-ps-como-funcion-esencial-de-salud-publica-n-9" class="card">
+<div class="section-kicker"><span class="n">07</span> diapo 11</div>
+<h2>5. La PS como Función Esencial de Salud Pública N° 9</h2>
+<p>La PS es una de las <strong>11 FESP</strong> definidas por la OMS y corresponde a la <strong>FESP N° 9</strong> <span class="cite">diapo 11</span>. Apunta a crear habilidades y capacidades en las personas para incrementar su control sobre los determinantes sociales de la salud y, en consecuencia, mejorarla <span class="cite">diapo 11</span>. El punto fino: <strong>complementa el fortalecimiento de habilidades individuales con el empoderamiento comunitario</strong>, es decir, no se queda en la educación individual <span class="cite">diapo 11</span>.</p>
+
+</section><section id="sec-08-6-metodologias-las-tres-estrategias-de-la-ps" class="card">
+<div class="section-kicker"><span class="n">08</span> diapos 16-52</div>
+<h2>6. Metodologías: las tres estrategias de la PS</h2>
+<p>No son alternativas excluyentes: la clase las presenta como estrategias complementarias e intersectoriales <span class="cite">diapo 16, 52</span>.</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 6. Metodologías: las tres estrategias de la PS" tabindex="0"><table>
+<thead>
+<tr>
+<th>Estrategia</th>
+<th>Qué hace</th>
+<th>Instrumentos que menciona</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Abogacía y políticas públicas saludables</td>
+<td>Incide en tomadores de decisiones para que adopten políticas y leyes favorables a la salud</td>
+<td>Generación de evidencia, diálogo intersectorial, movilización ciudadana</td>
+</tr>
+<tr>
+<td>Educación y comunicación para la salud</td>
+<td>Entrega información, desarrolla habilidades y modifica conductas</td>
+<td>Comunicación social, marketing social, tecnologías, campañas</td>
+</tr>
+<tr>
+<td>Participación comunitaria y empoderamiento</td>
+<td>Fortalece capacidades de individuos y comunidades para controlar los factores que determinan su salud</td>
+<td>Organización social, incidencia política desde las bases</td>
+</tr>
+</tbody>
+</table></div>
+<p>La educación busca una <strong>toma de decisiones informada</strong>, no solo transmitir datos; la participación busca que la comunidad controle los factores, no solo que opine <span class="cite">diapo 16</span>.</p>
+
+</section><section id="sec-09-7-los-enfoques-transversales" class="card">
+<div class="section-kicker"><span class="n">09</span> diapo 17</div>
+<h2>7. Los enfoques transversales</h2>
+<p>Cinco enfoques deben atravesar todas las estrategias y todos los espacios: <strong>desarrollo humano, derechos en salud, equidad en salud, equidad de género e interculturalidad</strong> <span class="cite">diapo 17</span>.</p>
+<p>No son una metodología separada, sino una forma de análisis que debe cruzar el trabajo. Implican reconocer que la salud es desigual y que para promoverla hay que reducir brechas estructurales de poder, género, cultura y acceso <span class="cite">diapo 17</span>. Es decir, la equidad no es un espacio ni una estrategia: es un lente que se aplica en todas <span class="cite">diapo 17</span>.</p>
+
+</section><section id="sec-10-8-el-marco-operativo-donde-que-y-como" class="card">
+<div class="section-kicker"><span class="n">10</span> diapos 14-15</div>
+<h2>8. El marco operativo: dónde, qué y cómo</h2>
+<p>La clase resume el programa en un esquema de tres preguntas <span class="cite">diapo 14-15</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 8. El marco operativo: dónde, qué y cómo" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pregunta</th>
+<th>Respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>¿Dónde?</td>
+<td>Establecimientos de educación, lugares de trabajo, comunas, barrios y comunidades, organizaciones sociales</td>
+</tr>
+<tr>
+<td>¿Qué?</td>
+<td>Ámbitos de impacto: estilos de vida saludable, ambiente sano y seguro, salud de los trabajadores, otras áreas de impacto</td>
+</tr>
+<tr>
+<td>¿Cómo?</td>
+<td>Promoción basada en determinantes: género, pertenencia cultural, territorialidad (urbano/rural), participación, pobreza y vulnerabilidad</td>
+</tr>
+</tbody>
+</table></div>
+<p>El esquema remata con la idea de una PS transversal a los sectores, no una campaña sanitaria aislada <span class="cite">diapo 14-15</span>.</p>
+
+</section><section id="sec-11-9-los-cuatro-espacios-para-promover-la-salud" class="card">
+<div class="section-kicker"><span class="n">11</span> diapos 19-44</div>
+<h2>9. Los cuatro espacios para promover la salud</h2>
+<p>Los desafíos estratégicos de la PS se asocian a la creación de políticas públicas saludables e intersectoriales que generen entornos de apoyo para que las personas y comunidades desarrollen una vida saludable <span class="cite">diapo 19</span>. Sobre esa base, la clase define cuatro espacios de acción <span class="cite">diapo 19</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 9. Los cuatro espacios para promover la salud" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sigla</th>
+<th>Espacio</th>
+<th>Definición y objetivo</th>
+<th>Respaldo que requiere</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EEPS</td>
+<td>Establecimientos Educacionales Promotores de Salud</td>
+<td>La comunidad educativa desarrolla conocimientos, habilidades, destrezas, actitudes y responsabilidades sobre el cuidado de la salud personal, familiar y comunitario, favoreciendo factores protectores y atenuando factores de riesgo</td>
+<td>Toda la comunidad educativa; actividades curriculares y extracurriculares</td>
+</tr>
+<tr>
+<td>IESPS</td>
+<td>Instituciones de Educación Superior Promotoras de Salud</td>
+<td>Se comprometen a crear un entorno y una cultura que fomente la salud y el bienestar integral de estudiantes, funcionarios y académicos; instalan políticas organizacionales y programas</td>
+<td>Estructura organizacional, decisiones participativas, mallas curriculares y ambiente físico</td>
+</tr>
+<tr>
+<td>LTPS</td>
+<td>Lugares de Trabajo Promotores de la Salud</td>
+<td>Promueven el bienestar familiar y social de los trabajadores protegiendo riesgos físicos, ambientales y psicológicos, y estimulando autoestima y control de la propia salud</td>
+<td>Directivos, comités paritarios y organizaciones laborales</td>
+</tr>
+<tr>
+<td>PCPS / MCCS</td>
+<td>Municipios, Comunas y Comunidades Saludables a través de Planes Comunales de Promoción de Salud</td>
+<td>Estrategia de política pública local que actúa sobre los riesgos y determinantes sociales del territorio</td>
+<td>Alcalde, equipos técnicos de educación y salud, organizaciones comunitarias, sector privado y ONG</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="91-eeps-establecimientos-educacionales-promotores-de-salud">9.1 EEPS: Establecimientos Educacionales Promotores de Salud</h3>
+<p>En Chile la EEPS existe desde fines de los 90, con apoyo a la gestión y acreditación intersectorial mediante acuerdos entre los Ministerios de Salud y Educación <span class="cite">diapo 24</span>. Una Escuela Promotora de Salud es un centro educacional donde la comunidad educativa desarrolla conocimientos, habilidades, destrezas, actitudes y responsabilidades frente al cuidado de su salud personal, familiar y comunitario, con el fin de que cada niño y niña construya un proyecto de vida sano y feliz <span class="cite">diapo 24</span>. Su <strong>objetivo</strong> es reforzar constantemente, en el proyecto educativo, las oportunidades de salud y bienestar de todos quienes estudian y trabajan allí <span class="cite">diapo 24</span>.</p>
+<p>Contribuye al manejo de los problemas de salud de la infancia, niñez y adolescencia, disminuyendo factores de riesgo y potenciando factores protectores <span class="cite">diapo 25</span>. Se realizan actividades curriculares y extracurriculares en alimentación saludable, actividad física, tabaco, alcohol y drogas, salud mental, salud oral y ambiental <span class="cite">diapo 44</span>.</p>
+<h3 id="92-iesps-instituciones-de-educación-superior-promotoras-de-salud">9.2 IESPS: Instituciones de Educación Superior Promotoras de Salud</h3>
+<p>Son aquellas que se comprometen con la creación de un entorno y una cultura que fomente la salud y el bienestar integral de estudiantes, funcionarios y académicos <span class="cite">diapo 26</span>. El objetivo es incentivar la instalación de políticas organizacionales y programas dirigidos a la comunidad educativa <span class="cite">diapo 26</span>; en otras palabras, incorporan la PS a su proyecto educativo y laboral para propiciar el desarrollo humano y mejorar la calidad de vida de sus integrantes <span class="cite">diapo 27</span>.</p>
+<p>Para construir una universidad saludable se propone <span class="cite">diapo 27</span>:</p>
+<ul>
+<li>Políticas universitarias con una estructura organizacional.</li>
+<li>Procesos de toma de decisión participativos en unidades académicas y departamentos administrativos.</li>
+<li>Modificación de mallas curriculares y mejoramiento del ambiente físico.</li>
+</ul>
+<p>En la última década se conformó la <strong>Red Iberoamericana de Universidades Promotoras de la Salud (RIUPS)</strong>, y Chile cuenta con Orientaciones Técnicas para la Acreditación de Universidades Promotoras de la Salud <span class="cite">diapo 28</span>.</p>
+<h3 id="93-ltps-lugares-de-trabajo-promotores-de-la-salud">9.3 LTPS: Lugares de Trabajo Promotores de la Salud</h3>
+<p>El MINSAL define el LTPS como "un lugar que promueve el bienestar familiar y social de los trabajadores, a través de la protección de riesgos físicos, ambientales y psicológicos, estimulando su autoestima y el control de su propia salud y del medio ambiente" <span class="cite">diapo 29-30</span>.</p>
+<p>Los problemas actuales que justifican la estrategia son <span class="cite">diapo 31</span>: estrés ocupacional; problemas óseos y musculares; exposición a agentes y prácticas dañinas con deterioro ambiental; aumento del trabajo en pequeñas empresas, industrias familiares y artesanales, trabajador por cuenta propia, jornada parcial y trabajo precario; inseguridad personal de trabajadores de la calle y del hogar; exposición de las familias al riesgo laboral; y acceso a la salud de los desempleados.</p>
+<p>Las recomendaciones OPS/OMS buscan mejorar las condiciones de vida, la salud y la seguridad en el trabajo para avanzar a un desarrollo humano sostenible con equidad y justicia social, en dos ámbitos: calidad del ambiente laboral, política, legislación y servicios integrales; y prevención de riesgos con promoción de la salud <span class="cite">diapo 32</span>. La estrategia busca aumentar el control sobre la propia salud y contribuir al mejoramiento del trabajo físico y psicosocial, de los estilos de vida y del bienestar general, avanzando hacia un desarrollo sostenible con equidad y justicia <span class="cite">diapo 33</span>.</p>
+<p>Los temas concretos son <span class="cite">diapo 34</span>:</p>
+<ul>
+<li>Alimentación saludable, actividad física, ambientes libres de humo de tabaco y autocuidado.</li>
+<li>Factores protectores psicosociales, estrés y relación trabajo-familia.</li>
+<li>Ambiente físico, higiene y seguridad.</li>
+<li>Acreditación y gestión intersectorial entre salud y trabajo, con organizaciones laborales y comités paritarios.</li>
+</ul>
+<h3 id="94-pcps-planes-comunales-de-promoción-de-salud">9.4 PCPS: Planes Comunales de Promoción de Salud</h3>
+<p>El Plan Comunal de Promoción de Salud contiene objetivos, estrategias, metas, presupuesto, fuentes de financiamiento y beneficiarios; se formula y monitorea con pautas y guías del MINSAL; es un instrumento de creación colectiva de carácter técnico-social, preparado en conjunto con el gobierno local y la comunidad <span class="cite">diapo 35</span>. Sus objetivos son <span class="cite">diapo 36-37</span>:</p>
+<ul>
+<li>Instalar condiciones estructurales estables en el tiempo que sustenten el cambio de estilos de vida mediante entornos saludables.</li>
+<li>Contribuir al desarrollo de políticas locales que construyan oportunidades para que personas, familias y comunidades accedan a entornos y estilos de vida saludables.</li>
+</ul>
+<p>Los <strong>entornos</strong> que operacionaliza son el comunal, el educacional (básica, media, técnica y universidades) y el laboral; sus <strong>componentes centrales</strong> son alimentación saludable, actividad física y vida libre de humo de tabaco <span class="cite">diapo 38</span>.</p>
+<p>Las <strong>medidas estructurales</strong> se agrupan en dos bloques <span class="cite">diapo 39-40</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 9. Los cuatro espacios para promover la salud" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tipo de medida</th>
+<th>Ejemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regulaciones y políticas locales</td>
+<td>Licitación de kioscos saludables, estandarización de colaciones, prohibición de venta de alimentos altos en nutrientes críticos, ciclorecreovías en el Plan Regulador Comunal, plazas saludables con circuitos de máquinas y señalética</td>
+</tr>
+<tr>
+<td>Mejoramiento de entornos</td>
+<td>Bebederos de agua, estacionamientos para bicicletas, circuitos de juegos, refrigeración en kioscos, techos y mallas de protección solar, infraestructura deportiva, cierre de calles para uso de bicicleta, mesas de ping pong y tablas de skate</td>
+</tr>
+</tbody>
+</table></div>
+<p>El municipio ejerce políticas públicas saludables locales mediante ordenanzas e instructivos. Los ejemplos que da la clase son <span class="cite">diapo 41</span>: ordenanza que regula los quioscos escolares, ordenanza de tenencia responsable de mascotas, ordenanza de participación ciudadana, instructivo municipal sobre venta de alcohol y decreto alcaldicio para cierre de calles con destino recreativo.</p>
+
+</section><section id="sec-12-10-entornos-saludables-y-modelo-socioecologico" class="card">
+<div class="section-kicker"><span class="n">12</span> diapos 20-43</div>
+<h2>10. Entornos saludables y modelo socioecológico</h2>
+<p>El enfoque de entornos saludables busca crear entornos de vida cotidiana que ayuden a alcanzar una salud y un bienestar de calidad óptima <span class="cite">diapo 20</span>. Los entornos clave son escuelas, universidades, viviendas, lugares de trabajo, mercados, otros espacios comunes urbanos y rurales, y entornos digitales <span class="cite">diapo 21</span>. El enfoque se basa en que intervenir en todos esos entornos, considerando los aspectos diversos y multiculturales de las comunidades, permite llegar a toda la población, incluidas las poblaciones en situación de mayor vulnerabilidad <span class="cite">diapo 22</span>.</p>
+<p>La clase ejemplifica con el <strong>modelo socioecológico de la OMS</strong> aplicado a dos conductas <span class="cite">diapo 42-43</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 10. Entornos saludables y modelo socioecológico" tabindex="0"><table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Actividad física</th>
+<th>Alimentación saludable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Políticas</td>
+<td>Ordenanza de ciclorecreovías</td>
+<td>Ordenanza que restringe la venta de alimentos no saludables cerca de colegios</td>
+</tr>
+<tr>
+<td>Comunitaria</td>
+<td>Mensajes radiales que promueven ciclorecreovía y transporte activo al trabajo o escuela</td>
+<td>Escuela de gestores sociales y huertos comunitarios o de recetarios</td>
+</tr>
+<tr>
+<td>Organizacional</td>
+<td>Recreo activo en el proyecto educativo institucional</td>
+<td>Contenidos de alimentación saludable en el proyecto educativo, desayuno en primera hora y kioscos escolares saludables</td>
+</tr>
+<tr>
+<td>Interpersonal</td>
+<td>Pausas activas en el trabajo y boletines a la familia sobre beneficios de la actividad física</td>
+<td>Huertos familiares</td>
+</tr>
+<tr>
+<td>Individual</td>
+<td>Examen de medicina preventiva y consejería vida sana</td>
+<td>Programa Vida Sana en APS</td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-13-11-buenas-practicas-en-promocion-de-la-salud" class="card">
+<div class="section-kicker"><span class="n">13</span> diapos 47-51</div>
+<h2>11. Buenas prácticas en Promoción de la Salud</h2>
+<p>Una <strong>buena práctica (BP)</strong> es una "experiencia o intervención que cuenta con un resultado valioso para los usuarios u organización desde la perspectiva sanitaria y que se sostiene en el tiempo" <span class="cite">diapo 47</span>. Cumple tres funciones <span class="cite">diapo 47</span>: describir y comparar (permite leer aportes y difundir aprendizajes), generar conocimiento (influye en otras organizaciones) y trascender (su documentación permite que sobreviva a sus autores). El programa nacional está en buenaspracticasaps.cl <span class="cite">diapo 47</span>.</p>
+<p>El <strong>Programa de Buenas Prácticas en APS del MINSAL</strong> busca contribuir al desarrollo y difusión de experiencias valiosas en la implementación del MAIS Familiar y Comunitario, mediante un fondo de apoyo, e incentivar las BP como herramienta de mejora continua de los equipos <span class="cite">diapo 48</span>. Una BP en APS debe tener seis características <span class="cite">diapo 48</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 11. Buenas prácticas en Promoción de la Salud" tabindex="0"><table>
+<thead>
+<tr>
+<th>Característica</th>
+<th>Sentido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pertinencia local</td>
+<td>Responde al territorio y su gente</td>
+</tr>
+<tr>
+<td>Innovación</td>
+<td>Aporta algo nuevo en el contexto</td>
+</tr>
+<tr>
+<td>Participación comunitaria</td>
+<td>La comunidad toma parte</td>
+</tr>
+<tr>
+<td>Sustentabilidad</td>
+<td>Se mantiene en el tiempo</td>
+</tr>
+<tr>
+<td>Evidencia de resultados</td>
+<td>Muestra logros medibles</td>
+</tr>
+<tr>
+<td>Replicabilidad</td>
+<td>Puede aplicarse en otros espacios</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los ejemplos que da la clase, por espacio, son <span class="cite">diapo 49</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 11. Buenas prácticas en Promoción de la Salud" tabindex="0"><table>
+<thead>
+<tr>
+<th>Espacio</th>
+<th>Ejemplos de buena práctica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EEPS</td>
+<td>Kioscos y casino saludables, huertos escolares comunitarios, programas de actividad física recreativa, talleres de habilidades parentales</td>
+</tr>
+<tr>
+<td>IESPS</td>
+<td>Ambientes libres de tabaco y alcohol, programa de salud mental estudiantil, deporte universitario inclusivo, consejerías breves para manejo del estrés</td>
+</tr>
+<tr>
+<td>LTPS</td>
+<td>Control de factores de riesgo cardiovascular, salas de lactancia y apoyo a madres, alimentación saludable en casino, gestión del estrés y bienestar laboral</td>
+</tr>
+<tr>
+<td>PCPS</td>
+<td>Redes de apoyo al adulto mayor, circuitos de actividad física comunitaria, ferias saludables en plazas, jardines comunitarios</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los <strong>5 pasos</strong> para formular e implementar una BP son <span class="cite">diapo 50</span>:</p>
+<ol type="1">
+<li><strong>Identificar el problema:</strong> diagnóstico participativo con la comunidad; análisis de necesidades y brechas en el espacio (escuela, trabajo, barrio).</li>
+<li><strong>Definir objetivos:</strong> general y específicos medibles; población objetivo y espacio de implementación.</li>
+<li><strong>Diseñar la estrategia:</strong> elegir metodología (comunicación, educación, participación o abogacía); definir actividades, plazos y responsables.</li>
+<li><strong>Implementar:</strong> ejecutar con participación activa de la comunidad; registrar proceso e hitos.</li>
+<li><strong>Evaluar y sistematizar:</strong> medir resultados e impacto; documentar para difusión y replicabilidad.</li>
+</ol>
+<h3 id="ejemplo-de-la-clase-acercándonos-al-adulto-mayor-sin-redes-de-apoyo">Ejemplo de la clase: "Acercándonos al Adulto Mayor sin Redes de Apoyo"</h3>
+<p>CESFAM Los Volcanes, Chillán, 7° Concurso ACHM de Buenas Prácticas 2016 <span class="cite">diapo 51</span>. Espacio MCCS/PCPS, comunidad local con adultos mayores aislados; estrategia de participación comunitaria, redes de apoyo y visitas domiciliarias con enfoque familiar y territorial. Resultados: reducción del aislamiento social, mejor acceso a servicios de salud y alimentación adecuada. Contribución a la PS: empoderamiento comunitario, abordaje de determinantes sociales y enfoque integral y preventivo <span class="cite">diapo 51</span>.</p>
+
+</section><section id="sec-14-12-sintesis-de-la-clase" class="card">
+<div class="section-kicker"><span class="n">14</span> diapo 52</div>
+<h2>12. Síntesis de la clase</h2>
+<p>La PS nació con Alma-Ata (1978) y se consolidó con la Carta de Ottawa (1986); es un proceso social, político y educativo que actúa sobre los determinantes de la salud; sus metodologías (abogacía, educación, participación) son complementarias e intersectoriales; los 4 espacios (EEPS, IESPS, LTPS, PCPS) son su campo de acción privilegiado en Chile; y las buenas prácticas documentan, sistematizan y difunden experiencias exitosas <span class="cite">diapo 52</span>.</p>
+
+</section><section id="sec-15-13-conceptos-clave-y-siglas" class="card">
+<div class="section-kicker"><span class="n">15</span> diapos 1-53</div>
+<h2>13. Conceptos clave y siglas</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 13. Conceptos clave y siglas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sigla o término</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PS</td>
+<td>Promoción de la Salud</td>
+</tr>
+<tr>
+<td>APS</td>
+<td>Atención Primaria de Salud</td>
+</tr>
+<tr>
+<td>DSS</td>
+<td>Determinantes Sociales de la Salud</td>
+</tr>
+<tr>
+<td>FESP</td>
+<td>Funciones Esenciales de Salud Pública (la PS es la N° 9)</td>
+</tr>
+<tr>
+<td>EEPS</td>
+<td>Establecimientos Educacionales Promotores de Salud</td>
+</tr>
+<tr>
+<td>IESPS</td>
+<td>Instituciones de Educación Superior Promotoras de Salud</td>
+</tr>
+<tr>
+<td>LTPS</td>
+<td>Lugares de Trabajo Promotores de la Salud</td>
+</tr>
+<tr>
+<td>PCPS</td>
+<td>Plan Comunal de Promoción de Salud</td>
+</tr>
+<tr>
+<td>MCCS</td>
+<td>Municipios, Comunas y Comunidades Saludables</td>
+</tr>
+<tr>
+<td>BP</td>
+<td>Buena Práctica</td>
+</tr>
+<tr>
+<td>MAIS</td>
+<td>Modelo de Atención Integral de Salud Familiar y Comunitario</td>
+</tr>
+<tr>
+<td>RIUPS</td>
+<td>Red Iberoamericana de Universidades Promotoras de la Salud</td>
+</tr>
+<tr>
+<td>Abogacía</td>
+<td>Incidencia en tomadores de decisiones para lograr políticas favorables a la salud</td>
+</tr>
+<tr>
+<td>Empoderamiento</td>
+<td>Capacidad de individuos y comunidades para controlar los factores que determinan su salud</td>
+</tr>
+<tr>
+<td>Entorno saludable</td>
+<td>Espacio de vida cotidiana que favorece la salud y el bienestar</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las siglas se definen según su uso en las diapositivas citadas en esta parte <span class="cite">diapo 1-53</span>.</p>
+
+</section><section id="sec-16-14-preguntas-probables" class="card">
+<div class="section-kicker"><span class="n">?</span> Autoevaluación</div>
+<h2>14. Preguntas probables</h2>
+<ol class="exam-list">
+<li><strong>¿Cuál es el hito fundacional de la PS moderna y qué fijó?</strong> La Carta de Ottawa (1986), primera conferencia mundial de PS: definió el proceso y sus 5 líneas de acción <span class="cite">diapo 6</span>.</li>
+<li><strong>¿Qué aportó Alma-Ata en 1978?</strong> El primer llamado global a "Salud para Todos", con enfoque comunitario e intersectorial, y las bases de la PS <span class="cite">diapo 4-5</span>.</li>
+<li><strong>¿Cuál es la diferencia entre los aportes de Adelaide y Sundsvall?</strong> Adelaide (1988) puso las políticas públicas saludables y la responsabilidad de los gobiernos; Sundsvall (1991) puso los ambientes favorables a la salud <span class="cite">diapo 7</span>.</li>
+<li><strong>¿Qué significa que la PS sea la FESP N° 9?</strong> Que crea habilidades y capacidades para aumentar el control sobre los determinantes sociales, sumando empoderamiento comunitario al trabajo individual <span class="cite">diapo 11</span>.</li>
+<li><strong>Nombre las tres estrategias metodológicas de la PS.</strong> Abogacía y políticas públicas saludables; educación y comunicación para la salud; participación comunitaria y empoderamiento <span class="cite">diapo 16</span>.</li>
+<li><strong>¿Cuáles son los cinco enfoques transversales?</strong> Desarrollo humano, derechos en salud, equidad en salud, equidad de género e interculturalidad <span class="cite">diapo 17</span>.</li>
+<li><strong>¿Cuáles son los cuatro espacios de la PS en Chile y a qué corresponden?</strong> EEPS, IESPS, LTPS y PCPS/MCCS <span class="cite">diapo 19</span>.</li>
+<li><strong>¿Qué distingue a un LTPS de un PCPS?</strong> El LTPS actúa sobre el bienestar de los trabajadores en su lugar de trabajo; el PCPS es una política pública local que actúa sobre los riesgos y determinantes del territorio comunal <span class="cite">diapo 19, 35, 45</span>.</li>
+<li><strong>¿Qué seis características definen una buena práctica en APS?</strong> Pertinencia local, innovación, participación comunitaria, sustentabilidad, evidencia de resultados y replicabilidad <span class="cite">diapo 48</span>.</li>
+<li><strong>Enumere los 5 pasos para formular una buena práctica.</strong> Identificar el problema, definir objetivos, diseñar la estrategia, implementar, evaluar y sistematizar <span class="cite">diapo 50</span>.</li>
+<li><strong>¿Qué son los entornos saludables clave y por qué importan?</strong> Escuelas, universidades, viviendas, trabajos, mercados, espacios comunes y entornos digitales; intervenir en todos permite llegar a toda la población, incluidas las más vulnerables <span class="cite">diapo 21-22</span>.</li>
+<li><strong>¿Qué niveles distingue el modelo socioecológico de la OMS y qué ejemplo de nivel político da la clase?</strong> Políticas, comunitaria, organizacional, interpersonal e individual; ejemplo político: ordenanza de ciclorecreovías u ordenanza que restringe la venta de alimentos no saludables cerca de colegios <span class="cite">diapo 42-43</span>.</li>
+</ol>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Epidemiología y Salud Pública · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en las tres clases del Certamen 2 (143 diapositivas) y en el DS N°7/2019. No se distribuyen los PDF originales.</p>
+  <p><a href="index.html">Índice del Certamen 2</a> &nbsp;·&nbsp; <a href="../index.html">Portada</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>
