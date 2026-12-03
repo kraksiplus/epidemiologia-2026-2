@@ -295,6 +295,7 @@ def index_c2() -> None:
   <p>Preguntas generales por clase, con respuesta y cita, más un integrador que cruza las tres.
   También puedes descargar el cuestionario de 45 preguntas en formato QuestApp.</p>
   <p><a class="btn primary" href="../repaso/index.html">Abrir el repaso</a>
+     <a class="btn" href="https://kraksiplus.github.io/QuestApp/" target="_blank" rel="noopener">Practicar en QuestApp</a>
      <a class="btn" href="cuestionario.json" download>Descargar cuestionario .json</a></p>
 </section>
 

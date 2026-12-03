@@ -268,6 +268,7 @@ def index(total: int) -> None:
   </ol>
   <div class="keybox"><span class="box-title">Cuestionario</span>
     El <a href="../c2/cuestionario.json" download>cuestionario de {total} preguntas</a> en formato QuestApp sirve para practicar con alternativas y corrección automática.
+    Puedes abrirlo directo en <a href="https://kraksiplus.github.io/QuestApp/" target="_blank" rel="noopener">QuestApp</a>.
   </div>
 </section>"""
     h = hero(
