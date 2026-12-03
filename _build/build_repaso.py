@@ -42,7 +42,7 @@ GROUPS = [
         "file": "01_Promocion.html",
         "title": "Promoción de la Salud",
         "subtitle": "Alma-Ata, Ottawa, espacios y buenas prácticas",
-        "alcance": "Promoción de la Salud y Participación Comunitaria, 53 diapositivas. Diez preguntas generales.",
+        "alcance": "Promoción de la Salud y Participación Comunitaria, 53 diapositivas. Doce preguntas generales.",
         "esqueleto": [
             "Alma-Ata (1978) pone la APS, la meta de salud para todos y el enfoque comunitario e intersectorial.",
             "Ottawa (1986) define la PS y fija 5 líneas: políticas públicas, entornos, participación, habilidades y reorientación de servicios.",
@@ -59,7 +59,7 @@ GROUPS = [
         "file": "02_Diagnostico.html",
         "title": "Diagnóstico de la Situación de Salud",
         "subtitle": "Componentes, etapas y caso Ñuble",
-        "alcance": "Diagnóstico de la Situación de Salud, 25 diapositivas. Diez preguntas generales.",
+        "alcance": "Diagnóstico de la Situación de Salud, 25 diapositivas. Doce preguntas generales.",
         "esqueleto": [
             "El DSS conoce la realidad de un territorio y caracteriza el nivel de salud, sus determinantes y tendencias.",
             "Sirve para conocer, comparar, priorizar y planificar; sustenta PRSP, planes comunales y RISS.",
@@ -76,7 +76,7 @@ GROUPS = [
         "file": "03_Vigilancia.html",
         "title": "Vigilancia Epidemiológica",
         "subtitle": "DS N°7/2019, EPIVIGILA y brotes",
-        "alcance": "Vigilancia Epidemiológica y Notificación Obligatoria, 65 diapositivas. Diez preguntas generales.",
+        "alcance": "Vigilancia Epidemiológica y Notificación Obligatoria, 65 diapositivas. Doce preguntas generales.",
         "esqueleto": [
             "Vigilancia es información para la acción: sistemática, continua y oportuna.",
             "Ciclo: recolección, análisis, interpretación, difusión y acción, con retroalimentación.",
@@ -154,13 +154,12 @@ def hero(eyebrow: str, h1: str, lede: str, meta: list[tuple[str, str]], back_hre
 def render(group: dict, questions: list[dict], total_by_group: dict[str, int]) -> None:
     qas = []
     for i, q in enumerate(questions, 1):
-        letter = chr(65 + q["respuesta"])
         correct = html.escape(q["alternativas"][q["respuesta"]])
         qas.append(
             f"""<details class="qa">
 <summary><span class="qnum">{i:02d}</span> {esc(q['enunciado'])}</summary>
 <div class="answer">
-<p><strong>Respuesta {letter}. {correct}</strong></p>
+<p><strong>Respuesta: {correct}</strong></p>
 <p>{esc(q['argumento'])}</p>
 <p class="small">Guía C2 §{html.escape(q['fuente'].split('§')[-1])} · {html.escape(q['tipo'])} · dificultad {html.escape(q['dificultad'])}</p>
 </div>

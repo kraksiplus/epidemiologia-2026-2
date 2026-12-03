@@ -320,7 +320,7 @@ def index_c2() -> None:
     <tbody>
 {''.join(f"      <tr><td>{html.escape(p['title'])}</td><td>{html.escape(p['diapos'])}</td><td>{html.escape(p['short'])}</td></tr>{chr(10)}" for p in chapters)}    </tbody>
   </table>
-  <p class="small">143 de 143 diapositivas revisadas: 118 citadas en el cuerpo y 25 sin contenido evaluable (portada, separadores, enlaces y referencias). Las 9 diapositivas sin texto extraíble se resolvieron por lectura visual y quedan citadas.</p>
+  <p class="small">143 de 143 diapositivas revisadas. Las 25 diapositivas de portada, separadores, enlaces y referencias no tienen contenido evaluable. Las 9 diapositivas sin texto extraíble se resolvieron por lectura visual y quedan citadas.</p>
 </section>
 
 <section id="fuentes" class="card">

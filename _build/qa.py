@@ -79,7 +79,12 @@ if QUIZ.exists():
             errors.append(f"{q['id']}: respuesta fuera de rango")
         if q["tipo"] not in {"directa", "suficiencia", "todas-ninguna"}:
             errors.append(f"{q['id']}: tipo {q['tipo']}")
-    print(f"cuestionario: {len(qs)} preguntas, {len(set(q['tipo'] for q in qs))} tipos")
+    from collections import Counter
+    letters = Counter(chr(65 + q["respuesta"]) for q in qs)
+    print(f"cuestionario: {len(qs)} preguntas, {len(set(q['tipo'] for q in qs))} tipos, "
+          f"respuestas {dict(sorted(letters.items()))}")
+    if max(letters.values()) - min(letters.values()) > 3:
+        errors.append("cuestionario: respuestas desbalanceadas")
 else:
     warnings.append("cuestionario.json no encontrado")
 
