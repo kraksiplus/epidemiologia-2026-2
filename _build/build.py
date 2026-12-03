@@ -27,6 +27,24 @@ TPL = (BUILD / "template.html").read_text(encoding="utf-8")
 PAGES = json.loads((BUILD / "manifest.json").read_text(encoding="utf-8"))["pages"]
 
 EMDASH = "\u2014"
+
+
+def slide_count(diapos: str) -> int:
+    """Cuenta diapositivas desde un rango tipo 1-109."""
+    nums = [int(n) for n in re.findall(r"\d+", diapos)]
+    return max(nums) if nums else 0
+
+
+def total_slides() -> int:
+    return sum(slide_count(p["diapos"]) for p in PAGES)
+
+
+def quiz_total() -> int:
+    if QUIZ.exists():
+        return len(json.loads(QUIZ.read_text(encoding="utf-8"))["preguntas"])
+    return 0
+
+
 SITE = "Epidemiología y Salud Pública · UBB 2026-2"
 
 
@@ -280,10 +298,11 @@ def index_c2() -> None:
       <p>{html.escape(topics)}</p>
       <div class="badges"><span>{html.escape(p['diapos'])} diap.</span><span>con citas</span></div>
     </a>""")
-    total_slides = sum(int(re.search(r"\d+", p["diapos"]).group()) for p in chapters)
+    slides_total = total_slides()
+    questions_total = quiz_total()
     body = f"""<section id="guias" class="card">
   <div class="section-kicker"><span class="n">01</span> Material</div>
-  <h2>Las tres clases del certamen</h2>
+  <h2>Las clases del certamen</h2>
   <div class="guide-grid">
 {chr(10).join(cards)}
   </div>
@@ -292,8 +311,8 @@ def index_c2() -> None:
 <section id="repaso" class="card">
   <div class="section-kicker"><span class="n">02</span> Cierre</div>
   <h2>Repaso y autoevaluación</h2>
-  <p>Preguntas generales por clase, con respuesta y cita, más un integrador que cruza las tres.
-  También puedes descargar el cuestionario de 45 preguntas en formato QuestApp.</p>
+  <p>Preguntas generales por clase, con respuesta y cita, más un integrador que cruza todas las clases.
+  También puedes descargar el cuestionario de {questions_total} preguntas en formato QuestApp.</p>
   <p><a class="btn primary" href="../repaso/index.html">Abrir el repaso</a>
      <a class="btn" href="https://kraksiplus.github.io/QuestApp/" target="_blank" rel="noopener">Practicar en QuestApp</a>
      <a class="btn" href="cuestionario.json" download>Descargar cuestionario .json</a></p>
@@ -305,8 +324,10 @@ def index_c2() -> None:
   <ol>
     <li><strong>Promoción:</strong> fija Alma-Ata, Ottawa y los 4 espacios; es la clase con más definiciones.</li>
     <li><strong>Diagnóstico:</strong> memoriza las 4 etapas y los 6 componentes; el caso Ñuble sirve para fijarlos.</li>
-    <li><strong>Vigilancia:</strong> domina las 4 categorías del DS N°7/2019 con sus plazos y conteos; es la clase más larga y la más preguntable.</li>
-    <li><strong>Cierre:</strong> resuelve el ejercicio A-E y el canal endémico sin mirar.</li>
+    <li><strong>Vigilancia:</strong> domina las 4 categorías del DS N°7/2019 con sus plazos y conteos.</li>
+    <li><strong>Indicadores:</strong> practica los cálculos de tasas, incidencia, prevalencia y letalidad; son los más rentables en el certamen.</li>
+    <li><strong>Diseños:</strong> ordena descriptivos, transversal, casos y controles, cohortes y experimental con las dos preguntas de clasificación.</li>
+    <li><strong>Cierre:</strong> resuelve el integrador, los ejercicios de cálculo y el canal endémico sin mirar.</li>
   </ol>
   <div class="keybox"><span class="box-title">Offline</span>
     Cada guía es un HTML autocontenido: se abre sin internet, guarda el tema claro u oscuro y se imprime o exporta a PDF.
@@ -321,26 +342,26 @@ def index_c2() -> None:
     <tbody>
 {''.join(f"      <tr><td>{html.escape(p['title'])}</td><td>{html.escape(p['diapos'])}</td><td>{html.escape(p['short'])}</td></tr>{chr(10)}" for p in chapters)}    </tbody>
   </table>
-  <p class="small">143 de 143 diapositivas revisadas. Las 25 diapositivas de portada, separadores, enlaces y referencias no tienen contenido evaluable. Las 9 diapositivas sin texto extraíble se resolvieron por lectura visual y quedan citadas.</p>
+  <p class="small">{slides_total} de {slides_total} diapositivas revisadas. Las diapositivas de portada, separadores, enlaces y referencias no tienen contenido evaluable. Las que no tenían texto extraíble se resolvieron por lectura visual y quedan citadas.</p>
 </section>
 
 <section id="fuentes" class="card">
   <div class="section-kicker"><span class="n">05</span> Fuentes</div>
   <h2>Trazabilidad</h2>
   <ul>
-    <li>Clases del Certamen 2 de Epidemiología y Salud Pública, Medicina UBB 2026-2 (Mg. Trinidad Cifuentes Muñoz), 143 diapositivas.</li>
-    <li>DS N°7/2019 del MINSAL, Código Sanitario (DFL 725/1967) y Reglamento Sanitario Internacional (2005), citados a través de la clase.</li>
-    <li>No se publican los PDF originales. Material docente, no una recomendación clínica.</li>
+    <li>Clases del Certamen 2 de Epidemiología y Salud Pública, Medicina UBB 2026-2, {slides_total} diapositivas.</li>
+    <li>DS N°7/2019 del MINSAL, Código Sanitario (DFL 725/1967), Reglamento Sanitario Internacional (2005), ENS y ENCAVI, citados a través de las clases.</li>
+    <li>No se publican los PDF ni los PPT originales. Material docente, no una recomendación clínica.</li>
   </ul>
 </section>"""
     hero = simple_hero(
         "Epidemiología y Salud Pública · Certamen 2",
         "Certamen 2<br>Salud pública aplicada",
-        "Tres clases, 143 diapositivas y 45 preguntas: promoción, diagnóstico de situación de salud y vigilancia epidemiológica.",
+        f"{len(chapters)} clases, {slides_total} diapositivas y {questions_total} preguntas: promoción, diagnóstico, vigilancia, indicadores y diseños de estudio.",
         [
-            ("Guías", "3"),
-            ("Diapositivas", str(total_slides)),
-            ("Preguntas", "45"),
+            ("Guías", str(len(chapters))),
+            ("Diapositivas", str(slides_total)),
+            ("Preguntas", str(questions_total)),
             ("Citas", "todas por diapositiva"),
             ("Ramo", SITE),
         ],
@@ -348,7 +369,7 @@ def index_c2() -> None:
     )
     out = page_html(
         "Certamen 2 · Epidemiología UBB",
-        "Índice del Certamen 2: promoción de la salud, diagnóstico de situación de salud y vigilancia epidemiológica.",
+        "Índice del Certamen 2: promoción, diagnóstico, vigilancia, indicadores y diseños de estudio epidemiológico.",
         hero,
         [("Guías del certamen", "guias"), ("Repaso", "repaso"), ("Orden de estudio", "orden"),
          ("Cobertura", "cobertura"), ("Fuentes", "fuentes")],
@@ -362,6 +383,10 @@ def index_c2() -> None:
 
 
 def root_index() -> None:
+    slides_total = total_slides()
+    questions_total = quiz_total()
+    guide_count = len(PAGES)
+    repaso_temas = 8
     body = f"""<section id="certamen" class="card">
   <div class="section-kicker"><span class="n">01</span> Material</div>
   <h2>Elige el certamen</h2>
@@ -370,15 +395,15 @@ def root_index() -> None:
       <p class="eyebrow">Certamen 2</p>
       <div class="big">02</div>
       <h3>Salud pública aplicada</h3>
-      <p>Promoción de la salud y participación comunitaria, diagnóstico de la situación de salud y vigilancia epidemiológica con notificación obligatoria.</p>
-      <div class="badges"><span>3 guías</span><span>143 diapositivas</span><span>con citas por diapositiva</span><span>45 preguntas</span></div>
+      <p>Promoción, diagnóstico, vigilancia, indicadores demográficos y los diseños de estudio epidemiológico, con notificación obligatoria.</p>
+      <div class="badges"><span>{guide_count} guías</span><span>{slides_total} diapositivas</span><span>con citas por diapositiva</span><span>{questions_total} preguntas</span></div>
     </a>
     <a class="cert-card" href="repaso/index.html">
       <p class="eyebrow">Repaso</p>
       <div class="big">R</div>
       <h3>Preguntas y respuestas</h3>
-      <p>Preguntas generales por clase con respuesta razonada y cita, más un integrador que cruza promoción, diagnóstico y vigilancia.</p>
-      <div class="badges"><span>3 temas</span><span>integrador</span><span>respuesta con cita</span></div>
+      <p>Preguntas generales por clase con respuesta razonada y cita, más un integrador que cruza todas las clases.</p>
+      <div class="badges"><span>{repaso_temas} temas</span><span>integrador</span><span>respuesta con cita</span></div>
     </a>
   </div>
 </section>
@@ -389,7 +414,7 @@ def root_index() -> None:
   <ol>
     <li><strong>Primera pasada:</strong> lee "Lo esencial en 60 segundos" de cada guía.</li>
     <li><strong>Segunda pasada:</strong> estudia por sección y usa las tablas comparativas para fijar diferencias.</li>
-    <li><strong>Cierre:</strong> contesta el repaso sin mirar y luego el cuestionario de 45 preguntas.</li>
+    <li><strong>Cierre:</strong> contesta el repaso sin mirar y luego el cuestionario de {questions_total} preguntas.</li>
   </ol>
   <div class="keybox"><span class="box-title">Offline</span>
     Cada guía es un HTML autocontenido: se abre sin internet, guarda el tema elegido y se imprime o exporta a PDF.
@@ -400,8 +425,8 @@ def root_index() -> None:
   <div class="section-kicker"><span class="n">03</span> Fuentes</div>
   <h2>Trazabilidad</h2>
   <ul>
-    <li>Tres clases del Certamen 2 de Epidemiología y Salud Pública, Medicina UBB 2026-2 (143 diapositivas).</li>
-    <li>DS N°7/2019, Código Sanitario, Reglamento Sanitario Internacional (2005) y ENS 2016-2017, citados a través de las clases.</li>
+    <li>{guide_count} clases del Certamen 2 de Epidemiología y Salud Pública, Medicina UBB 2026-2 ({slides_total} diapositivas).</li>
+    <li>DS N°7/2019, Código Sanitario, Reglamento Sanitario Internacional (2005), ENS 2016-2017 y ENCAVI 2023-2024, citados a través de las clases.</li>
     <li>Cada afirmación del sitio lleva la diapositiva de origen. No se publican los PDF originales.</li>
     <li>Material docente, no una recomendación clínica.</li>
   </ul>
@@ -409,20 +434,20 @@ def root_index() -> None:
     hero = simple_hero(
         "Medicina UBB · 2026-2",
         "Epidemiología<br>y Salud Pública",
-        "El Certamen 2 en tres guías y un repaso: promoción de la salud, diagnóstico de situación de salud y vigilancia epidemiológica.",
+        f"El Certamen 2 en {guide_count} guías y un repaso: promoción, diagnóstico, vigilancia, indicadores y diseños de estudio.",
         [
             ("Certamen", "2"),
-            ("Guías", "3"),
-            ("Diapositivas", "143"),
-            ("Preguntas", "45"),
-            ("Fuente", "Clases + DS N°7/2019"),
+            ("Guías", str(guide_count)),
+            ("Diapositivas", str(slides_total)),
+            ("Preguntas", str(questions_total)),
+            ("Fuente", "Clases + normas"),
             ("Ramo", SITE),
         ],
         [BTN],
     )
     out = page_html(
         "Epidemiología y Salud Pública · UBB 2026-2",
-        "Material de estudio del Certamen 2 de Epidemiología y Salud Pública: promoción, diagnóstico de situación de salud y vigilancia epidemiológica.",
+        "Material de estudio del Certamen 2 de Epidemiología y Salud Pública: promoción, diagnóstico, vigilancia, indicadores y diseños de estudio.",
         hero,
         [("Elige el certamen", "certamen"), ("Cómo usar el sitio", "orden"), ("Fuentes", "fuentes")],
         body,

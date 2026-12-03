@@ -1,0 +1,1197 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diseño de Casos y Controles · Epidemiología UBB</title>
+<meta name="description" content="Diseño de Casos y Controles. Guía del Certamen 2 con citas por diapositiva.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' fill='%23ccfbf1' text-anchor='middle'%3EEP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Diseño de Casos y Controles · Epidemiología UBB">
+<meta property="og:description" content="Diseño de Casos y Controles. Guía del Certamen 2 con citas por diapositiva.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#0f766e;
+    --brand-2:#0d9488;
+    --brand-3:#ccfbf1;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#06201f 0%,#0b3b38 55%,#0d9488 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#0f766e;background:#ccfbf1;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#0f766e;
+  --brand-2:#0d9488;
+  --brand-3:#ccfbf1;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Epidemiología y Salud Pública</p>
+    <h1>Diseño de Casos y Controles</h1>
+    <p class="lede">Guía 06 de 07. Odds ratio, tabla 2x2, apareamiento, sesgos y el ejemplo chileno de cáncer. 113 citas por diapositiva y 78 filas de tabla.</p>
+    <div class="meta-grid"><div><span>Guía</span><strong>06 de 07</strong></div><div><span>Diapositivas</span><strong>1-44</strong></div><div><span>Citas</span><strong>113</strong></div><div><span>Filas de tabla</span><strong>78</strong></div><div><span>Fuente</span><strong>Casos y controles, 44 diapositivas</strong></div><div><span>Ramo</span><strong>Epidemiología y Salud Pública · UBB 2026-2</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="#alcance">Empezar por el alcance</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-lo-esencial-en-60-segundos">Lo esencial en 60 segundos</a></li>
+        <li><a href="#alcance">Alcance y método</a></li>
+        <li><a href="#sec-03-1-clasificacion-de-las-investigaciones-epidemiologicas">1. Clasificación de las investigaciones epidemiológicas</a></li>
+        <li><a href="#sec-04-2-definicion-del-diseno">2. Definición del diseño</a></li>
+        <li><a href="#sec-05-3-seleccion-de-casos-y-controles">3. Selección de casos y controles</a></li>
+        <li><a href="#sec-06-4-tabla-2x2-y-casillas-concordantes-y-discordantes">4. Tabla 2x2 y casillas concordantes y discordantes</a></li>
+        <li><a href="#sec-07-5-odds-ratio-formula-origen-e-interpretacion">5. Odds Ratio: fórmula, origen e interpretación</a></li>
+        <li><a href="#sec-08-6-or-riesgo-relativo-y-razon-de-prevalencias">6. OR, riesgo relativo y razón de prevalencias</a></li>
+        <li><a href="#sec-09-7-contrastacion-estadistica-los-tres-criterios-de-causalidad">7. Contrastación estadística: los tres criterios de causalidad</a></li>
+        <li><a href="#sec-10-8-asociacion-no-es-causalidad">8. Asociación no es causalidad</a></li>
+        <li><a href="#sec-11-9-apareamiento-de-los-controles-matching">9. Apareamiento de los controles (matching)</a></li>
+        <li><a href="#sec-12-10-sesgos">10. Sesgos</a></li>
+        <li><a href="#sec-13-11-ventajas-y-desventajas">11. Ventajas y desventajas</a></li>
+        <li><a href="#sec-14-12-ejemplo-chileno-conductas-alimentarias-y-riesgo-de-los-cancer">12. Ejemplo chileno: conductas alimentarias y riesgo de los cánceres más frecuentes en Chile</a></li>
+        <li><a href="#sec-15-13-conceptos-clave-y-siglas">13. Conceptos clave y siglas</a></li>
+        <li><a href="#sec-16-14-preguntas-probables">14. Preguntas probables</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html" title="Índice C2">Índice C2</a>
+        <a href="05_Disenos_Descriptivos.html" title="Diseños Descriptivos, Transversales y Experimentales">05</a>
+        <a href="07_Cohortes.html" title="Diseño de Cohortes">07</a>
+        <a href="../repaso/index.html" title="Repaso general">Repaso</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-lo-esencial-en-60-segundos" class="card">
+<div class="section-kicker"><span class="n">★</span> Repaso rápido</div>
+<h2>Lo esencial en 60 segundos</h2>
+<div class="keybox"><span class="box-title">Si solo te llevas estas ideas</span><ul>
+<li>Los estudios de casos y controles son el diseño <strong>más utilizado</strong> hoy en la investigación clínica: se estudian casos de una enfermedad de etiología desconocida buscando factores asociados, para llegar a <strong>Factor de Riesgo con la enfermedad</strong> y <strong>Factor Protector con la salud</strong> <span class="cite">diapo 10</span>.</li>
+<li>Son la <strong>única herramienta</strong> del investigador para identificar factores de riesgo (causas desde un punto de vista probabilístico) de una enfermedad; aunque parece simple, encierra numerosos problemas metodológicos y de extrapolación <span class="cite">diapo 11</span>.</li>
+<li>Es un diseño <strong>retrospectivo y observacional</strong>: parte del efecto (enfermedad), compara casos con controles y mira hacia atrás buscando la exposición <span class="cite">diapo 9, 12, 14</span>.</li>
+<li>En la clasificación de investigaciones epidemiológicas pertenece a los <strong>observacionales, analíticos, retrospectivos</strong>, con selección de sujetos a partir del efecto <span class="cite">diapo 3</span>.</li>
+<li>El estadígrafo es el <strong>Odds Ratio (O.R. o RD, Desigualdad Relativa)</strong>: producto cruzado de casillas concordantes sobre producto cruzado de casillas discordantes, OR = (a×d)/(b×c) <span class="cite">diapo 16, 17</span>.</li>
+<li>Ejemplo base: tabaquismo y enfermedad coronaria, a=112, b=176, c=88, d=224; OR = 1,62 con p-valor = 0,05: los que fuman tienen 1,62 veces más riesgo de enfermedad coronaria que los que no fuman <span class="cite">diapo 14, 16, 21</span>.</li>
+<li>El OR por sí solo no basta: se valida con <strong>tres criterios de causalidad</strong>: fuerza de la asociación, significación estadística (Ji² o X²) y límites de confianza (inferior y superior) <span class="cite">diapo 21-22</span>.</li>
+<li>Al no tener denominador, <strong>no permite calcular riesgos directos</strong> (tasas de ataque ni incidencia en expuestos y no expuestos) <span class="cite">diapo 39</span>.</li>
+<li>Ventajas: útil para enfermedades raras o de latencia larga, explora varias causas, muestra pequeña, rápido y barato, sin problemas éticos. Desventajas: mayor sesgo de selección y de memoria, difícil establecer causa-efecto, poco útil si la exposición es poco frecuente <span class="cite">diapo 40</span>.</li>
+<li>El <strong>apareamiento (matching)</strong> empareja cada control con un caso en variables como edad, sexo, NSE, estado civil y lugar de residencia; hay que no abusar de él <span class="cite">diapo 34-36</span>.</li>
+</ul></div>
+
+</section><section id="alcance" class="card">
+<div class="section-kicker"><span class="n">00</span> Alcance y método</div>
+<h2>Alcance y método</h2>
+<blockquote>
+<p><strong>Fuente:</strong> <code>2026 DISEÑO CASOS Y CONTROLES.ppt</code> (texto extraído a <code>06_casos_slides.txt</code>), 44 diapositivas, prof. Ana Pincheira R., M.S.P. Epidemiología. <strong>Cubre:</strong> diapositivas 1 a 44: clasificación de investigaciones epidemiológicas, definición del diseño, selección de casos y controles, tabla 2x2 con el ejemplo de tabaquismo y enfermedad coronaria, Odds Ratio y su interpretación, criterios de causalidad y contrastación estadística, apareamiento de controles, sesgos, ventajas y desventajas, y el ejemplo chileno de conductas alimentarias y cáncer. <strong>Queda fuera:</strong> el cálculo del intervalo de confianza (la diapo 22 solo nombra límite inferior y superior, sin fórmula, "no está en el material"), el contenido completo de las referencias bibliográficas (diapo 44) y la fórmula del Ji² (no está en el material). <strong>Diapositivas de portada, objetivos y bibliografía:</strong> 1, 2 y 44, sin contenido evaluable adicional; se citan para dejar explícita la cobertura <span class="cite">diapo 1-2, 44</span>. <strong>Diapositivas sin texto extraíble:</strong> 10 y 11 (resueltas por lectura visual, aportan contenido evaluable: definición y rol del diseño) y 21 (resuelta por lectura visual, coincide con el texto de marcador). Las diapositivas 14 y 16 se verificaron visualmente contra la imagen: la tabla 2x2 y el cálculo del OR 1,62 coinciden con el texto extraído.</p>
+</blockquote>
+
+</section><section id="sec-03-1-clasificacion-de-las-investigaciones-epidemiologicas" class="card">
+<div class="section-kicker"><span class="n">03</span> diapos 3-8</div>
+<h2>1. Clasificación de las investigaciones epidemiológicas</h2>
+<p>El mapa de las investigaciones epidemiológicas distingue si el investigador <strong>asigna o no el factor de exposición</strong> <span class="cite">diapo 3</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 1. Clasificación de las investigaciones epidemiológicas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Asignación controlada del factor de exposición</th>
+<th>Asignación no controlada (observacionales)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Experimentales: ensayo de laboratorio, ensayo clínico, ensayo de campo, ensayos comunitarios o de intervención (con o sin asignación aleatoria); cuasiexperimentales</td>
+<td>Descriptivos: serie de casos, ecológicos, transversales/prevalencia</td>
+</tr>
+<tr>
+<td></td>
+<td>Analíticos: casos y controles (retrospectivo, selección de sujetos a partir del efecto) y transversales</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los tipos experimentales listados son: ensayo clínico, ensayo de laboratorio, ensayo comunitario, ensayo de campo y estudio cuasiexperimental <span class="cite">diapo 4</span>.</p>
+<p>Según el tiempo de ocurrencia, los análisis direccionales van del <strong>retrospectivo (casos y controles, análisis hacia atrás)</strong>, pasando por los <strong>transversales (sin dirección)</strong>, al <strong>prospectivo o longitudinal (análisis hacia adelante)</strong> <span class="cite">diapo 5</span>.</p>
+<p>Recapitulación de criterios de clasificación de los diseños <span class="cite">diapo 6</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 1. Clasificación de las investigaciones epidemiológicas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Criterio</th>
+<th>Opciones</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Según acción del investigador</td>
+<td>Observar el fenómeno / Intervenir el fenómeno</td>
+</tr>
+<tr>
+<td>Según alcance del estudio</td>
+<td>Describir el fenómeno / Analizar sus causas</td>
+</tr>
+<tr>
+<td>Según tipo de análisis</td>
+<td>Hacia el efecto / Hacia la causa / Sin dirección</td>
+</tr>
+<tr>
+<td>Según disponibilidad del dato</td>
+<td>Revisar el dato / Generar el dato / Usar ambos</td>
+</tr>
+</tbody>
+</table></div>
+<p>Estudios <strong>descriptivos</strong>: describen un evento sin asociación de variables <span class="cite">diapo 7</span>. Estudios <strong>analíticos</strong>: necesariamente hay comparación, una asociación de 2 variables (VD-VI); los estudios experimentales son analíticos <span class="cite">diapo 8</span>.</p>
+
+</section><section id="sec-04-2-definicion-del-diseno" class="card">
+<div class="section-kicker"><span class="n">04</span> diapos 9-14</div>
+<h2>2. Definición del diseño</h2>
+<p>Los casos y controles son el diseño <strong>más utilizado</strong> en la investigación clínica actual: se estudian los casos de una enfermedad cuya <strong>etiología no se conoce</strong>, buscando descubrir los factores que pueden estar asociados, para llegar a ser <strong>Factor de Riesgo con la enfermedad</strong> y <strong>Factor Protector con la salud</strong> <span class="cite">diapo 10</span>.</p>
+<p>Son la única herramienta del investigador para la identificación de <strong>factores de riesgo</strong> (causas desde un punto de vista probabilístico) de una enfermedad. Aunque simple aparentemente, encierra numerosos problemas de orden metodológico y de extrapolación de sus resultados, pero junto a los estudios experimentales es de los que más atención reciben en la literatura <span class="cite">diapo 11</span>.</p>
+<p>El diseño se basa en la <strong>comparación de 2 grupos de sujetos (casos y controles)</strong> con la finalidad de establecer <strong>Factores de Riesgo o Factores Protectores</strong> entre una exposición y una enfermedad; el resultado se expresa como R.D. u O.R. (Odds Ratio), con p-valor ≤ 0,05 <span class="cite">diapo 9</span>.</p>
+<p>Carácter <strong>retrospectivo</strong>: se comienza identificando a las personas enfermas del daño (casos), y un grupo de sanos, al menos sin sufrir la enfermedad estudiada (controles), que estuvieron expuestos al factor causal al igual que los casos y <strong>no se enfermaron</strong>; a continuación, en forma retrospectiva hacia atrás, se identifican las exposiciones antiguas o Factores de Riesgo o Variables Independientes <span class="cite">diapo 12</span>. Lo retrospectivo es el contenido de la pregunta (¿fumaban?, ¿tomaban alcohol en forma desmedida?, ¿cómo fue su actividad sexual?, ¿exposiciones laborales y su relación con la enfermedad?) y el <strong>modelo de análisis</strong> es lo que le da la condición de retrospectivo <span class="cite">diapo 13</span>.</p>
+<p>Parte por la <strong>variable dependiente</strong> (el efecto, la enfermedad) e investiga retrospectivamente la exposición o <strong>variable independiente</strong> <span class="cite">diapo 14</span>.</p>
+
+</section><section id="sec-05-3-seleccion-de-casos-y-controles" class="card">
+<div class="section-kicker"><span class="n">05</span> diapos 26-38</div>
+<h2>3. Selección de casos y controles</h2>
+<h3 id="casos">Casos</h3>
+<p>Tres áreas que pueden alterar los resultados en la categorización de los casos <span class="cite">diapo 26</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 3. Selección de casos y controles" tabindex="0"><table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Criterios diagnósticos</td>
+<td>Lo ideal es el estudio frente a diagnóstico estandarizado: definir bien el diagnóstico, su exclusión y su inclusión <span class="cite">diapo 28</span></td>
+</tr>
+<tr>
+<td>Fuente de obtención de los casos</td>
+<td>Fuentes poblacionales u hospitalarias: población consultante, grupos laborales, etc.; la muestra puede venir de cualquier parte <span class="cite">diapo 28</span></td>
+</tr>
+<tr>
+<td>Casos incidentes o prevalentes</td>
+<td>Casos añejos (20 años sobreviviendo a un infarto) versus casos nuevos (un año de seguimiento) pueden alterar los resultados y llevar a un O.R. = 1 <span class="cite">diapo 29</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>Los casos generalmente se toman de un hospital o clínica, por lo que se puede suponer que <strong>no son representativos</strong> de todos los casos de la enfermedad estudiada <span class="cite">diapo 27</span>.</p>
+<h3 id="controles">Controles</h3>
+<p>La selección de controles es <strong>uno de los problemas más difíciles de resolver</strong> en el estudio de casos y controles <span class="cite">diapo 31</span>. En teoría los controles deberían ser lo más posible <strong>representativos de la población de referencia</strong>; se supone que los controles son los no expuestos y el interés está en el <strong>diferencial de exposición</strong> <span class="cite">diapo 30</span>. Cuando se han tomado todos los casos de una comunidad o región, la recomendación es tomar una <strong>muestra representativa de la población donde se originaron los casos</strong> <span class="cite">diapo 31</span>.</p>
+<p>La fuente de controles disponible <strong>depende de la fuente de casos</strong> y del tipo de daño estudiado: si los casos vienen de un área definida, los controles deben venir de esa área o de una parecida <span class="cite">diapo 33</span>.</p>
+<p>No es fácil: los no casos no solo tienen que ser no enfermos del daño, sino tampoco tener <strong>otras cosas relacionadas</strong>; no se puede usar como control a un diabético, obeso o hipertenso con glicemia normal, porque la posibilidad de que sea diabético es alta <span class="cite">diapo 38</span>.</p>
+
+</section><section id="sec-06-4-tabla-2x2-y-casillas-concordantes-y-discordantes" class="card">
+<div class="section-kicker"><span class="n">06</span> diapos 14-16</div>
+<h2>4. Tabla 2x2 y casillas concordantes y discordantes</h2>
+<p>Ejemplo: tabaquismo y enfermedad coronaria (verificado contra la imagen de la diapo 14) <span class="cite">diapo 14, 16</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 4. Tabla 2x2 y casillas concordantes y discordantes" tabindex="0"><table>
+<thead>
+<tr>
+<th>Exposición</th>
+<th>Casos: Enfermedad Coronaria</th>
+<th>Controles: Sin Enfermedad Coronaria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FUMAR (+)</td>
+<td>112 (a)</td>
+<td>176 (b)</td>
+</tr>
+<tr>
+<td>NO FUMAR (−)</td>
+<td>88 (c)</td>
+<td>224 (d)</td>
+</tr>
+<tr>
+<td><strong>TOTAL</strong></td>
+<td>200</td>
+<td>400</td>
+</tr>
+</tbody>
+</table></div>
+<p>Casillas concordantes y discordantes según la diapo 15:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 4. Tabla 2x2 y casillas concordantes y discordantes" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Casilla</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concordante</td>
+<td>A</td>
+<td>Un enfermo que haya estado expuesto</td>
+</tr>
+<tr>
+<td>Concordante</td>
+<td>D</td>
+<td>Un sano que nunca haya fumado</td>
+</tr>
+<tr>
+<td>Discordante</td>
+<td>B</td>
+<td>El enfermo que nunca haya fumado</td>
+</tr>
+<tr>
+<td>Discordante</td>
+<td>C</td>
+<td>La discordancia está en el sano (el sano expuesto)</td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-07-5-odds-ratio-formula-origen-e-interpretacion" class="card">
+<div class="section-kicker"><span class="n">07</span> diapos 16-21</div>
+<h2>5. Odds Ratio: fórmula, origen e interpretación</h2>
+<p>En los años 1940 <strong>Mac Cool</strong> fue capaz de crear este estadígrafo O.R., haciendo el <strong>producto cruzado de las casillas concordantes</strong> y estableciendo el cociente con el <strong>producto cruzado de las casillas discordantes</strong>; puede calcularse fácilmente a partir de la tabla tetracórica <span class="cite">diapo 17</span>.</p>
+<p>La forma de analizar es en primer término en <strong>sentido vertical</strong>: examinar las proporciones de expuestos tanto en los casos como en los controles (del total de enfermos, cuántos estuvieron expuestos; del total de controles, cuántos también). Esta razón se conoce en epidemiología como <strong>Desigualdad Relativa, O.R.</strong> <span class="cite">diapo 18</span>.</p>
+<p>La RD u Odds Ratio es <strong>comparar lo que concuerda con lo que no concuerda</strong>; "Odds" significa disparidad, diferencia, chance. En la habla hispana se ordena X por casos y controles e Y por exposición; en la anglosajona al revés. Primer paso: ubicar dónde está el caso y el control y luego hacer balance; interesa recordar las casillas concordantes y las discordantes <span class="cite">diapo 19</span>.</p>
+<p>Fórmula en la tabla tetracórica (factor causal en filas, + y −) <span class="cite">diapo 20</span>:</p>
+<pre><code>O.R. = (a x d) / (b x c)</code></pre>
+<p>El O.R. <strong>solamente puede ser calculado</strong> en problemas de salud de <strong>baja frecuencia</strong>, y la gran mayoría de los casos en salud son de baja frecuencia <span class="cite">diapo 20</span>.</p>
+<p>Cálculo del ejemplo (verificado contra la imagen de la diapo 16) <span class="cite">diapo 16</span>:</p>
+<pre><code>RD = (a x d) / (b x c) = (112 x 224) / (176 x 88) = 1,62     P-value = 0,05</code></pre>
+<p>Interpretación: <strong>los usuarios que fuman tienen un O.R. de 1,62 veces más riesgo de presentar Enfermedad Coronaria, con p-valor = 0,05</strong> <span class="cite">diapo 16, 21</span>.</p>
+
+</section><section id="sec-08-6-or-riesgo-relativo-y-razon-de-prevalencias" class="card">
+<div class="section-kicker"><span class="n">08</span> diapos 17-39</div>
+<h2>6. OR, riesgo relativo y razón de prevalencias</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 6. OR, riesgo relativo y razón de prevalencias" tabindex="0"><table>
+<thead>
+<tr>
+<th>Estadígrafo</th>
+<th>Dónde se calcula</th>
+<th>Qué compara</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Odds Ratio (RD u O.R.)</td>
+<td>Casos y controles</td>
+<td>Producto cruzado de concordantes sobre discordantes; proporciones de expuestos en casos versus controles <span class="cite">diapo 17-18</span></td>
+</tr>
+<tr>
+<td>Riesgo relativo</td>
+<td>Cohortes y experimentales (denominadores completos)</td>
+<td>No está en el material</td>
+</tr>
+<tr>
+<td>Razón de prevalencias</td>
+<td>Transversales</td>
+<td>No está en el material</td>
+</tr>
+</tbody>
+</table></div>
+<p>El material establece una distinción clave: al no disponer de un denominador, en casos y controles <strong>no se puede calcular directamente tasas de ataque ni incidencia</strong> de la enfermedad en los expuestos ni en los no expuestos, y por eso "no permite calcular riesgos directos" <span class="cite">diapo 39</span>. Esa es la razón práctica por la que se usa el OR en este diseño; la comparación formal de fórmulas con riesgo relativo y razón de prevalencias no está en el material.</p>
+
+</section><section id="sec-09-7-contrastacion-estadistica-los-tres-criterios-de-causalidad" class="card">
+<div class="section-kicker"><span class="n">09</span> diapos 9-23</div>
+<h2>7. Contrastación estadística: los tres criterios de causalidad</h2>
+<p>El OR de 1,62 solo da el hallazgo; para <strong>dar validez a los resultados</strong> se exigen tres criterios de causalidad <span class="cite">diapo 21-22</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 7. Contrastación estadística: los tres criterios de causalidad" tabindex="0"><table>
+<thead>
+<tr>
+<th>N°</th>
+<th>Criterio</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Fuerza de la asociación</td>
+<td>Es el valor intrínseco del O.R.: 3 es más fuerte y más sólido que 1,6. Pero nada dice que un nivel X sea cierto o falso, por eso hay que apoyar el O.R. con la determinación estadística de la diferencia; hay muchas pruebas de docimasia, la más usada es el <strong>Ji² o X²</strong> <span class="cite">diapo 21</span></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Significación estadística de la distribución</td>
+<td>Es un test de independencia; se necesita la dirección de la asociación, conocida por la delimitación de los <strong>intervalos de confianza</strong>; usualmente se trabaja con intervalo a ½ = 0,05 <span class="cite">diapo 22</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Cálculo de límites de confianza</td>
+<td>Límite inferior y límite superior <span class="cite">diapo 22</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>Escala de interpretación del OR <span class="cite">diapo 23</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 7. Contrastación estadística: los tres criterios de causalidad" tabindex="0"><table>
+<thead>
+<tr>
+<th>Valor del O.R.</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mayor que 1</td>
+<td>Asociación (+) con el daño</td>
+</tr>
+<tr>
+<td>Igual a 1 (punto medio)</td>
+<td>Valor de no asociación (numerador = 1)</td>
+</tr>
+<tr>
+<td>Menor que 1</td>
+<td>Asociación (−) respecto al daño</td>
+</tr>
+</tbody>
+</table></div>
+<p>El nivel de significación se trabaja con p-valor ≤ 0,05 <span class="cite">diapo 9, 23</span>.</p>
+
+</section><section id="sec-10-8-asociacion-no-es-causalidad" class="card">
+<div class="section-kicker"><span class="n">10</span> diapos 21-40</div>
+<h2>8. Asociación no es causalidad</h2>
+<p>El material lo dice de forma indirecta pero clara: el valor intrínseco del O.R. no basta, porque "no hay nada que nos diga que un nivel X es cierto o falso", y es necesario apoyar el O.R. con la determinación estadística de la diferencia <span class="cite">diapo 21</span>. Además, entre las desventajas del diseño está que es <strong>difícil establecer la relación causa-efecto</strong> <span class="cite">diapo 40</span>. Es decir, una asociación estadísticamente significativa no equivale por sí sola a causalidad: requiere los tres criterios de causalidad y sigue limitada por los sesgos del diseño <span class="cite">diapo 21-22, 40</span>. Un listado formal de criterios de causalidad (por ejemplo, Hill) no está en el material.</p>
+
+</section><section id="sec-11-9-apareamiento-de-los-controles-matching" class="card">
+<div class="section-kicker"><span class="n">11</span> diapos 33-37</div>
+<h2>9. Apareamiento de los controles (matching)</h2>
+<p>Para minimizar el diferencial de exposición entre casos y controles y acercarlo a un parecido existe la alternativa de <strong>equiparación de variables</strong>, también denominada <strong>matching</strong> de variable <span class="cite">diapo 33</span>. A menudo los controles son escogidos de tal forma que <strong>a cada caso corresponde un control igual en ciertas características previamente determinadas</strong>; este proceso se denomina apareamiento o elaboración de pares <span class="cite">diapo 34</span>.</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 9. Apareamiento de los controles (matching)" tabindex="0"><table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Variables más usadas</td>
+<td>Edad, sexo, NSE, estado civil, lugar de residencia; edad y sexo son las más utilizadas <span class="cite">diapo 35</span></td>
+</tr>
+<tr>
+<td>Regla general</td>
+<td>Cualquier variable puede escogerse para el apareamiento, desde el momento en que el investigador quiera excluir su efecto sobre los resultados <span class="cite">diapo 35</span></td>
+</tr>
+<tr>
+<td>Cómo decidir</td>
+<td>Depende de los objetivos del estudio y de las características de la enfermedad y de la población estudiada <span class="cite">diapo 36</span></td>
+</tr>
+<tr>
+<td>Advertencia</td>
+<td>Se debe <strong>evitar abusar del apareamiento</strong>, incluyendo más variables de las necesarias <span class="cite">diapo 36</span></td>
+</tr>
+<tr>
+<td>Costo del apareamiento</td>
+<td>Al restringir los controles a una característica igual a los casos, se <strong>anula la posibilidad de estudiar</strong> si esa característica es diferente en casos y controles <span class="cite">diapo 37</span></td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-12-10-sesgos" class="card">
+<div class="section-kicker"><span class="n">12</span> diapos 31-43</div>
+<h2>10. Sesgos</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 10. Sesgos" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sesgo</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sesgo de referencia (sesgo hospitalario)</td>
+<td>Berson (1920): las personas no tienen la misma probabilidad de ingresar a los hospitales de su jurisdicción; hay hospitales inaccesibles por problemas económicos, políticas de acceso o prestigio, lo que hace que los pacientes no sean comparables <span class="cite">diapo 41</span></td>
+</tr>
+<tr>
+<td>Sesgo de admisión</td>
+<td>Algunos hospitales tienen políticas de ingreso, por ejemplo cirróticos graves <span class="cite">diapo 42</span></td>
+</tr>
+<tr>
+<td>Sesgo del observador</td>
+<td>Que el investigador conozca la hipótesis puede llevar a un interrogatorio más detallado en los casos, detectando falsamente mayor exposición en ellos que en los controles <span class="cite">diapo 31</span></td>
+</tr>
+<tr>
+<td>Sesgo del observado</td>
+<td>Los casos tienen mayor tendencia que los controles a dar detalles sobre sus fuentes de exposición, por deseo de ayudar a dilucidar la causa o por haber tenido más tiempo para pensar en los posibles factores <span class="cite">diapo 32</span></td>
+</tr>
+<tr>
+<td>Sesgo de términos de la exposición</td>
+<td>Nombrado en la lista de sesgos, sin desarrollo <span class="cite">diapo 42</span></td>
+</tr>
+<tr>
+<td>Sesgo de la memoria de la persona</td>
+<td>Nombrado ("menoría"); también aparece como mayor sesgo de selección (memoria) en las desventajas <span class="cite">diapo 40, 42</span></td>
+</tr>
+<tr>
+<td>Sesgo de entrevista inducida</td>
+<td>La entrevista puede inducir respuesta y alterar el resultado <span class="cite">diapo 42</span></td>
+</tr>
+<tr>
+<td>Fraude</td>
+<td>La gente inventa datos <span class="cite">diapo 42</span></td>
+</tr>
+<tr>
+<td>Análisis estadístico inapropiado</td>
+<td>Epidemiólogo no apropiado <span class="cite">diapo 42</span></td>
+</tr>
+<tr>
+<td>Mala clasificación</td>
+<td>Asignar como sano al que es enfermo y como enfermo al sano; afecta la validez de la información <span class="cite">diapo 42</span></td>
+</tr>
+<tr>
+<td>Sesgo de selección</td>
+<td>Se puede seleccionar quién entra y dejar fuera a los menos enfermos <span class="cite">diapo 43</span></td>
+</tr>
+<tr>
+<td>Sesgo de no respuesta</td>
+<td>Algunas personas no contestan ciertas preguntas, por ejemplo tipo de vida sexual <span class="cite">diapo 43</span></td>
+</tr>
+<tr>
+<td>Sesgo del paciente hospitalizado</td>
+<td>El tiempo de hospitalización difiere (caso 3 meses, control 3-4 días): no son comparables en residencia, estadía ni duración de la enfermedad <span class="cite">diapo 43</span></td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-13-11-ventajas-y-desventajas" class="card">
+<div class="section-kicker"><span class="n">13</span> diapos 24-40</div>
+<h2>11. Ventajas y desventajas</h2>
+<p>Por consiguiente, para la gran mayoría de los epidemiólogos la gran mayoría de las cosas se pueden estudiar bajo el diseño de casos y controles: tiene ventajas importantes y sus desventajas son susceptibles de controlar <span class="cite">diapo 24</span>.</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 11. Ventajas y desventajas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Ventajas</th>
+<th>Desventajas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Útil para enfermedades raras o de latencia larga</td>
+<td>No es posible determinar directamente TI (tasa de incidencia)</td>
+</tr>
+<tr>
+<td>Explora varias causas para un mismo efecto</td>
+<td>Estudio con mayor sesgo de selección (memoria)</td>
+</tr>
+<tr>
+<td>Requiere menor muestra</td>
+<td>Difícil establecer la relación causa-efecto</td>
+</tr>
+<tr>
+<td>Rápidos y baratos</td>
+<td>Poco útiles si la frecuencia de exposición del factor causal es baja</td>
+</tr>
+<tr>
+<td>Sin problemas de ética</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="cite">diapo 40</span></p>
+
+</section><section id="sec-14-12-ejemplo-chileno-conductas-alimentarias-y-riesgo-de-los-cancer" class="card">
+<div class="section-kicker"><span class="n">14</span> diapo 25</div>
+<h2>12. Ejemplo chileno: conductas alimentarias y riesgo de los cánceres más frecuentes en Chile</h2>
+<p>El material presenta el artículo <strong>"Conductas alimentarias y riesgo de los cánceres más frecuentes en Chile"</strong>, Revista Chilena de Nutrición, Vol. 29, Suplemento N°1, octubre de 2002, como aplicación del estudio de casos y controles retrospectivo <span class="cite">diapo 25</span>. Los resultados y hallazgos del artículo no están en el material.</p>
+
+</section><section id="sec-15-13-conceptos-clave-y-siglas" class="card">
+<div class="section-kicker"><span class="n">15</span> diapos 8-41</div>
+<h2>13. Conceptos clave y siglas</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 13. Conceptos clave y siglas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Término o sigla</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Casos</td>
+<td>Personas enfermas del daño que se investiga <span class="cite">diapo 12</span></td>
+</tr>
+<tr>
+<td>Controles</td>
+<td>Grupo de sanos, al menos sin la enfermedad estudiada, expuestos como los casos pero que no se enfermaron <span class="cite">diapo 12</span></td>
+</tr>
+<tr>
+<td>Retrospectivo</td>
+<td>Parte de la variable dependiente (enfermedad) e investiga hacia atrás la exposición o variable independiente <span class="cite">diapo 12, 14</span></td>
+</tr>
+<tr>
+<td>Factor de riesgo</td>
+<td>Factor asociado a la enfermedad, causa desde un punto de vista probabilístico <span class="cite">diapo 10-11</span></td>
+</tr>
+<tr>
+<td>Factor protector</td>
+<td>Factor asociado a la salud (no a la enfermedad) <span class="cite">diapo 10</span></td>
+</tr>
+<tr>
+<td>Tabla tetracórica</td>
+<td>Tabla 2x2 de exposición por enfermedad con casillas a, b, c, d <span class="cite">diapo 14, 17</span></td>
+</tr>
+<tr>
+<td>Casillas concordantes</td>
+<td>A (enfermo expuesto) y D (sano no expuesto) <span class="cite">diapo 15</span></td>
+</tr>
+<tr>
+<td>Casillas discordantes</td>
+<td>B (enfermo no expuesto) y C (sano expuesto) <span class="cite">diapo 15</span></td>
+</tr>
+<tr>
+<td>O.R. / RD</td>
+<td>Odds Ratio o Desigualdad Relativa; "Odds" significa disparidad, diferencia, chance; OR = (a×d)/(b×c) <span class="cite">diapo 16, 18-19</span></td>
+</tr>
+<tr>
+<td>Mac Cool</td>
+<td>Autor al que se atribuye la creación del O.R. en los años 1940 <span class="cite">diapo 17</span></td>
+</tr>
+<tr>
+<td>Valor de no asociación</td>
+<td>O.R. = 1 (punto medio) <span class="cite">diapo 23</span></td>
+</tr>
+<tr>
+<td>Docimasia</td>
+<td>Prueba estadística de la diferencia; la más usada es el Ji² o X² <span class="cite">diapo 21</span></td>
+</tr>
+<tr>
+<td>Intervalo de confianza</td>
+<td>Delimita la dirección de la asociación, con límite inferior y superior <span class="cite">diapo 22</span></td>
+</tr>
+<tr>
+<td>Matching (apareamiento)</td>
+<td>Cada control corresponde a un caso igual en características predeterminadas <span class="cite">diapo 33-34</span></td>
+</tr>
+<tr>
+<td>Casos incidentes / prevalentes</td>
+<td>Casos nuevos versus casos añejos; su mezcla puede alterar el OR <span class="cite">diapo 29</span></td>
+</tr>
+<tr>
+<td>Sesgo hospitalario (Berson, 1920)</td>
+<td>Distinta probabilidad de ingreso a los hospitales de la jurisdicción <span class="cite">diapo 41</span></td>
+</tr>
+<tr>
+<td>VD / VI</td>
+<td>Variable dependiente (efecto, enfermedad) y variable independiente (exposición) <span class="cite">diapo 8, 14</span></td>
+</tr>
+<tr>
+<td>NSE</td>
+<td>Nivel socioeconómico, variable frecuente de apareamiento <span class="cite">diapo 35</span></td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-16-14-preguntas-probables" class="card">
+<div class="section-kicker"><span class="n">?</span> Autoevaluación</div>
+<h2>14. Preguntas probables</h2>
+<ol class="exam-list">
+<li><strong>¿Qué tipo de estudio es casos y controles dentro de la clasificación de investigaciones epidemiológicas?</strong> Observacional, analítico y retrospectivo, con selección de sujetos a partir del efecto <span class="cite">diapo 3</span>.</li>
+<li><strong>¿Por qué el diseño se denomina retrospectivo?</strong> Porque comienza por la variable dependiente (la enfermedad) e investiga retrospectivamente la exposición o variable independiente; el modelo de análisis le da esa condición <span class="cite">diapo 13-14</span>.</li>
+<li><strong>¿Cuál es la finalidad del diseño de casos y controles?</strong> Comparar casos con controles para establecer factores de riesgo o factores protectores entre una exposición y una enfermedad, expresado como O.R. con p-valor ≤ 0,05 <span class="cite">diapo 9</span>.</li>
+<li><strong>Complete la tabla 2x2 del ejemplo de tabaquismo y enfermedad coronaria.</strong> Casos: 112 fumadores (a), 88 no fumadores (c), total 200; controles: 176 fumadores (b), 224 no fumadores (d), total 400 <span class="cite">diapo 14</span>.</li>
+<li><strong>¿Cuáles son las casillas concordantes y cuáles las discordantes?</strong> Concordantes: A (enfermo expuesto) y D (sano no expuesto); discordantes: B (enfermo no expuesto) y C (sano expuesto) <span class="cite">diapo 15</span>.</li>
+<li><strong>Escriba la fórmula del Odds Ratio y calcúlela para el ejemplo.</strong> OR = (a×d)/(b×c) = (112×224)/(176×88) = 1,62 <span class="cite">diapo 16</span>.</li>
+<li><strong>¿Cómo se interpreta un OR de 1,62 con p-valor 0,05?</strong> Los que fuman tienen 1,62 veces más riesgo de presentar enfermedad coronaria que los que no fuman <span class="cite">diapo 16, 21</span>.</li>
+<li><strong>¿Quién creó el O.R. y a partir de qué?</strong> Mac Cool, en los años 1940, como producto cruzado de las casillas concordantes dividido en el producto cruzado de las casillas discordantes, calculable desde la tabla tetracórica <span class="cite">diapo 17</span>.</li>
+<li><strong>¿Qué tres criterios de causalidad se exigen para validar el resultado?</strong> Fuerza de la asociación (valor intrínseco del O.R.), significación estadística de la distribución (test de independencia, Ji² o X², con intervalos de confianza) y cálculo de límites de confianza inferior y superior <span class="cite">diapo 21-22</span>.</li>
+<li><strong>¿Por qué se usa el OR en enfermedades de baja frecuencia?</strong> Porque el O.R. solamente puede calcularse ante problemas de salud de baja frecuencia, y la gran mayoría de los casos en salud son de baja frecuencia <span class="cite">diapo 20</span>.</li>
+<li><strong>¿Qué significa un OR mayor que 1, igual a 1 y menor que 1?</strong> Mayor que 1: asociación (+) con el daño; igual a 1: valor de no asociación (punto medio); menor que 1: asociación (−) respecto al daño <span class="cite">diapo 23</span>.</li>
+<li><strong>¿Por qué no se pueden calcular riesgos directos en casos y controles?</strong> Al no disponer de un denominador no se pueden calcular directamente tasas de ataque ni incidencia en expuestos y no expuestos <span class="cite">diapo 39</span>.</li>
+<li><strong>¿Qué variables se usan con más frecuencia para el apareamiento y qué riesgo tiene abusar de él?</strong> Edad, sexo, NSE, estado civil y lugar de residencia (edad y sexo las más usadas); abusar, incluyendo más variables de las necesarias, y al igualar una característica se anula la posibilidad de estudiarla en casos y controles <span class="cite">diapo 35-37</span>.</li>
+<li><strong>¿Qué es el sesgo del observador y cómo se produce?</strong> Que el investigador que conoce la hipótesis interrogue más detalladamente a los casos, detectando falsamente mayor exposición en ellos que en los controles <span class="cite">diapo 31</span>.</li>
+<li><strong>¿En qué consiste el sesgo del observado?</strong> Los casos tienden a dar más detalles sobre sus fuentes de exposición que los controles, por deseo de ayudar a dilucidar la causa o por haber tenido más tiempo para pensar en los factores <span class="cite">diapo 32</span>.</li>
+<li><strong>¿Cuál es la regla para elegir controles cuando los casos provienen de una comunidad?</strong> Tomar una muestra representativa de la población donde se originaron los casos <span class="cite">diapo 31</span>.</li>
+<li><strong>¿Por qué un diabético u obeso con glicemia normal no sirve como control?</strong> Porque los controles no solo deben ser no enfermos del daño, sino tampoco tener condiciones relacionadas; en un obeso la posibilidad de ser diabético es alta <span class="cite">diapo 38</span>.</li>
+<li><strong>Enumere tres ventajas y tres desventajas del diseño.</strong> Ventajas: útil en enfermedades raras o de latencia larga, explora varias causas para un mismo efecto, menor muestra, rápido y barato, sin problemas de ética. Desventajas: no determina directamente la tasa de incidencia, mayor sesgo de selección (memoria), difícil establecer causa-efecto, poco útil si la exposición es poco frecuente <span class="cite">diapo 40</span>.</li>
+<li><strong>¿Qué contiene el sesgo hospitalario de Berson (1920)?</strong> Las personas no tienen la misma probabilidad de ingresar a los hospitales de su jurisdicción por problemas económicos, políticas de acceso o prestigio, lo que hace los pacientes no comparables <span class="cite">diapo 41</span>.</li>
+<li><strong>¿Qué problemas de categorización de casos pueden alterar el OR?</strong> Criterios diagnósticos no estandarizados, la fuente de obtención de los casos y mezclar casos incidentes con prevalentes (casos nuevos con casos añejos), lo que puede llevar a un O.R. = 1 <span class="cite">diapo 28-29</span>.</li>
+</ol>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Epidemiología y Salud Pública · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en las clases del Certamen 2 y en las normas citadas. No se distribuyen los PDF ni los PPT originales.</p>
+  <p><a href="index.html">Índice del Certamen 2</a> &nbsp;·&nbsp; <a href="../index.html">Portada</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>

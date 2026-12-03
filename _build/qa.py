@@ -67,10 +67,10 @@ for p in MANIFEST:
 if QUIZ.exists():
     data = json.loads(QUIZ.read_text(encoding="utf-8"))
     qs = data["preguntas"]
-    if len(qs) != 45:
+    if len(qs) != 90:
         errors.append(f"cuestionario: {len(qs)} preguntas")
     ids = [q["id"] for q in qs]
-    if ids != [f"c2-{i:02d}" for i in range(1, 46)]:
+    if ids != [f"c2-{i:02d}" for i in range(1, 91)]:
         errors.append("cuestionario: ids no correlativos")
     for q in qs:
         if len(q["alternativas"]) != 5:

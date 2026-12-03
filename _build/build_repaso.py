@@ -89,16 +89,90 @@ GROUPS = [
         ],
     },
     {
-        "key": "integrador",
+        "key": "indicadores",
         "num": 4,
+        "file": "04_Indicadores.html",
+        "title": "Indicadores y Medidas de Frecuencia",
+        "subtitle": "Demografía, tasas, incidencia y prevalencia",
+        "alcance": "Indicadores Demográficos y Medidas de Frecuencia, 109 diapositivas. Quince preguntas generales.",
+        "esqueleto": [
+            "La demografía estudia tamaño, estructura, evolución y características de la población.",
+            "Los números absolutos dimensionan, pero no permiten inferir riesgo; para comparar se usan razones, proporciones y tasas.",
+            "Toda tasa necesita numerador, denominador, base y referencia de tiempo, lugar y persona.",
+            "Mortalidad general, natalidad y mortalidad infantil son tasas brutas o específicas con interpretaciones distintas.",
+            "La incidencia mide casos nuevos y riesgo; la densidad de incidencia incorpora el tiempo en riesgo.",
+            "La prevalencia mide casos existentes; se relaciona con incidencia y duración: prevalencia aproximadamente incidencia por duración.",
+            "La letalidad es la proporción de enfermos que mueren por esa enfermedad.",
+            "Un buen indicador debe ser disponible, simple, válido, confiable, sensible y específico.",
+        ],
+    },
+    {
+        "key": "disenos",
+        "num": 5,
+        "file": "05_Disenos.html",
+        "title": "Diseños Descriptivos y Experimentales",
+        "subtitle": "Serie de casos, transversal, ENS y ensayo clínico",
+        "alcance": "Diseños Descriptivos, Transversales y Experimentales, 30 diapositivas. Doce preguntas generales.",
+        "esqueleto": [
+            "Tres familias: descriptivos, analíticos observacionales y experimentales.",
+            "Se clasifican con dos preguntas: el investigador asigna la exposición y existe grupo de comparación.",
+            "Reporte y serie de casos describen pacientes sin comparación; detectan lo nuevo pero no prueban hipótesis.",
+            "Los ecológicos comparan grupos y pueden caer en falacia ecológica.",
+            "El transversal mide exposición y enfermedad una sola vez y estima prevalencia; no establece temporalidad.",
+            "El transversal analítico compara prevalencias y calcula razón de prevalencias.",
+            "El ensayo aleatorizado asigna la intervención al azar, enmascara y sigue a los grupos hacia el futuro.",
+            "Las fases I a IV responden seguridad, dosis, eficacia y vigilancia poblacional.",
+        ],
+    },
+    {
+        "key": "casos-controles",
+        "num": 6,
+        "file": "06_Casos_Controles.html",
+        "title": "Casos y Controles",
+        "subtitle": "OR, tabla 2x2 y sesgo de recuerdo",
+        "alcance": "Diseño de Casos y Controles, 44 diapositivas. Diez preguntas generales.",
+        "esqueleto": [
+            "Es un diseño observacional y retrospectivo: parte de la enfermedad y busca la exposición.",
+            "Compara casos enfermos con controles sanos, idealmente del mismo origen y con criterios explícitos.",
+            "La tabla 2x2 ordena expuestos y no expuestos en casos y controles.",
+            "El odds ratio se calcula OR = (a x d) / (b x c) y estima la asociación.",
+            "Un OR mayor que 1 sugiere asociación positiva; menor que 1, asociación negativa o protectora.",
+            "El OR no es riesgo relativo ni razón de prevalencias; se usa cuando la enfermedad es poco frecuente.",
+            "El chi cuadrado y el intervalo de confianza evalúan la precisión, no prueban causalidad.",
+            "Los sesgos principales son selección, información y recuerdo; el apareamiento busca controlar confusión.",
+        ],
+    },
+    {
+        "key": "cohortes",
+        "num": 7,
+        "file": "07_Cohortes.html",
+        "title": "Cohortes",
+        "subtitle": "RR, seguimiento y salud ocupacional",
+        "alcance": "Diseño de Cohortes, 27 diapositivas. Ocho preguntas generales.",
+        "esqueleto": [
+            "La cohorte es un grupo con una característica común que se sigue en el tiempo.",
+            "Es un diseño observacional, analítico y habitualmente prospectivo: parte de la exposición y busca el efecto.",
+            "Los individuos están libres de la enfermedad al inicio y se comparan expuestos con no expuestos.",
+            "La tabla 2x2 permite calcular incidencia en expuestos y no expuestos.",
+            "El riesgo relativo es la razón entre ambas incidencias: RR = incidencia expuestos / incidencia no expuestos.",
+            "El intervalo de confianza del RR ayuda a juzgar la precisión y si el valor 1 queda o no incluido.",
+            "Los sesgos aparecen al seleccionar, durante el seguimiento y por confusión.",
+            "Ventajas: temporalidad clara y varios desenlaces; límites: costo, duración y pérdidas de seguimiento.",
+        ],
+    },
+    {
+        "key": "integrador",
+        "num": 8,
         "file": "99_Integrador.html",
         "title": "Integrador transversal",
-        "subtitle": "Promoción, diagnóstico y vigilancia a la vez",
-        "alcance": "Cierre del certamen. Preguntas que cruzan las tres clases.",
+        "subtitle": "Promoción, diagnóstico, vigilancia y diseños a la vez",
+        "alcance": "Cierre del certamen. Preguntas que cruzan todas las clases.",
         "esqueleto": [
-            "Las tres clases comparten los determinantes sociales como eje.",
+            "Las clases comparten los determinantes sociales y la medición de la salud como eje.",
             "La participación comunitaria aparece como estrategia de PS, método del DSS y retroalimentación de la vigilancia.",
             "El DSS aporta las prioridades que la PS interviene y que la vigilancia monitorea.",
+            "Los indicadores permiten comparar territorios y sostener decisiones de planificación.",
+            "El diseño del estudio define qué pregunta puede responderse: describir, asociar, predecir o evaluar una intervención.",
             "La notificación obligatoria es fuente de datos del DSS y disparador de la acción de salud pública.",
             "Las ECNT muestran el cambio de escala: de la notificación en horas a la serie temporal en años.",
         ],
@@ -176,7 +250,7 @@ def render(group: dict, questions: list[dict], total_by_group: dict[str, int]) -
 </section>
 <section id="sec-02-esqueleto" class="card">
   <div class="section-kicker"><span class="n">02</span> Esqueleto</div>
-  <h2>Los cruces entre las tres clases</h2>
+  <h2>Los cruces entre todas las clases</h2>
   <ol type="1">
 {''.join(f'    <li>{html.escape(x)}</li>{chr(10)}' for x in group['esqueleto'])}  </ol>
 </section>
@@ -217,7 +291,7 @@ def render(group: dict, questions: list[dict], total_by_group: dict[str, int]) -
             ("Preguntas", str(len(questions))),
             ("Fuente", "Clases del Certamen 2"),
             ("Citas", "por diapositiva"),
-            ("Tema", f"{n} de 4"),
+            ("Tema", f"{n} de 8"),
         ],
         "index.html",
         "Todos los temas",
@@ -264,7 +338,7 @@ def index(total: int) -> None:
     <li>Lee el <strong>esqueleto</strong> del tema: es la columna vertebral en pocas líneas.</li>
     <li>Contesta en voz alta y abre la respuesta solo después de intentarlo.</li>
     <li>Si fallas, vuelve a la guía en la sección que indica la cita.</li>
-    <li>Cierra con el <strong>integrador</strong>, que cruza las tres clases.</li>
+    <li>Cierra con el <strong>integrador</strong>, que cruza todas las clases.</li>
   </ol>
   <div class="keybox"><span class="box-title">Cuestionario</span>
     El <a href="../c2/cuestionario.json" download>cuestionario de {total} preguntas</a> en formato QuestApp sirve para practicar con alternativas y corrección automática.
@@ -276,7 +350,7 @@ def index(total: int) -> None:
         "Repaso general<br>por tema",
         f"{total} preguntas generales con respuesta razonada y cita, más el integrador transversal.",
         [
-            ("Temas", "4"),
+            ("Temas", "8"),
             ("Preguntas", str(total)),
             ("Fuente", "Clases del Certamen 2"),
             ("Ramo", "Epidemiología y Salud Pública · UBB 2026-2"),

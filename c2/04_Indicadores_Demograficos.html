@@ -1,0 +1,1366 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indicadores Demográficos y Medidas de Frecuencia · Epidemiología UBB</title>
+<meta name="description" content="Indicadores Demográficos y Medidas de Frecuencia. Guía del Certamen 2 con citas por diapositiva.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' fill='%23ccfbf1' text-anchor='middle'%3EEP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Indicadores Demográficos y Medidas de Frecuencia · Epidemiología UBB">
+<meta property="og:description" content="Indicadores Demográficos y Medidas de Frecuencia. Guía del Certamen 2 con citas por diapositiva.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#0f766e;
+    --brand-2:#0d9488;
+    --brand-3:#ccfbf1;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#06201f 0%,#0b3b38 55%,#0d9488 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#0f766e;background:#ccfbf1;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#0f766e;
+  --brand-2:#0d9488;
+  --brand-3:#ccfbf1;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Epidemiología y Salud Pública</p>
+    <h1>Indicadores Demográficos y Medidas de Frecuencia</h1>
+    <p class="lede">Guía 04 de 07. Demografía, tasas, incidencia, prevalencia, letalidad y ejercicios de cálculo. 143 citas por diapositiva y 88 filas de tabla.</p>
+    <div class="meta-grid"><div><span>Guía</span><strong>04 de 07</strong></div><div><span>Diapositivas</span><strong>1-109</strong></div><div><span>Citas</span><strong>143</strong></div><div><span>Filas de tabla</span><strong>88</strong></div><div><span>Fuente</span><strong>Indicadores y medidas, 109 diapositivas</strong></div><div><span>Ramo</span><strong>Epidemiología y Salud Pública · UBB 2026-2</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="#alcance">Empezar por el alcance</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-lo-esencial-en-60-segundos">Lo esencial en 60 segundos</a></li>
+        <li><a href="#alcance">Alcance y método</a></li>
+        <li><a href="#sec-03-1-salud-publica-salud-enfermedad-y-epidemiologia">1. Salud Pública, salud, enfermedad y epidemiología</a></li>
+        <li><a href="#sec-04-2-demografia">2. Demografía</a></li>
+        <li><a href="#sec-05-3-numeros-absolutos-razones-proporciones-e-importancia-relativa">3. Números absolutos, razones, proporciones e importancia relativa</a></li>
+        <li><a href="#sec-06-4-indicadores-de-salud-y-tasas">4. Indicadores de salud y tasas</a></li>
+        <li><a href="#sec-07-5-estructura-de-la-poblacion-indices-y-piramides">5. Estructura de la población: índices y pirámides</a></li>
+        <li><a href="#sec-08-6-incidencia">6. Incidencia</a></li>
+        <li><a href="#sec-09-7-prevalencia">7. Prevalencia</a></li>
+        <li><a href="#sec-10-8-letalidad">8. Letalidad</a></li>
+        <li><a href="#sec-11-9-niveles-de-prevencion">9. Niveles de prevención</a></li>
+        <li><a href="#sec-12-10-ejercicios-numericos-del-material-resueltos-paso-a-paso">10. Ejercicios numéricos del material, resueltos paso a paso</a></li>
+        <li><a href="#sec-13-11-sintesis">11. Síntesis</a></li>
+        <li><a href="#sec-14-conceptos-clave-y-siglas">Conceptos clave y siglas</a></li>
+        <li><a href="#sec-15-preguntas-probables">Preguntas probables</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html" title="Índice C2">Índice C2</a>
+        <a href="03_Vigilancia_Epidemiologica.html" title="Vigilancia Epidemiológica y Notificación Obligatoria">03</a>
+        <a href="05_Disenos_Descriptivos.html" title="Diseños Descriptivos, Transversales y Experimentales">05</a>
+        <a href="../repaso/index.html" title="Repaso general">Repaso</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-lo-esencial-en-60-segundos" class="card">
+<div class="section-kicker"><span class="n">★</span> Repaso rápido</div>
+<h2>Lo esencial en 60 segundos</h2>
+<div class="keybox"><span class="box-title">Si solo te llevas estas ideas</span><ul>
+<li>Salud Pública es la preocupación de los gobiernos por la salud de los pueblos (Shattuck, 1848-1850, inicio como filosofía social y política de gobierno); salud OMS 1946 es completo bienestar físico, mental y social, no solo ausencia de enfermedad <span class="cite">diapo 4-6</span>.</li>
+<li>Epidemiología: antigua (2000 a.C. a 1850, Hipócrates, teorías miasmática y contagionista, términos endémico y epidémico), moderna (1850 a 1950, John Snow, Doll y Bradford Hill: fumar y cáncer) y actual (1950 a hoy: promoción de la salud y autocuidado, Carta de Ottawa 1986) <span class="cite">diapo 10-12</span>.</li>
+<li>La descriptiva estudia situaciones en condiciones normales y genera hipótesis; la analítica las verifica con un diseño específico (análisis bivariado y multivariado, chi2 y Anova con p menor a 0,05) <span class="cite">diapo 18-20</span>.</li>
+<li>Demografía cuantitativa: dimensión, estructura, evolución y características generales; cualitativa: biológico, social, económico, político y filosófico <span class="cite">diapo 22-23</span>.</li>
+<li>Los números absolutos dimensionan un evento pero <strong>no permiten inferir riesgo</strong>; solo al relacionarlos con la población surgen tasas, razones y proporciones <span class="cite">diapo 33, 35</span>.</li>
+<li>Solo las tasas miden riesgo; toda tasa debe declararse en tiempo, lugar y persona, y las brutas se multiplican por 1.000, las de mortalidad materna por 10.000 y las chicas por 100.000 <span class="cite">diapo 61, 108</span>.</li>
+<li>Incidencia mide cambio (casos nuevos, medida de riesgo): acumulada (proporción, riesgo) y densidad (velocidad, personas-año); prevalencia cuenta casos antiguos y nuevos y se aproxima a Incidencia x Duración <span class="cite">diapo 79, 82, 95, 97</span>.</li>
+<li>Un buen indicador es disponible, simple, válido, confiable, sensible y específico; prevención en niveles primaria, secundaria, terciaria y cuaternaria <span class="cite">diapo 52, 102</span>.</li>
+</ul></div>
+
+</section><section id="alcance" class="card">
+<div class="section-kicker"><span class="n">00</span> Alcance y método</div>
+<h2>Alcance y método</h2>
+<blockquote>
+<p><strong>Fuente:</strong> <code>1. CLASE MEDICINA INDICADORES DEMOGRAFICOS . INDICADORES DE SALUD ENFERMEDAD . ANA P..ppt</code> (Profesora Ana Pincheira R., asignatura Epidemiología y Salud Pública), texto extraído a marcadores de diapositiva, 109 diapositivas en total. <strong>Cubre:</strong> diapositivas 1 a 109: salud pública y salud/enfermedad, historia y evolución de la epidemiología, epidemiología descriptiva y analítica, demografía (definiciones, censo y encuesta, movimientos naturales, ciclo vital, conferencias de población), números absolutos y su limitación, frecuencias, proporciones, porcentajes e importancia relativa, indicadores de salud, tasas brutas y específicas con ejemplos numéricos de Chile 2015, estructura de población e índices, pirámides, incidencia acumulada y densidad, prevalencia, letalidad y niveles de prevención. <strong>Queda fuera:</strong> contenido que el material muestra solo como imagen sin dato evaluable legible (mapas y gráficos de tendencia en las diapositivas 9, 64, 73, 75 y 100, separadores como 30, 32, 34, 62, 70, 78, 84, 88 y 98, y el esquema de niveles de atención de la diapo 101); el detalle de cada conferencia ONU de la diapo 31 está solo en esquema. <strong>Diapositivas de portada, objetivos, separadores, bibliografía y gráficos sin dato evaluable:</strong> 1, 3, 9, 13, 30, 32, 34, 41, 48, 49, 55, 62, 64, 70, 73, 75, 78, 81, 84, 88, 93, 100 y 103 a 107; se citan aquí para dejar explícita la cobertura y no se usan como contenido evaluable <span class="cite">diapo 1, 3, 9, 13, 30, 32, 34, 41, 48, 49, 55, 62, 64, 70, 73, 75, 78, 81, 84, 88, 93, 100, 103-107</span>. <strong>Diapositivas sin texto extraíble resueltas por lectura visual (PNG a 150 ppp):</strong> 10 (línea de tiempo de la evolución de la epidemiología: antigua 2000 a.C. a 1850 con Hipócrates, epidemias de cólera y TBC; moderna 1850 a 1950 con John Snow, enfermedades agudas y crónicas, Doll y Austin Bradford Hill, fumar y cáncer; actual 1950 a actualidad, promoción de la salud y autocuidado, John Last), 16 (determinantes para la salud: biología humana, medio ambiente, estilo de vida y sistema sanitario, con gráficos de torta comparando importancia del factor y gasto público, estudio 1977 en USA), 17 (factores que determinan el nivel de salud: sistema social 50%, sistema de salud y atención 25%, factores biológicos 15%, ambiente físico 10%, fuente Canadian Institute for Advanced Research), 18 (mapa de epidemiología: descriptiva con análisis univariado, indicadores de salud y variables cualitativas y cuantitativas; analítica con análisis bivariado y multivariado, chi2 y Anova, p menor a 0,05), 65 (Clasificación Internacional de Enfermedades CIE 10, con porcentajes de defunciones por grupos de causas C00 a Y98 en la Región del Biobío, años 1997 y 2003) y 99 (letalidad por SIDA en Chile: parte en 66,6% en 1984 y baja de forma sostenida hasta 13,1% en 2003). Todas aportan contenido evaluable y están integradas en el texto.</p>
+</blockquote>
+
+</section><section id="sec-03-1-salud-publica-salud-enfermedad-y-epidemiologia" class="card">
+<div class="section-kicker"><span class="n">03</span> diapos 2-20</div>
+<h2>1. Salud Pública, salud, enfermedad y epidemiología</h2>
+<p>Los conocimientos en salud y enfermedad se deben a la contribución de las ciencias biológicas, las ciencias sociales, la economía, los indicadores de gestión en salud, la demografía y la bioestadística <span class="cite">diapo 2</span>.</p>
+<p>La palabra epidemiología viene del griego: <strong>epi</strong> significa sobre, <strong>demos</strong> significa gente y <strong>logos</strong> significa conocimiento o ciencia. La diapositiva la define como análisis multidisciplinario de la clínica, la bioestadística, las ciencias sociales y la investigación científica <span class="cite">diapo 8</span>.</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 1. Salud Pública, salud, enfermedad y epidemiología" tabindex="0"><table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Definición del material</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Salud Pública (Shattuck, 1848-1850)</td>
+<td>Inicio como filosofía social, práctica administrativa y política de gobierno; Terris (1982): actividad de gobierno y social, multidisciplinaria, con implicaciones de toda la sociedad <span class="cite">diapo 4</span></td>
+</tr>
+<tr>
+<td>Salud Pública (definición breve)</td>
+<td>Es la preocupación de los gobiernos de la salud de los pueblos <span class="cite">diapo 5</span></td>
+</tr>
+<tr>
+<td>Salud (OMS, 1946)</td>
+<td>Completo bienestar físico, mental y social, y no solo la ausencia de enfermedades e invalideces <span class="cite">diapo 6</span></td>
+</tr>
+<tr>
+<td>Enfermedad (OMS, 1946)</td>
+<td>Alteración o desviación del estado fisiológico en una o varias partes del cuerpo, por causas en general conocidas, manifestada por síntomas y signos característicos, y cuya evolución es más o menos previsible <span class="cite">diapo 7</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="evolución-de-la-epidemiología">Evolución de la epidemiología</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 1. Salud Pública, salud, enfermedad y epidemiología" tabindex="0"><table>
+<thead>
+<tr>
+<th>Período</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Antigua (2000 a.C. a 1850)</td>
+<td>Hipócrates (460 a 385 a.C.), principal representante médico; teorías miasmática y contagionista; usó endémico y epidémico para explicar cuándo los padecimientos eran o no propios de un lugar; atribuyó la aparición de enfermedades a falta de actividad física y falta de moderación en la dieta <span class="cite">diapo 10, 12</span></td>
+</tr>
+<tr>
+<td>Moderna (1850 a 1950)</td>
+<td>John Snow (cólera); Doll y Austin Bradford Hill (fumar y cáncer); el foco pasa a enfermedades agudas y crónicas <span class="cite">diapo 10</span></td>
+</tr>
+<tr>
+<td>Actual (1950 a la actualidad)</td>
+<td>Carta de Ottawa (Canadá, 1986): promoción de la salud y autocuidado; Chile 2000, Reforma de Salud; 2014, objetivos de promoción de la salud <span class="cite">diapo 11</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="descriptiva-vs-analítica">Descriptiva vs analítica</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 1. Salud Pública, salud, enfermedad y epidemiología" tabindex="0"><table>
+<thead>
+<tr>
+<th>Característica</th>
+<th>Epidemiología descriptiva</th>
+<th>Epidemiología analítica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Qué hace</td>
+<td>Estudia situaciones que ocurren en condiciones normales, más que en situaciones experimentales</td>
+<td>Etapa de verificación de hipótesis: con suficiente evidencia, aplica un diseño de investigación específico para validar o no la hipótesis</td>
+</tr>
+<tr>
+<td>Producto</td>
+<td>Generación de hipótesis</td>
+<td>Validación o rechazo de la hipótesis</td>
+</tr>
+<tr>
+<td>Análisis</td>
+<td>Univariado; indicadores de salud; variables cualitativas (sexo, frecuencias dicotómicas y politómicas) y cuantitativas (edad, MTC, medidas de dispersión y posición)</td>
+<td>Bivariado y multivariado: chi2 y Anova, p menor a 0,05 <span class="cite">diapo 18-20</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>La distinción práctica: la descriptiva genera hipótesis, la analítica las pone a prueba con un diseño <span class="cite">diapo 19-20</span>.</p>
+<h3 id="determinantes-sociales-de-la-salud">Determinantes sociales de la salud</h3>
+<p>Marc Lalonde, en 1974, desarrolló el esquema de Laframboise en el documento "Nuevas perspectivas de la salud de los canadienses"; los cuatro determinantes son <span class="cite">diapo 14-15</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 1. Salud Pública, salud, enfermedad y epidemiología" tabindex="0"><table>
+<thead>
+<tr>
+<th>Determinante</th>
+<th>Componentes</th>
+<th>Modificabilidad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Biología humana</td>
+<td>Edad, genética, envejecimiento</td>
+<td>Modificable</td>
+</tr>
+<tr>
+<td>Medio ambiente</td>
+<td>Contaminación física, química, biológica, socio-cultural, educación, empleo, trabajo</td>
+<td>Modificables</td>
+</tr>
+<tr>
+<td>Sistema de asistencia sanitaria</td>
+<td>Accesibilidad, financiamiento, calidad</td>
+<td>Modificables</td>
+</tr>
+<tr>
+<td>Estilo de vida</td>
+<td>Conductas de salud: alimentación, obesidad, ejercicio físico, consumo de tabaco, alcohol, drogas</td>
+<td>Más modificables</td>
+</tr>
+</tbody>
+</table></div>
+<p>El más modificable es el estilo de vida <span class="cite">diapo 15</span>. Visualmente, en el estudio de 1977 en USA el estilo de vida es el factor de mayor importancia en la salud pero el de menor gasto público, mientras el sistema sanitario concentra el gasto <span class="cite">diapo 16</span>. En otra versión del gráfico (fuente Canadian Institute for Advanced Research): sistema social 50%, sistema de salud y atención de enfermedad 25%, factores biológicos 15% y ambiente físico 10% <span class="cite">diapo 17</span>.</p>
+
+</section><section id="sec-04-2-demografia" class="card">
+<div class="section-kicker"><span class="n">04</span> diapos 21-77</div>
+<h2>2. Demografía</h2>
+<p>Demografía cuantitativa: ciencia que estudia las poblaciones humanas desde el punto de vista de <strong>dimensión, estructura, evolución y características generales</strong> <span class="cite">diapo 22</span>. Cualitativa: desde el punto de vista <strong>biológico, social, económico, político y filosófico</strong> <span class="cite">diapo 23</span>. En su definición estadística, es el estudio de las poblaciones humanas según su estado y distribución en un momento determinado o según su evolución histórica; mortalidad, morbilidad, fecundidad, migraciones e inmigraciones internacionales afectan el crecimiento y la distribución por edades, dando lugar a la disminución, estancamiento o expansión de diferentes grupos, que articulan demandas diferenciadas; tomar conciencia de cómo envejece la población es aproximarse al conocimiento de las necesidades sociales, económicas, previsionales y de salud que los países deberán afrontar <span class="cite">diapo 24</span>.</p>
+<p>Características habitualmente analizadas: biológicas (sexo, edad), económicas (tipo de actividad, ocupación, rama de actividad, categoría ocupacional), educativas (alfabetismo, nivel de instrucción, asistencia escolar), sociales (estado civil), étnicas y de distribución territorial o geográfica (lugar de residencia, densidad de población) <span class="cite">diapo 25</span>.</p>
+<h3 id="censo-vs-encuesta">Censo vs encuesta</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 2. Demografía" tabindex="0"><table>
+<thead>
+<tr>
+<th>Instrumento</th>
+<th>Definición</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Censo de población</td>
+<td>Recuento simultáneo y total de toda la población que habita un determinado territorio <span class="cite">diapo 28</span></td>
+</tr>
+<tr>
+<td>Encuesta</td>
+<td>Recuento parcial de sujetos, con un fin determinado <span class="cite">diapo 28</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="movimientos-naturales-y-ciclo-vital">Movimientos naturales y ciclo vital</h3>
+<p>Los movimientos naturales de la población son aquellos que muestran el crecimiento o descenso del número de habitantes atendiendo únicamente a los nacimientos y las defunciones. La tasa cruda de natalidad indica cuántas personas nacen por cada 1.000 habitantes; natalidad alta: sobre 30; moderada: entre 15 y 30; baja: bajo 15 <span class="cite">diapo 27</span>.</p>
+<p>El ciclo vital humano resume los hechos demográficos en un esquema que va desde el nacimiento (con gestación, embarazo, muerte fetal, mortalidad infantil, enfermedades e infertilidad) a la adultez (formación y disolución de parejas, defunciones, migraciones) <span class="cite">diapo 26</span>.</p>
+<h3 id="referencias-y-conferencias-de-población">Referencias y conferencias de población</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 2. Demografía" tabindex="0"><table>
+<thead>
+<tr>
+<th>Referencia</th>
+<th>Dato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tamaño de población (millones, ONU/CELADE)</td>
+<td>Chile: 6 (1950), 15 (2000), 22 (2050); Mundo: 2.521, 6.055, 8.909 <span class="cite">diapo 29</span></td>
+</tr>
+<tr>
+<td>Bucarest 1974</td>
+<td>"El desarrollo es el mejor anticonceptivo" <span class="cite">diapo 31</span></td>
+</tr>
+<tr>
+<td>México 1984</td>
+<td>Cooperación internacional y calidad de vida <span class="cite">diapo 31</span></td>
+</tr>
+<tr>
+<td>El Cairo 1994</td>
+<td>Derechos reproductivos y aborto, plan de acción de 20 años; los gobiernos participantes dijeron que la investigación en población debe ser incorporada <span class="cite">diapo 31</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>Transición demográfica: el material la enuncia como el marco de los hechos demográficos en Chile <span class="cite">diapo 21</span> y la menciona al describir las pirámides ("países que casi han terminado la transición demográfica", ej. Suecia y Francia) <span class="cite">diapo 77</span>; no está en el material una definición formal de sus etapas.</p>
+
+</section><section id="sec-05-3-numeros-absolutos-razones-proporciones-e-importancia-relativa" class="card">
+<div class="section-kicker"><span class="n">05</span> diapos 33-76</div>
+<h2>3. Números absolutos, razones, proporciones e importancia relativa</h2>
+<p>En salud pública las cifras absolutas solo se usan para conocer el número de vacunas o kilos de leche; adquieren mayor relevancia si se relacionan con el tamaño de la población de la cual provienen, dando origen a tasas, razones y proporciones <span class="cite">diapo 33</span>. Los números absolutos son útiles para dimensionar un evento en términos absolutos, pero <strong>no permiten inferir riesgo</strong> <span class="cite">diapo 35</span>.</p>
+<h3 id="tabla-de-frecuencias-proporciones-y-porcentaje">Tabla de frecuencias, proporciones y porcentaje</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 3. Números absolutos, razones, proporciones e importancia relativa" tabindex="0"><table>
+<thead>
+<tr>
+<th>x</th>
+<th>f(x)</th>
+<th>f(x) acumulada</th>
+<th>Proporción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>2</td>
+<td>2</td>
+<td>0,10</td>
+</tr>
+<tr>
+<td>1</td>
+<td>3</td>
+<td>5</td>
+<td>0,15</td>
+</tr>
+<tr>
+<td>2</td>
+<td>7</td>
+<td>12</td>
+<td>0,35</td>
+</tr>
+<tr>
+<td>3</td>
+<td>5</td>
+<td>17</td>
+<td>0,25</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2</td>
+<td>19</td>
+<td>0,10</td>
+</tr>
+<tr>
+<td>5</td>
+<td>1</td>
+<td>20</td>
+<td>0,05</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>20</td>
+<td></td>
+<td>1,00</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="cite">diapo 42-43</span></p>
+<ul>
+<li><strong>Porcentaje:</strong> el 100% de la torta <span class="cite">diapo 44</span>.</li>
+<li><strong>Proporción:</strong> es el pedazo de la torta; el numerador es parte del denominador, el valor siempre es inferior a la unidad, y generalmente se expresa en porcentaje, tasa u otros. Proporción = (parte de un fenómeno / fenómeno total) x 100% <span class="cite">diapo 45</span>.</li>
+<li><strong>Importancia relativa:</strong> ejemplo comparativo, gasto en salud sobre PIB 18% en Estados Unidos versus 10% en Chile <span class="cite">diapo 46</span>. Según la OCDE, Chile gasta un 8% del PIB en salud, bajo el 9% promedio de los países desarrollados, pero solo un 4% aproximado se destina a salud pública; el gasto per cápita es de 2 mil dólares contra 3 mil de la OCDE, mil el sistema público y mil el privado <span class="cite">diapo 47</span>.</li>
+<li><strong>Razón o índice:</strong> cuociente entre cantidades de igual o distinta naturaleza <span class="cite">diapo 76</span>.</li>
+</ul>
+<h3 id="ejercicio-tuberculosis-en-una-comunidad-los-absolutos-engañan">Ejercicio: tuberculosis en una comunidad (los absolutos engañan)</h3>
+<p>Casos de tuberculosis en un país latinoamericano <span class="cite">diapo 36-39</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 3. Números absolutos, razones, proporciones e importancia relativa" tabindex="0"><table>
+<thead>
+<tr>
+<th>Año</th>
+<th>N° de casos</th>
+<th>N° de habitantes</th>
+<th>Cociente</th>
+<th>Lectura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2024</td>
+<td>60</td>
+<td>30.000</td>
+<td>60 : 30.000 = 0,0020</td>
+<td>20 casos por cada 10.000 personas</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>80</td>
+<td>50.000</td>
+<td>80 : 50.000 = 0,0016</td>
+<td>16 casos por cada 10.000 personas</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hubo un aumento de casos de 60 a 80, pero también aumentó la población de 30.000 a 50.000; lo que se desea comparar es 60 casos en 30.000 con 80 casos en 50.000. Con la relación a la población se observa que hubo una <strong>disminución relativa</strong> de la tuberculosis en ese período <span class="cite">diapo 38-39</span>. Para comparar números enteros y no fraccionarios, se acostumbra multiplicar el resultado por 100, 1.000, 10.000 o 100.000, lo que sea más conveniente; en el ejemplo se multiplicó por 10.000 <span class="cite">diapo 40</span>. La mejor explicación de la diferencia entre años es que la población creció más que los casos (el riesgo relativo bajó) <span class="cite">diapo 36</span>.</p>
+
+</section><section id="sec-06-4-indicadores-de-salud-y-tasas" class="card">
+<div class="section-kicker"><span class="n">06</span> diapos 50-109</div>
+<h2>4. Indicadores de salud y tasas</h2>
+<p>Un <strong>indicador</strong> es una variable cuya función es objetivar cambios para la toma de decisiones en salud pública <span class="cite">diapo 50</span>. Tipos de indicadores: tasas, proporciones, importancia relativa, razón o índices, incidencia, prevalencia y letalidad <span class="cite">diapo 51</span>.</p>
+<p>Características de un buen indicador: disponibilidad, simplicidad, validez, confiabilidad, sensibilidad y especificidad <span class="cite">diapo 52</span>.</p>
+<p>Indicadores del nivel de salud: mortalidad (dato primario), natalidad (dato primario), morbilidad (dato primario y estimaciones) y calidad de vida (estimaciones complejas) <span class="cite">diapo 53</span>. Indicadores relacionados con salud: política sanitaria, condiciones socioeconómicas, prestaciones y atenciones de salud, y estado o nivel de salud de la población (agrupados en determinantes de salud, condición de salud y resultantes de daños en salud) <span class="cite">diapo 58-59</span>.</p>
+<p>Conceptos de frecuencia: <strong>endemia</strong> (condición por la cual una enfermedad se mantiene más o menos estacionaria a través de los años, con fluctuaciones dentro de los límites habituales de la expectativa), <strong>epidemia</strong> (aparición en una comunidad de un número de casos excesivos a lo habitual), <strong>pandemia</strong> (epidemia que alcanza grandes extensiones en forma casi simultánea o con rápido desplazamiento de un continente a otro; pan es todo y demos es gente) y <strong>casos esporádicos</strong> (casos de rara aparición y aislados) <span class="cite">diapo 56-57</span>.</p>
+<h3 id="la-tasa-y-su-base-de-multiplicación">La tasa y su base de multiplicación</h3>
+<p>Una tasa relaciona un numerador (eventos) con un denominador (población) en un período determinado, amplificado por una base <span class="cite">diapo 108</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 4. Indicadores de salud y tasas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tipo de tasa</th>
+<th>Base habitual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tasas brutas</td>
+<td>x 1.000</td>
+</tr>
+<tr>
+<td>Mortalidad materna</td>
+<td>x 10.000</td>
+</tr>
+<tr>
+<td>Tasas chicas</td>
+<td>x 100.000</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Solamente las tasas miden riesgos</strong> <span class="cite">diapo 108</span>. Las tasas brutas o generales miden riesgos globales y son tasas resumen (por ejemplo TMG); suelen amplificarse por 10^3 o 10^5 habitantes para facilitar lectura <span class="cite">diapo 54, 60</span>.</p>
+<p>Toda tasa debe referirse a: momento en el cual se calcula, grupo humano al cual se refiere y lugar. Ejemplo de declaración: TMG2007 = 12,9; en Chile, año 2007, la tasa de mortalidad general fue de 13 personas por cada 1.000 habitantes <span class="cite">diapo 61</span>.</p>
+<h3 id="mortalidad-general-chile-2015-dos-versiones-del-material">Mortalidad general (Chile 2015, dos versiones del material)</h3>
+<p>Tasa de mortalidad general = (total de fallecidos / población total) x 1.000 <span class="cite">diapo 63</span>.</p>
+<p>El material presenta dos cálculos rotulados 2015, no idénticos entre sí:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 4. Indicadores de salud y tasas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Versión</th>
+<th>Cálculo</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diapo 63</td>
+<td>103.327 / 18.006.407 x 1.000</td>
+<td>Aproximadamente 5,7 (la diapo deja la respuesta en blanco)</td>
+</tr>
+<tr>
+<td>Diapo 109</td>
+<td>76.216 / 16.813.224 x 1.000</td>
+<td>4,53, redondeado a 5 personas por cada 1.000 habitantes</td>
+</tr>
+</tbody>
+</table></div>
+<p>La diapo 109 muestra la interpretación en dos formas: (1) la tasa de mortalidad en Chile el año 2015 es de 5 personas por 1.000 habitantes; (2) el riesgo de morir en Chile el 2015 es de 5 personas por cada 1.000 habitantes <span class="cite">diapo 109</span>. La discrepancia entre las cifras de las diapositivas 63 y 109 (numerador y denominador distintos para el mismo año) es propia del material y no se puede resolver con los datos entregados.</p>
+<h3 id="tasa-cruda-de-natalidad-rotulada-tasa-cruda-de-matalidad-en-la-diapo">Tasa cruda de natalidad (rotulada "tasa cruda de matalidad" en la diapo)</h3>
+<p>Tasa cruda: 245.406 / 18.006.407 x 1.000, con numerador correspondiente al número de nacidos vivos inscritos y denominador la población total, por 1.000 o 10.000 o 100.000 <span class="cite">diapo 66</span>. Cálculo: 245.406 / 18.006.407 x 1.000 = 13,6 nacidos vivos por cada 1.000 habitantes (el resultado numérico no aparece escrito en la diapo; la fórmula sí). El encabezado de la diapo dice "matalidad", pero por el numerador (nacidos vivos inscritos) corresponde a natalidad.</p>
+<h3 id="tasa-de-mortalidad-infantil">Tasa de mortalidad infantil</h3>
+<p>Mortalidad infantil es la mortalidad que se produce durante el primer año de vida <span class="cite">diapo 68</span>:</p>
+<pre><code>                    Muertos &lt; 1 año
+        TMI =                         x 10^n
+                Nacidos vivos en 1 año</code></pre>
+<p>Con los datos del material: TMI = 1.683 / 245.406 x 1.000 = 6,9 muertos menores de 1 año por cada 1.000 nacidos vivos (el producto no aparece escrito; el cociente verificado en la imagen es 1.683 sobre 245.406) <span class="cite">diapo 69</span>. La diapo 69 rotula ambos componentes como "nacidos vivos inscritos"; la fórmula general de la diapo 68 define el denominador como nacidos vivos en 1 año.</p>
+<p>La tasa de mortalidad infantil es uno de los indicadores de nivel de vida más usados: cuanto menor sea la tasa, mejores niveles de desarrollo o, al menos, mejores prestaciones sanitarias para la población en general. Con las tasas de mortalidad específicas de todas las edades se calcula la esperanza de vida, media aritmética de los años vividos por toda la población respecto del número de nacidos vivos; los países desarrollados tienen esperanza de vida sobre 73 años <span class="cite">diapo 71</span>.</p>
+<h3 id="tasas-específicas-y-mortalidad-por-causa">Tasas específicas y mortalidad por causa</h3>
+<p>Las tasas específicas estiman el riesgo considerando un atributo poblacional de interés: enfermedad, sexo, grupo de edad u otros <span class="cite">diapo 67</span>. Ejemplo del material, tasa de mortalidad específica por enfermedades hipertensivas <span class="cite">diapo 72</span>:</p>
+<pre><code>T.M. Hipertensivas = 5.830 / 18.006.407 x 1.000 = 0,32</code></pre>
+<p>Numerador: número de fallecidos por CV; denominador: población total; por 1.000 o 10.000 o 100.000 <span class="cite">diapo 72</span>. (El producto 0,32 no está escrito en la diapo; se obtiene de los números verificados en la imagen.)</p>
+
+</section><section id="sec-07-5-estructura-de-la-poblacion-indices-y-piramides" class="card">
+<div class="section-kicker"><span class="n">07</span> diapos 74-77</div>
+<h2>5. Estructura de la población: índices y pirámides</h2>
+<p>La cantidad de personas por grupo de edad define la estructura; <strong>cohorte</strong> es el conjunto de personas que han vivido un mismo acontecimiento demográfico, y <strong>generación</strong> es una cohorte cuyo acontecimiento ha sido el nacimiento <span class="cite">diapo 74</span>.</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 5. Estructura de la población: índices y pirámides" tabindex="0"><table>
+<thead>
+<tr>
+<th>Índice</th>
+<th>Qué mide</th>
+<th>Valor de referencia del material</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Índice de juventud y vejez</td>
+<td>Cuántos jóvenes o ancianos hay respecto de la población total</td>
+<td>En una población bien estructurada, juventud algo por encima de 33 niños y vejez algo por debajo de 33 adultos por cada 1.000 habitantes <span class="cite">diapo 74</span></td>
+</tr>
+<tr>
+<td>Índice de masculinidad</td>
+<td>Relación entre el número de hombres y el número de mujeres por cien</td>
+<td>Alto: mayor a 55%; índice de feminidad alto: mayor a 55% <span class="cite">diapo 74</span></td>
+</tr>
+<tr>
+<td>Tasa de actividad</td>
+<td>Proporción de trabajadores respecto de la población activa, es decir, aquella en edad de trabajar</td>
+<td>No da valor <span class="cite">diapo 74</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>Fórmula del índice de masculinidad <span class="cite">diapo 76</span>:</p>
+<pre><code>I.M. = (Número de hombres / Número de mujeres) x 100</code></pre>
+<p>Para Chile año 2012 la diapo 76 deja el cálculo en blanco ("I.M. = ... x 100 = ... hombres por cada 100 mujeres"), de modo que la cifra chilena no está en el material.</p>
+<h3 id="tipos-de-pirámide-de-población">Tipos de pirámide de población</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 5. Estructura de la población: índices y pirámides" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Forma</th>
+<th>Causa</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Población joven</td>
+<td>Base ancha y marcado angostamiento hacia la cumbre</td>
+<td>Alta mortalidad y natalidad</td>
+<td>Haití, países del tercer mundo en vías de desarrollo <span class="cite">diapo 77</span></td>
+</tr>
+<tr>
+<td>Población envejecida</td>
+<td>Base más estrecha que el cuerpo central y porcentaje de ancianos relativamente grande</td>
+<td>Bajas tasas de natalidad y mortalidad, crecimiento natural reducido; países que casi han terminado la transición demográfica</td>
+<td>Suecia, Francia <span class="cite">diapo 77</span></td>
+</tr>
+<tr>
+<td>Población en transición (en proceso de envejecimiento)</td>
+<td>Rectángulos de primeras edades menores que los siguientes</td>
+<td>Baja acentuada y sostenida de la natalidad; mortalidad moderada o baja</td>
+<td>Chile en 1970 <span class="cite">diapo 77</span></td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-08-6-incidencia" class="card">
+<div class="section-kicker"><span class="n">08</span> diapos 79-87</div>
+<h2>6. Incidencia</h2>
+<p>La incidencia es el número de casos nuevos de enfermedad que ocurren en un período específico de tiempo, en una población a riesgo de desarrollar la enfermedad. Mide cambio: de ausencia a presencia de enfermedad, de vivo a muerto, de no tener una característica a tenerla. <strong>La incidencia es una medida de riesgo</strong> <span class="cite">diapo 79</span>.</p>
+<p>Dos formas <span class="cite">diapo 82</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 6. Incidencia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Qué es</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Incidencia acumulada (proporción de incidencia)</td>
+<td>Riesgo de que se produzca el suceso</td>
+</tr>
+<tr>
+<td>Tasa de incidencia (densidad de incidencia)</td>
+<td>Velocidad de aparición de nuevos casos con respecto al tamaño de la población</td>
+</tr>
+</tbody>
+</table></div>
+<p>La diferencia clave: riesgo (acumulada) versus velocidad (densidad). Con frecuencia no todos los individuos a riesgo (denominador) son seguidos durante el mismo período de tiempo; si se dispone de los diferentes tiempos de observación ("tiempos en riesgo") de los individuos, se calcula la densidad de incidencia o tasa de incidencia <span class="cite">diapo 85</span>.</p>
+<h3 id="ejemplo-de-incidencia-acumulada-diapo-83">Ejemplo de incidencia acumulada (diapo 83)</h3>
+<p>Seis individuos seguidos dos años; tres enferman (individuos 1, 4 y 6, marcados con x al final del seguimiento):</p>
+<pre><code>IA = 3/6 = 50% en dos años</code></pre>
+<p>Es una proporción que siempre debe declararse con su período: 50% en dos años <span class="cite">diapo 83</span>.</p>
+<h3 id="ejemplo-de-densidad-de-incidencia-diapo-87">Ejemplo de densidad de incidencia (diapo 87)</h3>
+<p>Ocho individuos con seguimientos de distinta duración; cinco enferman y los tiempos en riesgo sumados dan 90 años aportados:</p>
+<pre><code>DI = 5/90 = 0,056 año^-1  (equivale a 5,5 casos por cada 100 personas-año)</code></pre>
+<p>El material escribe "5,5 casos por cada 100 personas-año" <span class="cite">diapo 87</span> (el cociente exacto es 5,56 por 100 personas-año; la cifra 5,5 es la del material).</p>
+<h3 id="sarampión-y-rubéola-en-chile-la-vacunación-baja-la-incidencia">Sarampión y rubéola en Chile: la vacunación baja la incidencia</h3>
+<p>Casos de sarampión en Chile, 1990 a 2000: series altas al inicio (2.250, 2.098, 1.958), caída a 397 tras la primera campaña de vacunación, años con 1 y 0 casos, y rebote a 58 y 31 con 6 casos hacia fines de los noventa tras la segunda campaña <span class="cite">diapo 80</span>. En rubéola, la incidencia por 100.000 habitantes en Chile 1980 a 1998 cae después de la introducción de la vacuna (los valores exactos por año no son legibles en el gráfico) <span class="cite">diapo 86</span>. La lectura evaluable: las campañas de vacunación reducen la incidencia de enfermedades inmunoprevenibles <span class="cite">diapo 80, 86</span>.</p>
+
+</section><section id="sec-09-7-prevalencia" class="card">
+<div class="section-kicker"><span class="n">09</span> diapos 89-97</div>
+<h2>7. Prevalencia</h2>
+<p>La prevalencia es el número de casos o eventos (antiguos o recientes) que existen en una población. Se distingue prevalencia instantánea o puntual y prevalencia de período <span class="cite">diapo 89</span>.</p>
+<h3 id="ejercicio-consumo-de-tabaco-encuesta-nacional-de-salud">Ejercicio: consumo de tabaco (Encuesta Nacional de Salud)</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 7. Prevalencia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Fumadores</th>
+<th>Total</th>
+<th>Prevalencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hombres 16-44 años</td>
+<td>2.741</td>
+<td>5.658</td>
+<td>2741/5658 = 0,484 = 48,4%</td>
+</tr>
+<tr>
+<td>Mujeres 16-44 años</td>
+<td>2.369</td>
+<td>5.476</td>
+<td>2369/5476 = 0,433 = 43,3%</td>
+</tr>
+</tbody>
+</table></div>
+<p>La pregunta aparece sobre datos rotulados Chile, Encuesta Nacional de Salud 2010 <span class="cite">diapo 90</span>, y la resolución aparece en una diapo con los mismos números rotulada España, Encuesta Nacional de Salud 2016 <span class="cite">diapo 91</span>. La discrepancia de rótulo (Chile 2010 versus España 2016 con cifras idénticas) es propia del material; el cálculo verificado es el de la diapo 91. Prevalencia de fumadores = fumadores / total del grupo, expresada en porcentaje.</p>
+<p>Otro ejemplo gráfico: prevalencia declarada de hipertensión arterial según grupo de edad, que sube de 2% en 15 a 19 años a 41 y 44% en 65 a 74 y 75 y más, con el total Chile en 10,3% <span class="cite">diapo 92</span>.</p>
+<h3 id="relación-prevalencia-e-incidencia">Relación prevalencia e incidencia</h3>
+<p>La prevalencia es alimentada por la incidencia y drenada por la curación y la mortalidad; la duración de la enfermedad media entre ambas <span class="cite">diapo 94</span>. La diapositiva 96 lo representa como una tina: la llave son los casos nuevos (incidencia), el agua acumulada es la prevalencia y los desagües son los fallecidos y los recuperados <span class="cite">diapo 96</span>. Determinantes de la prevalencia: incidencia y duración de la enfermedad <span class="cite">diapo 95</span>:</p>
+<pre><code>Prevalencia = Incidencia x duración de la enfermedad</code></pre>
+<p><span class="cite">diapo 95</span></p>
+<h3 id="prevalencia-vs-incidencia-dos-medidas-diferentes-de-frecuencia">Prevalencia vs incidencia: dos medidas diferentes de frecuencia</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 7. Prevalencia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Característica</th>
+<th>Prevalencia</th>
+<th>Incidencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concepto</td>
+<td>Probabilidad de padecer una enfermedad</td>
+<td>Probabilidad de desarrollar una enfermedad</td>
+</tr>
+<tr>
+<td>Numerador</td>
+<td>Casos antiguos y nuevos</td>
+<td>Sólo casos nuevos</td>
+</tr>
+<tr>
+<td>Seguimiento</td>
+<td>No necesita</td>
+<td>Necesita seguimiento en el tiempo</td>
+</tr>
+<tr>
+<td>Duración</td>
+<td>Condicionada por la duración de la enfermedad</td>
+<td>Independiente de la duración</td>
+</tr>
+<tr>
+<td>Uso</td>
+<td>Poco útil para medir la frecuencia de enfermedades agudas; mejor medida para estimar la carga poblacional de una enfermedad crónica</td>
+<td>Útil para medir la frecuencia de enfermedades agudas; útil en la investigación de relaciones causales</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="cite">diapo 97</span></p>
+
+</section><section id="sec-10-8-letalidad" class="card">
+<div class="section-kicker"><span class="n">10</span> diapos 98-99</div>
+<h2>8. Letalidad</h2>
+<p>Letalidad es la mortalidad relacionada con igual patología <span class="cite">diapo 98</span>. En Chile, la letalidad por SIDA cae desde 66,6% en 1984 (33,3% en 1985, 28,6% en 1986, 16,3% en 1988) hasta 13,1% en 2003, con alzas intermedias (34,1% en 1997, 29,6% en 1998); fuente Ministerio de Salud <span class="cite">diapo 99</span>. La interpretación evaluable: la letalidad es propia de una enfermedad específica y mejora con el tratamiento, a diferencia de la mortalidad general.</p>
+
+</section><section id="sec-11-9-niveles-de-prevencion" class="card">
+<div class="section-kicker"><span class="n">11</span> diapos 101-102</div>
+<h2>9. Niveles de prevención</h2>
+<p>El esquema de niveles de atención en salud ordena la prevención a lo largo de la historia natural de la enfermedad <span class="cite">diapo 101-102</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 9. Niveles de prevención" tabindex="0"><table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Cuándo actúa</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Promoción de la salud</td>
+<td>Antes del riesgo</td>
+<td>Base transversal del esquema <span class="cite">diapo 102</span></td>
+</tr>
+<tr>
+<td>Prevención primaria</td>
+<td>Sobre el factor de riesgo (F.R.) en el sano</td>
+<td>Evita que aparezca la enfermedad <span class="cite">diapo 102</span></td>
+</tr>
+<tr>
+<td>Prevención secundaria</td>
+<td>Diagnóstico precoz</td>
+<td>Detecta y trata precozmente <span class="cite">diapo 102</span></td>
+</tr>
+<tr>
+<td>Prevención terciaria</td>
+<td>Tratamiento y rehabilitación</td>
+<td>Reduce secuelas; el esquema llega hasta la muerte <span class="cite">diapo 102</span></td>
+</tr>
+<tr>
+<td>Prevención cuaternaria</td>
+<td>Sobre los efectos del sistema de salud</td>
+<td>Aparece como cuarto nivel en el esquema <span class="cite">diapo 102</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>El material no desarrolla en texto la definición de cada nivel: el contenido está en el esquema de la diapo 102, donde la cadena es SANO, F.R., diagnóstico precoz, tratamiento, rehabilitación, estado, muerte, con la promoción de la salud como base.</p>
+
+</section><section id="sec-12-10-ejercicios-numericos-del-material-resueltos-paso-a-paso" class="card">
+<div class="section-kicker"><span class="n">12</span> diapos 38-109</div>
+<h2>10. Ejercicios numéricos del material, resueltos paso a paso</h2>
+<p><strong>Ejercicio 1, tuberculosis (diapo 36 a 40).</strong> Datos: 2024, 60 casos y 30.000 habitantes; 2026, 80 casos y 50.000 habitantes. Paso 1: dividir casos por habitantes (60 : 30.000 = 0,0020; 80 : 50.000 = 0,0016). Paso 2: multiplicar por 10.000, la base conveniente para comparar enteros (0,0020 x 10.000 = 20; 0,0016 x 10.000 = 16). Paso 3: interpretar, 20 casos por cada 10.000 personas en 2024 y 16 en 2026: disminución relativa, aunque los casos absolutos aumentaran <span class="cite">diapo 38-40</span>.</p>
+<p><strong>Ejercicio 2, mortalidad general (diapo 109).</strong> Datos: 76.216 fallecidos y 16.813.224 habitantes. Paso 1: dividir (76.216 / 16.813.224 = 0,00453). Paso 2: multiplicar por 1.000 (base para tasas brutas) = 4,53. Paso 3: redondear y declarar con tiempo, lugar y persona: en Chile, año 2015, la tasa de mortalidad general es de 5 personas por cada 1.000 habitantes, o bien el riesgo de morir en Chile el 2015 es de 5 personas por cada 1.000 habitantes <span class="cite">diapo 109</span>.</p>
+<p><strong>Ejercicio 3, natalidad (diapo 66).</strong> Numerador: 245.406 nacidos vivos inscritos; denominador: 18.006.407 habitantes; base 1.000: 245.406 / 18.006.407 x 1.000 = 13,6 nacidos vivos por cada 1.000 habitantes (cociente no escrito en la diapo, calculado sobre los números verificados) <span class="cite">diapo 66</span>.</p>
+<p><strong>Ejercicio 4, mortalidad infantil (diapo 69).</strong> Numerador: 1.683 muertos menores de 1 año; denominador: 245.406 nacidos vivos; base 1.000: 1.683 / 245.406 x 1.000 = 6,9 por cada 1.000 nacidos vivos (cociente no escrito en la diapo) <span class="cite">diapo 69</span>.</p>
+<p><strong>Ejercicio 5, mortalidad específica por enfermedades hipertensivas (diapo 72).</strong> Numerador: 5.830 fallecidos por CV; denominador: 18.006.407; base 1.000: 5.830 / 18.006.407 x 1.000 = 0,32 por cada 1.000 habitantes (cociente no escrito en la diapo) <span class="cite">diapo 72</span>.</p>
+<p><strong>Ejercicio 6, incidencia acumulada (diapo 83).</strong> Denominador: 6 individuos a riesgo en 2 años; numerador: 3 casos nuevos; IA = 3/6 = 50% en dos años <span class="cite">diapo 83</span>.</p>
+<p><strong>Ejercicio 7, densidad de incidencia (diapo 87).</strong> Numerador: 5 casos nuevos; denominador: 90 años-persona aportados por los 8 seguidos; DI = 5/90 = 0,056 año^-1, o 5,5 casos por cada 100 personas-año según el material <span class="cite">diapo 87</span>.</p>
+<p><strong>Ejercicio 8, prevalencia de tabaquismo (diapo 90-91).</strong> Paso 1: identificar la celda (fumadores del grupo) y el total del grupo. Paso 2: hombres 16-44 años: 2.741 / 5.658 = 0,484 = 48,4%; mujeres 16-44 años: 2.369 / 5.476 = 0,433 = 43,3%. Paso 3: declarar la prevalencia como proporción expresada en porcentaje; el numerador (fumadores) es parte del denominador (total del grupo) <span class="cite">diapo 45, 91</span>.</p>
+
+</section><section id="sec-13-11-sintesis" class="card">
+<div class="section-kicker"><span class="n">13</span> diapos 33-108</div>
+<h2>11. Síntesis</h2>
+<p>Solo las tasas miden riesgos; los absolutos, proporciones, porcentajes, razones e importancia relativa describen, pero no cuantifican riesgo <span class="cite">diapo 33, 35, 108</span>. Las tasas se declaran siempre en tiempo, lugar y persona, se calculan en un período determinado y se amplifican por 1.000 (brutas), 10.000 (materna) o 100.000 (tasas chicas) <span class="cite">diapo 61, 108</span>. La incidencia mide riesgo y cambio (acumulada como riesgo, densidad como velocidad), la prevalencia mide carga poblacional y se aproxima a incidencia por duración, y la letalidad mide la gravedad de una patología específica <span class="cite">diapo 82, 95, 97, 98</span>. Un buen indicador es disponible, simple, válido, confiable, sensible y específico, y su fin es objetivar cambios para tomar decisiones <span class="cite">diapo 50, 52</span>.</p>
+
+</section><section id="sec-14-conceptos-clave-y-siglas" class="card">
+<div class="section-kicker"><span class="n">14</span> diapos 21-102</div>
+<h2>Conceptos clave y siglas</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: Conceptos clave y siglas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sigla o término</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OMS</td>
+<td>Organización Mundial de la Salud (definiciones de salud y enfermedad, 1946)</td>
+</tr>
+<tr>
+<td>TMG</td>
+<td>Tasa de Mortalidad General: fallecidos / población total x 1.000</td>
+</tr>
+<tr>
+<td>TMI</td>
+<td>Tasa de Mortalidad Infantil: muertos menores de 1 año / nacidos vivos en 1 año x 10^n</td>
+</tr>
+<tr>
+<td>IA</td>
+<td>Incidencia Acumulada: casos nuevos / población a riesgo, en un período</td>
+</tr>
+<tr>
+<td>DI</td>
+<td>Densidad de Incidencia (tasa de incidencia): casos nuevos / personas-tiempo en riesgo</td>
+</tr>
+<tr>
+<td>I.M.</td>
+<td>Índice de Masculinidad: (hombres / mujeres) x 100</td>
+</tr>
+<tr>
+<td>CIE 10</td>
+<td>Clasificación Internacional de Enfermedades, décima versión <span class="cite">diapo 65</span></td>
+</tr>
+<tr>
+<td>ENS</td>
+<td>Encuesta Nacional de Salud (fuente del ejercicio de tabaquismo)</td>
+</tr>
+<tr>
+<td>OCDE</td>
+<td>Organización para la Cooperación y el Desarrollo Económicos (comparación de gasto en salud)</td>
+</tr>
+<tr>
+<td>Endemia</td>
+<td>Enfermedad estacionaria a través de los años, dentro de límites habituales <span class="cite">diapo 56</span></td>
+</tr>
+<tr>
+<td>Epidemia</td>
+<td>Número de casos excesivos a lo habitual en una comunidad <span class="cite">diapo 56</span></td>
+</tr>
+<tr>
+<td>Pandemia</td>
+<td>Epidemia de gran extensión casi simultánea o de rápido desplazamiento continental <span class="cite">diapo 57</span></td>
+</tr>
+<tr>
+<td>Casos esporádicos</td>
+<td>Casos de rara aparición y aislados <span class="cite">diapo 57</span></td>
+</tr>
+<tr>
+<td>Cohorte / generación</td>
+<td>Conjunto que vivió un mismo acontecimiento demográfico / cohorte de nacimiento <span class="cite">diapo 74</span></td>
+</tr>
+<tr>
+<td>Censo</td>
+<td>Recuento simultáneo y total de la población de un territorio <span class="cite">diapo 28</span></td>
+</tr>
+<tr>
+<td>Transición demográfica</td>
+<td>Cambio en natalidad, mortalidad y estructura por edad de la población (Chile, marco de la clase) <span class="cite">diapo 21, 77</span></td>
+</tr>
+<tr>
+<td>Niveles de prevención</td>
+<td>Primaria, secundaria, terciaria y cuaternaria <span class="cite">diapo 102</span></td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-15-preguntas-probables" class="card">
+<div class="section-kicker"><span class="n">?</span> Autoevaluación</div>
+<h2>Preguntas probables</h2>
+<ol class="exam-list">
+<li><strong>¿Qué es un indicador y para qué sirve?</strong> Variable cuya función es objetivar cambios para la toma de decisiones en salud pública <span class="cite">diapo 50</span>.</li>
+<li><strong>¿Cuáles son las características de un buen indicador?</strong> Disponibilidad, simplicidad, validez, confiabilidad, sensibilidad y especificidad <span class="cite">diapo 52</span>.</li>
+<li><strong>¿Por qué los números absolutos no permiten inferir riesgo?</strong> Porque no se relacionan con el tamaño de la población de la cual provienen; solo al relacionarlos surgen tasas, razones y proporciones. Ejemplo: la tuberculosis pasó de 60 a 80 casos, pero la población creció de 30.000 a 50.000 y la tasa bajó de 20 a 16 por 10.000 <span class="cite">diapo 33, 35, 38-39</span>.</li>
+<li><strong>¿Qué es una proporción y cómo se diferencia de un porcentaje?</strong> Proporción: el numerador es parte del denominador, su valor siempre es inferior a la unidad; el porcentaje expresa esa proporción multiplicada por 100 (el 100% es la torta completa, la proporción es el pedazo) <span class="cite">diapo 44-45</span>.</li>
+<li><strong>¿Qué es una tasa y qué base de multiplicación usa cada tipo?</strong> Relación de eventos sobre población en un período; tasas brutas x 1.000, mortalidad materna x 10.000, tasas chicas x 100.000; solamente las tasas miden riesgos <span class="cite">diapo 108</span>.</li>
+<li><strong>¿Qué elementos debe declarar toda tasa?</strong> Momento en el cual se calcula, grupo humano al cual se refiere y lugar (tiempo, lugar y persona), como en TMG2007 = 12,9 en Chile <span class="cite">diapo 61</span>.</li>
+<li><strong>Calcule e interprete la mortalidad general con 76.216 fallecidos y 16.813.224 habitantes.</strong> 76.216 / 16.813.224 x 1.000 = 4,53; en Chile 2015, la tasa de mortalidad es de 5 personas por 1.000 habitantes, o el riesgo de morir es de 5 personas por cada 1.000 habitantes <span class="cite">diapo 109</span>.</li>
+<li><strong>¿Cómo se calcula la tasa de mortalidad infantil y por qué es un indicador clave?</strong> Muertos menores de 1 año / nacidos vivos en 1 año x 10^n (ejemplo: 1.683 / 245.406 x 1.000); cuanto menor la tasa, mejores niveles de desarrollo o prestaciones sanitarias <span class="cite">diapo 68-69, 71</span>.</li>
+<li><strong>¿Qué diferencia las tasas brutas de las específicas?</strong> Las brutas miden riesgos globales y son tasas resumen (TMG); las específicas estiman el riesgo considerando un atributo de interés: enfermedad, sexo, grupo de edad u otros <span class="cite">diapo 54, 67</span>.</li>
+<li><strong>¿Qué significa el índice de masculinidad y cómo se calcula?</strong> Relación entre hombres y mujeres por cien: (número de hombres / número de mujeres) x 100; se considera alto sobre 55% <span class="cite">diapo 74, 76</span>.</li>
+<li><strong>Describa los tres tipos de pirámide de población.</strong> Joven (base ancha, alta natalidad y mortalidad, ej. Haití), envejecida (base más estrecha que el cuerpo central, muchos ancianos, ej. Suecia y Francia) y en transición (primeras edades menores que las siguientes, Chile en 1970) <span class="cite">diapo 77</span>.</li>
+<li><strong>¿Qué mide la incidencia y en qué se diferencia la incidencia acumulada de la densidad?</strong> Número de casos nuevos en un período en una población a riesgo; la acumulada es una proporción que mide riesgo (3/6 = 50% en dos años) y la densidad mide la velocidad de aparición de casos respecto de las personas-tiempo (5/90 = 0,056 año^-1) <span class="cite">diapo 79, 82-83, 87</span>.</li>
+<li><strong>¿Qué es la prevalencia y cuáles son sus tipos?</strong> Número de casos o eventos, antiguos o recientes, que existen en una población; puntual o instantánea y de período <span class="cite">diapo 89</span>.</li>
+<li><strong>Explique la relación Prevalencia = Incidencia x duración y sus determinantes.</strong> La prevalencia es alimentada por la incidencia y drenada por la curación y la mortalidad; sus determinantes son la incidencia y la duración de la enfermedad <span class="cite">diapo 94-95</span>.</li>
+<li><strong>¿Cuándo conviene prevalencia y cuándo incidencia?</strong> Prevalencia para estimar la carga poblacional de una enfermedad crónica (no necesita seguimiento, incluye casos antiguos y nuevos); incidencia para enfermedades agudas y para investigar relaciones causales (necesita seguimiento, solo casos nuevos) <span class="cite">diapo 97</span>.</li>
+<li><strong>Calcule la prevalencia de fumadores en hombres y mujeres de 16 a 44 años.</strong> Hombres: 2.741 / 5.658 = 48,4%; mujeres: 2.369 / 5.476 = 43,3% <span class="cite">diapo 91</span>.</li>
+<li><strong>¿Qué es la letalidad y cómo difiere de la mortalidad general?</strong> Es la mortalidad relacionada con igual patología; mide la gravedad de una enfermedad específica (en Chile la letalidad por SIDA bajó de 66,6% en 1984 a 13,1% en 2003), mientras la mortalidad general mide el riesgo de morir de toda la población <span class="cite">diapo 98-99, 109</span>.</li>
+<li><strong>Enumere los niveles de prevención.</strong> Primaria (sobre el factor de riesgo en el sano), secundaria (diagnóstico precoz), terciaria (tratamiento y rehabilitación) y cuaternaria; la promoción de la salud es la base del esquema <span class="cite">diapo 102</span>.</li>
+<li><strong>¿Qué determinantes propuso Lalonde en 1974 y cuál es el más modificable?</strong> Biología humana, medio ambiente, sistema de asistencia sanitaria y estilo de vida; el más modificable es el estilo de vida <span class="cite">diapo 14-15</span>.</li>
+<li><strong>Diferencie endemia, epidemia, pandemia y casos esporádicos.</strong> Endemia: enfermedad estacionaria dentro de límites habituales; epidemia: casos excesivos a lo habitual; pandemia: epidemia de gran extensión casi simultánea; esporádicos: casos raros y aislados <span class="cite">diapo 56-57</span>.</li>
+</ol>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Epidemiología y Salud Pública · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en las clases del Certamen 2 y en las normas citadas. No se distribuyen los PDF ni los PPT originales.</p>
+  <p><a href="index.html">Índice del Certamen 2</a> &nbsp;·&nbsp; <a href="../index.html">Portada</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1102 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diseño de Cohortes · Epidemiología UBB</title>
+<meta name="description" content="Diseño de Cohortes. Guía del Certamen 2 con citas por diapositiva.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' fill='%23ccfbf1' text-anchor='middle'%3EEP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Diseño de Cohortes · Epidemiología UBB">
+<meta property="og:description" content="Diseño de Cohortes. Guía del Certamen 2 con citas por diapositiva.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#0f766e;
+    --brand-2:#0d9488;
+    --brand-3:#ccfbf1;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#06201f 0%,#0b3b38 55%,#0d9488 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#0f766e;background:#ccfbf1;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#0f766e;
+  --brand-2:#0d9488;
+  --brand-3:#ccfbf1;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Epidemiología y Salud Pública</p>
+    <h1>Diseño de Cohortes</h1>
+    <p class="lede">Guía 07 de 07. Seguimiento, riesgo relativo, sesgos y salud ocupacional. 93 citas por diapositiva y 50 filas de tabla.</p>
+    <div class="meta-grid"><div><span>Guía</span><strong>07 de 07</strong></div><div><span>Diapositivas</span><strong>1-27</strong></div><div><span>Citas</span><strong>93</strong></div><div><span>Filas de tabla</span><strong>50</strong></div><div><span>Fuente</span><strong>Cohortes, 27 diapositivas</strong></div><div><span>Ramo</span><strong>Epidemiología y Salud Pública · UBB 2026-2</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="#alcance">Empezar por el alcance</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-lo-esencial-en-60-segundos">Lo esencial en 60 segundos</a></li>
+        <li><a href="#alcance">Alcance y método</a></li>
+        <li><a href="#sec-03-1-ubicacion-del-diseno-de-cohorte-en-la-taxonomia-de-estudios">1. Ubicación del diseño de cohorte en la taxonomía de estudios</a></li>
+        <li><a href="#sec-04-2-que-es-una-cohorte">2. Qué es una cohorte</a></li>
+        <li><a href="#sec-05-3-definicion-del-diseno-exposicion-seguimiento-y-efecto">3. Definición del diseño: exposición, seguimiento y efecto</a></li>
+        <li><a href="#sec-06-4-diferencia-con-los-otros-disenos">4. Diferencia con los otros diseños</a></li>
+        <li><a href="#sec-07-5-factores-que-influyen-en-el-estudio-de-cohorte">5. Factores que influyen en el estudio de cohorte</a></li>
+        <li><a href="#sec-08-6-tabla-2x2-y-calculo-de-incidencias">6. Tabla 2x2 y cálculo de incidencias</a></li>
+        <li><a href="#sec-09-7-interpretacion-del-riesgo-relativo">7. Interpretación del riesgo relativo</a></li>
+        <li><a href="#sec-10-8-sesgos-del-diseno-de-cohorte-segun-la-etapa">8. Sesgos del diseño de cohorte según la etapa</a></li>
+        <li><a href="#sec-11-9-ejemplo-de-salud-ocupacional">9. Ejemplo de salud ocupacional</a></li>
+        <li><a href="#sec-12-10-ventajas-y-limitaciones-del-diseno-de-cohorte">10. Ventajas y limitaciones del diseño de cohorte</a></li>
+        <li><a href="#sec-13-11-comparacion-final-con-los-otros-disenos">11. Comparación final con los otros diseños</a></li>
+        <li><a href="#sec-14-12-conceptos-clave-y-siglas">12. Conceptos clave y siglas</a></li>
+        <li><a href="#sec-15-13-preguntas-probables">13. Preguntas probables</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html" title="Índice C2">Índice C2</a>
+        <a href="06_Casos_y_Controles.html" title="Diseño de Casos y Controles">06</a>
+        <a href="../repaso/index.html" title="Repaso general">Repaso</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-lo-esencial-en-60-segundos" class="card">
+<div class="section-kicker"><span class="n">★</span> Repaso rápido</div>
+<h2>Lo esencial en 60 segundos</h2>
+<div class="keybox"><span class="box-title">Si solo te llevas estas ideas</span><ul>
+<li>La cohorte es un diseño <strong>observacional, analítico y prospectivo (de seguimiento)</strong> que <strong>parte de la causa o exposición</strong> en busca del efecto o la enfermedad <span class="cite">diapo 5, 16, 17-19</span>.</li>
+<li>El término viene del latín castrense romano: la forma en que se organizaban las legiones romanas para ir al ataque, protegiendo a los que iban en el interior <span class="cite">diapo 11</span>.</li>
+<li>Una cohorte es el seguimiento de un grupo humano con una <strong>característica común</strong> (atributo biológico: misma edad, todos hombres, todos nacidos en 1913) <span class="cite">diapo 12</span>.</li>
+<li>Los individuos se identifican por <strong>presencia o ausencia de exposición</strong>, todos están libres de la enfermedad de interés al inicio, y se siguen en el tiempo para observar la frecuencia de aparición del efecto <span class="cite">diapo 5, 16</span>.</li>
+<li>Dirección temporal <strong>hacia el futuro</strong>: responde a la pregunta "¿qué pasará?" <span class="cite">diapo 14</span>.</li>
+<li>Factores que influyen en el estudio: <strong>selección, seguimiento, cambio en hábitos y vigilancia</strong> <span class="cite">diapo 15</span>.</li>
+<li>En la tabla 2x2 se calcula la <strong>incidencia en expuestos</strong> (a/(a+b)) y en no expuestos (c/(c+d)); su razón es el <strong>RR = [a/(a+b)] / [c/(c+d)]</strong> <span class="cite">diapo 21, 23</span>.</li>
+<li>Interpretación del RR: <strong>= 1</strong> no hay asociación; <strong>&gt; 1</strong> asociación a factor de riesgo; <strong>&lt; 1</strong> asociación a factor de protección <span class="cite">diapo 22</span>.</li>
+<li>Ejemplo clave: tabaquismo y enfermedad coronaria, incidencia 28,0 en fumadores vs 17,4 en no fumadores, <strong>RR = 1,61, IC 95% 1,1-5,6</strong> <span class="cite">diapo 23</span>.</li>
+<li>Sesgos por etapa: <strong>antes de iniciar</strong> (selección), <strong>durante la conducción</strong> (entrevistador o reclutador) y <strong>después de la recolección de datos</strong> (confusión) <span class="cite">diapo 25, 27</span>.</li>
+</ul></div>
+
+</section><section id="alcance" class="card">
+<div class="section-kicker"><span class="n">00</span> Alcance y método</div>
+<h2>Alcance y método</h2>
+<blockquote>
+<p><strong>Fuente:</strong> <code>2026 DISEÑO DE COHORTE (1).ppt</code> (texto extraído con marcadores de diapositiva en <code>07_cohortes_slides.txt</code>), 27 diapositivas, profesora Ana Pincheira R., M.S.P. Epidemiología. <strong>Cubre:</strong> diapositivas 1 a 27: taxonomía de los estudios epidemiológicos, diseño de cohorte (definición, origen del término, dirección temporal), factores que influyen en el estudio, tabla 2x2 con incidencias y riesgo relativo, ejemplo de tabaquismo y enfermedad coronaria, sesgos según la etapa del estudio y el ejemplo de salud ocupacional. <strong>Queda fuera:</strong> el detalle de los diseños transversales se retoma solo de forma comparativa (diapo 4, 7-9); no están en el material los cálculos de riesgo atribuible y fracción atribuible como fórmulas explícitas, ni las fórmulas de tamaño muestral, ni las ventajas y limitaciones del diseño de cohorte como lista detallada (la diapo 24 es solo separador; se listan solo las transversales en diapo 7). <strong>Diapositivas de portada y comparación:</strong> la 1 es portada <span class="cite">diapo 1</span>; la 4 recuerda que el diseño transversal exige definir población de referencia, criterios de selección, variables y escalas de medición, pero no se desarrolla aquí porque la Parte V lo cubre <span class="cite">diapo 4</span>. <strong>Diapositivas sin texto extraíble:</strong> 10 (esquema observacionales/analíticos de Rothman: cohorte va de causa a efecto, caso-control del efecto hacia la causa), 13 (esquema del diseño recomendado de cohorte: población, muestra con criterios de selección, sin exposición/con exposición, seguimiento a con/sin enfermedad, "no se incluyen sujetos con el efecto al inicio del estudio"), 21 (fórmula del RR y tabla 2x2 con letras a, b, c, d, escala protección-riesgo en torno a 1), 22 (interpretación del RR: mayor, menor o igual a 1) y 27 (tabla de sesgos por etapa del estudio, tabla 3 de un texto citado), todas resueltas por lectura visual del PDF. Las diapositivas 3 (objetivos de la clase: definir diseño transversal y de cohorte, conocer ventajas y desventajas, sesgos) y 26 (gracias) son separadores sin contenido evaluable adicional <span class="cite">diapo 3, 26</span>.</p>
+</blockquote>
+
+</section><section id="sec-03-1-ubicacion-del-diseno-de-cohorte-en-la-taxonomia-de-estudios" class="card">
+<div class="section-kicker"><span class="n">03</span> diapos 2-10</div>
+<h2>1. Ubicación del diseño de cohorte en la taxonomía de estudios</h2>
+<p>La diapositiva 2 organiza las investigaciones epidemiológicas según la <strong>asignación del factor de exposición</strong>: controlada (experimentales: ensayo clínico, de campo, comunitarios o de intervención; sin asignación aleatoria: cuasi experimentales, ensayos de laboratorio) y <strong>no controlada (observacionales)</strong>, con o sin selección de sujetos a partir del efecto. Dentro de los observacionales: descriptivos (serie de casos, ecológicos), transversales/prevalencia, y analíticos <strong>retrospectivos</strong> (casos y controles) <span class="cite">diapo 2</span>.</p>
+<p>El esquema de Rothman (diapo 10, resuelto por lectura visual) muestra la dirección de cada diseño analítico observacional: el <strong>caso-control</strong> va del efecto hacia la causa (flecha del efecto a la causa) y la <strong>cohorte</strong> va de la <strong>causa hacia el efecto</strong> <span class="cite">diapo 10</span>.</p>
+
+</section><section id="sec-04-2-que-es-una-cohorte" class="card">
+<div class="section-kicker"><span class="n">04</span> diapos 11-14</div>
+<h2>2. Qué es una cohorte</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 2. Qué es una cohorte" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pregunta</th>
+<th>Respuesta según el material</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Origen del término</td>
+<td>Término castrense romano: forma de organizarse de las legiones romanas para ir al ataque; protegían a los que iban en el interior y avanzaban <span class="cite">diapo 11</span></td>
+</tr>
+<tr>
+<td>Analogía con el diseño</td>
+<td>El diseño "no le hace nada a las personas": observa en cada examen que le hace qué le va pasando; es observacional, igual que el de prevalencia, cohorte y casos y controles <span class="cite">diapo 11</span></td>
+</tr>
+<tr>
+<td>Definición</td>
+<td>Seguimiento de una población o de un grupo humano que tiene una <strong>característica común</strong> <span class="cite">diapo 12</span></td>
+</tr>
+<tr>
+<td>Tipo de característica</td>
+<td>Un <strong>atributo biológico</strong>: todos tienen la misma edad, todos hombres, todos nacidos en 1913 <span class="cite">diapo 12</span></td>
+</tr>
+<tr>
+<td>Estructura</td>
+<td>Grupos de individuos que tienen algo en común, que se siguen durante un periodo de tiempo determinado <span class="cite">diapo 14</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>La diapo 13 (esquema del diseño recomendado) añade, por lectura visual: de la población se extrae una muestra según fórmula de tamaño muestral y criterios de selección; la muestra se divide en <strong>con exposición</strong> y <strong>sin exposición</strong>; cada grupo se sigue en uno o más momentos de evaluación hacia con enfermedad o sin enfermedad; y <strong>no se incluyen sujetos con el efecto al inicio del estudio</strong> <span class="cite">diapo 13</span>.</p>
+
+</section><section id="sec-05-3-definicion-del-diseno-exposicion-seguimiento-y-efecto" class="card">
+<div class="section-kicker"><span class="n">05</span> diapos 5-19</div>
+<h2>3. Definición del diseño: exposición, seguimiento y efecto</h2>
+<p>El diseño de cohorte <strong>parte de la causa o exposición en busca de conocer el efecto o la enfermedad</strong>. Los individuos son identificados en función de la <strong>presencia o ausencia de una exposición</strong> a un determinado factor. En ese momento <strong>todos están libres de la enfermedad de interés</strong> y son seguidos durante un periodo de tiempo para observar la <strong>frecuencia de aparición del efecto</strong> que interesa identificar <span class="cite">diapo 5, 16</span>.</p>
+<p>Características del diseño <span class="cite">diapo 14, 17-19</span>:</p>
+<ul>
+<li>Se sigue durante un periodo de tiempo determinado.</li>
+<li>Responde a la pregunta <strong>"¿qué pasará?"</strong>.</li>
+<li>Su dirección en el tiempo es <strong>hacia el futuro</strong>.</li>
+<li>Es <strong>analítico, observacional, prospectivo (de seguimiento)</strong> <span class="cite">diapo 17-19</span>.</li>
+</ul>
+<p>Además, también se realizan estudios de cohorte para identificar <strong>resultados terapéuticos diferentes</strong> <span class="cite">diapo 6</span>.</p>
+
+</section><section id="sec-06-4-diferencia-con-los-otros-disenos" class="card">
+<div class="section-kicker"><span class="n">06</span> diapos 2-19</div>
+<h2>4. Diferencia con los otros diseños</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 4. Diferencia con los otros diseños" tabindex="0"><table>
+<thead>
+<tr>
+<th>Diseño</th>
+<th>Punto de partida</th>
+<th>Dirección temporal</th>
+<th>Diferencia clave con cohorte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cohorte</td>
+<td>Exposición (causa)</td>
+<td>Prospectivo, hacia el futuro</td>
+<td>Sigue a sujetos libres de enfermedad hasta el efecto <span class="cite">diapo 5, 14, 17-19</span></td>
+</tr>
+<tr>
+<td>Casos y controles</td>
+<td>Efecto (selección de sujetos a partir del efecto)</td>
+<td>Retrospectivo</td>
+<td>En observacionales analíticos, solo la cohorte parte de la causa <span class="cite">diapo 2, 10</span></td>
+</tr>
+<tr>
+<td>Transversal / prevalencia</td>
+<td>Medición simultánea</td>
+<td>Una sola medición</td>
+<td>Separa con enfermedad y sin enfermedad en un momento; en transversal la relación tiempo-orden no permite confirmar secuencia <span class="cite">diapo 8, 9</span></td>
+</tr>
+<tr>
+<td>Experimental</td>
+<td>Asignación controlada (aleatoria) del factor de exposición</td>
+<td>Experimental</td>
+<td>En cohorte no hay asignación: es observacional <span class="cite">diapo 2</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ventajas-y-limitaciones-de-los-transversales-contraste">Ventajas y limitaciones de los transversales (contraste)</h3>
+<p>Por contraste con la cohorte, los transversales son fáciles de ejecutar, relativamente poco costosos, estudian varias enfermedades y/o factores de riesgo a la vez, precisan poco tiempo y son útiles en planificación y administración sanitaria; sus limitaciones son que por sí mismos no sirven para la investigación causal, no son útiles en enfermedades raras ni de corta duración, y tienen posibilidad de sesgos de información y de selección <span class="cite">diapo 7</span>.</p>
+
+</section><section id="sec-07-5-factores-que-influyen-en-el-estudio-de-cohorte" class="card">
+<div class="section-kicker"><span class="n">07</span> diapos 15-27</div>
+<h2>5. Factores que influyen en el estudio de cohorte</h2>
+<p>Cuatro factores <span class="cite">diapo 15</span>:</p>
+<ol type="1">
+<li><strong>Selección</strong></li>
+<li><strong>Seguimiento</strong></li>
+<li><strong>Cambio en hábitos</strong></li>
+<li><strong>Vigilancia</strong></li>
+</ol>
+<p>El material no detalla cómo opera cada factor, más allá de la tabla de sesgos de la sección 8 (que reparte los problemas según la etapa: antes, durante y después) <span class="cite">diapo 15, 25, 27</span>.</p>
+
+</section><section id="sec-08-6-tabla-2x2-y-calculo-de-incidencias" class="card">
+<div class="section-kicker"><span class="n">08</span> diapos 21-23</div>
+<h2>6. Tabla 2x2 y cálculo de incidencias</h2>
+<p>La diapo 21 (leída visualmente) presenta la tabla 2x2 con letras y la fórmula del riesgo relativo:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 6. Tabla 2x2 y cálculo de incidencias" tabindex="0"><table>
+<thead>
+<tr>
+<th>Característica</th>
+<th>Enfermos (desarrolla)</th>
+<th>Sanos (no desarrolla)</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cohorte expuesta</td>
+<td>a</td>
+<td>b</td>
+<td>a + b</td>
+</tr>
+<tr>
+<td>Cohorte no expuesta</td>
+<td>c</td>
+<td>d</td>
+<td>c + d</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>a + c</td>
+<td>b + d</td>
+<td>a + b + c + d = n</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>RR = [a/(a+b)] / [c/(c+d)]</strong>, es decir, la incidencia (riesgo) en expuestos dividida por la incidencia en no expuestos <span class="cite">diapo 21</span>.</p>
+<p>La misma diapo muestra la escala de interpretación alrededor de 1: a la izquierda <strong>protección</strong> (RR menor que 1), a la derecha <strong>riesgo</strong> (RR mayor que 1) <span class="cite">diapo 21</span>.</p>
+<h3 id="ejemplo-tabaquismo-y-enfermedad-coronaria-diapo-23-verificada-contra-la-imagen">Ejemplo: tabaquismo y enfermedad coronaria (diapo 23, verificada contra la imagen)</h3>
+<div class="table-wrap" role="region" aria-label="Tabla: 6. Tabla 2x2 y cálculo de incidencias" tabindex="0"><table>
+<thead>
+<tr>
+<th>Característica</th>
+<th>Desarrolla enfermedad coronaria</th>
+<th>No desarrolla</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FUMAR +</td>
+<td>84</td>
+<td>2916</td>
+<td>3000</td>
+</tr>
+<tr>
+<td>NO FUMAR -</td>
+<td>87</td>
+<td>4913</td>
+<td>5000</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Incidencia en fumadores: 84/3000 = 28,0</li>
+<li>Incidencia en no fumadores: 87/5000 = 17,4</li>
+<li>Riesgo Relativo = 28,0/17,4 = <strong>1,61</strong></li>
+<li><strong>IC 95% = 1,1 a 5,6</strong></li>
+</ul>
+<p>Interpretación de la diapo: las personas que fuman tienen un RR de 1,6 de riesgo de desarrollar enfermedad coronaria, avalado por el intervalo de confianza 1,1 y 5,6 (el IC no incluye el 1, por lo que la asociación es estadísticamente significativa) <span class="cite">diapo 23</span>.</p>
+<p>El material no incluye en esta presentación los cálculos de riesgo atribuible ni de fracción atribuible: <strong>no está en el material</strong> (solo aparece el RR).</p>
+
+</section><section id="sec-09-7-interpretacion-del-riesgo-relativo" class="card">
+<div class="section-kicker"><span class="n">09</span> diapo 22</div>
+<h2>7. Interpretación del riesgo relativo</h2>
+<p>Los valores de riesgo relativo, <strong>si son mayores de 1, denotan asociación a un mayor riesgo de enfermedad</strong>; si al contrario <strong>es menor de 1, denota factor de protección</strong>; y si <strong>es igual a la unidad, no hay asociación entre la exposición y el efecto</strong>, por lo tanto no hay riesgo <span class="cite">diapo 22</span>.</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 7. Interpretación del riesgo relativo" tabindex="0"><table>
+<thead>
+<tr>
+<th>Valor del RR</th>
+<th>Interpretación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RR = 1</td>
+<td>No hay asociación</td>
+</tr>
+<tr>
+<td>RR &gt; 1</td>
+<td>Hay asociación al factor de riesgo</td>
+</tr>
+<tr>
+<td>RR &lt; 1</td>
+<td>Hay asociación al factor de protección</td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-10-8-sesgos-del-diseno-de-cohorte-segun-la-etapa" class="card">
+<div class="section-kicker"><span class="n">10</span> diapos 25-27</div>
+<h2>8. Sesgos del diseño de cohorte según la etapa</h2>
+<p>La diapo 25 enumera tres sesgos según el momento; la diapo 27 (tabla 3, leída visualmente) los detalla <span class="cite">diapo 25, 27</span>:</p>
+<div class="table-wrap" role="region" aria-label="Tabla: 8. Sesgos del diseño de cohorte según la etapa" tabindex="0"><table>
+<thead>
+<tr>
+<th>Etapa</th>
+<th>Sesgo</th>
+<th>Detalle <span class="cite">diapo 27</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Antes de comenzar el estudio</td>
+<td><strong>Sesgo de selección</strong>: durante la fase de reclutamiento, al seleccionar pacientes</td>
+<td>Utilizar criterios rigurosos para evitar resultados confusos; los pacientes deben proceder de la misma población general; se asignan pacientes para estudiar cohortes con criterios rigurosos <span class="cite">diapo 25, 27</span></td>
+</tr>
+<tr>
+<td>Durante la conducción del estudio</td>
+<td><strong>Sesgo del entrevistador o reclutador</strong></td>
+<td>Estandarizar la interacción del entrevistador con el paciente; ejemplo: encuestador ciego al estado de exposición <span class="cite">diapo 25, 27</span></td>
+</tr>
+<tr>
+<td>Durante la conducción (adicional)</td>
+<td>Sesgo en la cronología</td>
+<td>Los estudios prospectivos pueden eliminar el sesgo cronológico; evitar controles históricos (confusión por tendencias seculares) <span class="cite">diapo 27</span></td>
+</tr>
+<tr>
+<td>Durante la conducción (adicional)</td>
+<td>Sesgo de información</td>
+<td>Utilizar fuentes de datos objetivos siempre que sea posible; si son subjetivas, corroborar con la historia clínica <span class="cite">diapo 27</span></td>
+</tr>
+<tr>
+<td>Durante la conducción (adicional)</td>
+<td>Sesgo de seguimiento</td>
+<td>Diseñar cuidadosamente el plan para pacientes con pérdida de seguimiento antes del estudio; definir claramente la exposición; considerar estratificación de los grupos <span class="cite">diapo 27</span></td>
+</tr>
+<tr>
+<td>Después de la recolección de datos</td>
+<td><strong>Sesgo de confusión</strong></td>
+<td>Los factores de confusión conocidos pueden controlarse con el diseño del estudio (casos y controles o aleatorización) o durante el análisis de datos (regresión) <span class="cite">diapo 25, 27</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>La secuencia evaluable mínima (diapo 25): 1) antes de iniciar el estudio, sesgo de selección al seleccionar pacientes; 2) durante la conducción, sesgo del entrevistador o reclutador; 3) después de la recolección de datos, sesgo de confusión <span class="cite">diapo 25</span>.</p>
+
+</section><section id="sec-11-9-ejemplo-de-salud-ocupacional" class="card">
+<div class="section-kicker"><span class="n">11</span> diapo 20</div>
+<h2>9. Ejemplo de salud ocupacional</h2>
+<p>En salud ocupacional la cohorte se usa cuando la exposición la sufren todos los miembros de un grupo laboral, y también puede tratarse de un <strong>atributo psicosocial</strong> <span class="cite">diapo 20</span>:</p>
+<ul>
+<li><strong>Exposición a un riesgo del carbón</strong>: si son todos trabajadores del carbón y están sufriendo los riesgos, se sabe que produce <strong>silicosis</strong> <span class="cite">diapo 20</span>.</li>
+<li><strong>Trabajadores expuestos a riesgo de sordera</strong> (ruido) <span class="cite">diapo 20</span>.</li>
+<li><strong>Trabajadores de lino</strong>: riesgo de <strong>linosis</strong> <span class="cite">diapo 20</span>.</li>
+<li><strong>Radiación</strong> <span class="cite">diapo 20</span>.</li>
+</ul>
+<p>"Todos los progresos (salud ocupacional a través de diseño de cohortes)": el material presenta la salud ocupacional como campo de aplicación típico del diseño de cohortes <span class="cite">diapo 20</span>.</p>
+
+</section><section id="sec-12-10-ventajas-y-limitaciones-del-diseno-de-cohorte" class="card">
+<div class="section-kicker"><span class="n">12</span> diapos 3-27</div>
+<h2>10. Ventajas y limitaciones del diseño de cohorte</h2>
+<p>La diapo 24 es solo un separador con el título "Diseño de Cohorte, Ventajas y limitaciones" y <strong>no contiene la lista</strong>: el detalle no está en el material <span class="cite">diapo 24</span>. Los objetivos de la clase incluyen conocer las ventajas y desventajas de estos diseños <span class="cite">diapo 3</span>. Lo que se puede afirmar desde el material:</p>
+<ul>
+<li>El diseño es <strong>prospectivo y de seguimiento</strong>, lo que según la diapo 27 permite <strong>eliminar el sesgo cronológico</strong> (evitando controles históricos) <span class="cite">diapo 27</span>.</li>
+<li>El seguimiento prolongado implica riesgos que el material reconoce indirectamente: <strong>pérdida de seguimiento</strong> (sesgo de seguimiento, planearlo antes del estudio) y <strong>cambio en hábitos</strong> de los participantes <span class="cite">diapo 15, 27</span>.</li>
+<li>Costo y duración como desventajas: <strong>no está en el material</strong> de forma explícita para cohorte (solo aparecen como limitaciones del diseño transversal, en dirección inversa: los transversales son baratos y rápidos) <span class="cite">diapo 7</span>.</li>
+</ul>
+
+</section><section id="sec-13-11-comparacion-final-con-los-otros-disenos" class="card">
+<div class="section-kicker"><span class="n">13</span> diapos 2-19</div>
+<h2>11. Comparación final con los otros diseños</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 11. Comparación final con los otros diseños" tabindex="0"><table>
+<thead>
+<tr>
+<th>Característica</th>
+<th>Cohorte</th>
+<th>Casos y controles</th>
+<th>Transversal</th>
+<th>Experimental</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tipo</td>
+<td>Observacional, analítico</td>
+<td>Observacional, analítico</td>
+<td>Observacional</td>
+<td>Asignación controlada del factor de exposición</td>
+</tr>
+<tr>
+<td>Punto de partida</td>
+<td>Exposición (causa)</td>
+<td>Efecto (selección a partir del efecto)</td>
+<td>Medición simultánea de exposición y enfermedad</td>
+<td>Exposición asignada por el investigador</td>
+</tr>
+<tr>
+<td>Dirección temporal</td>
+<td>Prospectiva, hacia el futuro</td>
+<td>Retrospectiva</td>
+<td>Una sola medición (se separa con y sin enfermedad)</td>
+<td>Seguimiento tras la asignación</td>
+</tr>
+<tr>
+<td>Pregunta típica</td>
+<td>¿Qué pasará?</td>
+<td>Del efecto hacia la causa</td>
+<td>¿Cuántos hay? (prevalencia)</td>
+<td>¿Funciona la intervención?</td>
+</tr>
+<tr>
+<td>Libre de enfermedad al inicio</td>
+<td>Sí, requisito central</td>
+<td>No aplica</td>
+<td>No requiere</td>
+<td>Depende del ensayo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Fuentes por columna: cohorte <span class="cite">diapo 5, 14, 16-19</span>; casos y controles y retrospectivo <span class="cite">diapo 2, 10</span>; transversal <span class="cite">diapo 7, 9</span>; experimental <span class="cite">diapo 2</span>.</p>
+
+</section><section id="sec-14-12-conceptos-clave-y-siglas" class="card">
+<div class="section-kicker"><span class="n">14</span> diapos 5-27</div>
+<h2>12. Conceptos clave y siglas</h2>
+<div class="table-wrap" role="region" aria-label="Tabla: 12. Conceptos clave y siglas" tabindex="0"><table>
+<thead>
+<tr>
+<th>Término</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cohorte</td>
+<td>Seguimiento de una población o grupo humano con una característica común (atributo biológico) <span class="cite">diapo 12</span></td>
+</tr>
+<tr>
+<td>Diseño de cohorte</td>
+<td>Diseño observacional, analítico y prospectivo que parte de la exposición en busca del efecto o enfermedad <span class="cite">diapo 16-19</span></td>
+</tr>
+<tr>
+<td>Prospectivo (de seguimiento)</td>
+<td>Dirección temporal hacia el futuro; responde a "¿qué pasará?" <span class="cite">diapo 14, 17-19</span></td>
+</tr>
+<tr>
+<td>Exposición</td>
+<td>Presencia o ausencia del factor por el que se identifican los individuos al inicio <span class="cite">diapo 5, 16</span></td>
+</tr>
+<tr>
+<td>Incidencia en expuestos</td>
+<td>a/(a+b): proporción de expuestos que desarrolla la enfermedad <span class="cite">diapo 21</span></td>
+</tr>
+<tr>
+<td>Incidencia en no expuestos</td>
+<td>c/(c+d): proporción de no expuestos que desarrolla la enfermedad <span class="cite">diapo 21</span></td>
+</tr>
+<tr>
+<td>RR (Riesgo Relativo)</td>
+<td>Cociente entre incidencia en expuestos y en no expuestos; = 1 sin asociación, &gt; 1 factor de riesgo, &lt; 1 factor de protección <span class="cite">diapo 21-22</span></td>
+</tr>
+<tr>
+<td>IC 95%</td>
+<td>Intervalo de confianza del RR; el ejemplo tiene IC 95% 1,1 a 5,6, que no incluye el 1 <span class="cite">diapo 23</span></td>
+</tr>
+<tr>
+<td>Sesgo de selección</td>
+<td>Aparece antes de iniciar el estudio, en la fase de reclutamiento <span class="cite">diapo 25, 27</span></td>
+</tr>
+<tr>
+<td>Sesgo del entrevistador o reclutador</td>
+<td>Aparece durante la conducción; se controla estandarizando la interacción y con encuestador ciego a la exposición <span class="cite">diapo 25, 27</span></td>
+</tr>
+<tr>
+<td>Sesgo de confusión</td>
+<td>Aparece después de la recolección de datos; se controla con diseño o análisis (regresión) <span class="cite">diapo 25, 27</span></td>
+</tr>
+<tr>
+<td>Silicosis</td>
+<td>Enfermedad por exposición a riesgo del carbón (ejemplo de salud ocupacional) <span class="cite">diapo 20</span></td>
+</tr>
+<tr>
+<td>Linosis</td>
+<td>Riesgo de los trabajadores de lino <span class="cite">diapo 20</span></td>
+</tr>
+<tr>
+<td>EC (estudio de cohortes)</td>
+<td>Abreviatura usada en la tabla de sesgos de la diapo 27</td>
+</tr>
+</tbody>
+</table></div>
+
+</section><section id="sec-15-13-preguntas-probables" class="card">
+<div class="section-kicker"><span class="n">?</span> Autoevaluación</div>
+<h2>13. Preguntas probables</h2>
+<ol class="exam-list">
+<li><strong>¿Qué es un estudio de cohorte y desde dónde parte?</strong> Es un diseño epidemiológico observacional, analítico y prospectivo que parte de la causa o exposición en busca de conocer el efecto o la enfermedad; los individuos se identifican por presencia o ausencia de exposición, todos libres de la enfermedad de interés al inicio, y se siguen en el tiempo <span class="cite">diapo 16, 17-19</span>.</li>
+<li><strong>¿Cuál es el origen del término cohorte?</strong> Es un término castrense romano: la forma en que se organizaban las legiones romanas para ir al ataque, protegiendo a los que iban en el interior y avanzaban <span class="cite">diapo 11</span>.</li>
+<li><strong>¿Qué característica define al grupo que se sigue en una cohorte?</strong> Debe tener una característica común, que es un atributo biológico: misma edad, todos hombres, todos nacidos en 1913 <span class="cite">diapo 12</span>.</li>
+<li><strong>¿Qué dirección temporal tiene el diseño de cohorte y qué pregunta responde?</strong> Su dirección es hacia el futuro (prospectivo, de seguimiento) y responde a la pregunta "¿qué pasará?" <span class="cite">diapo 14, 17-19</span>.</li>
+<li><strong>Enumere los cuatro factores que influyen en un estudio de cohorte.</strong> Selección, seguimiento, cambio en hábitos y vigilancia <span class="cite">diapo 15</span>.</li>
+<li><strong>¿Qué diferencia a la cohorte del caso-control dentro de los estudios analíticos observacionales?</strong> La cohorte va de la causa hacia el efecto; el caso-control va del efecto hacia la causa (retrospectivo, selección a partir del efecto) <span class="cite">diapo 2, 10</span>.</li>
+<li><strong>¿En qué celda se divide la muestra al inicio de un estudio de cohorte y qué requisito hay con el efecto?</strong> Se divide en con exposición y sin exposición; no se incluyen sujetos con el efecto (enfermedad) al inicio del estudio <span class="cite">diapo 13</span>.</li>
+<li><strong>Escriba la fórmula del riesgo relativo en una cohorte.</strong> RR = [a/(a+b)] / [c/(c+d)], la incidencia en expuestos dividida por la incidencia en no expuestos <span class="cite">diapo 21</span>.</li>
+<li><strong>Con los datos del ejemplo (fumadores 84/3000, no fumadores 87/5000), calcule las incidencias y el RR.</strong> Incidencia en fumadores 84/3000 = 28,0; en no fumadores 87/5000 = 17,4; RR = 28,0/17,4 = 1,61, con IC 95% de 1,1 a 5,6 <span class="cite">diapo 23</span>.</li>
+<li><strong>¿Cómo se interpreta un RR de 1,61 para enfermedad coronaria en fumadores?</strong> Las personas que fuman tienen un riesgo 1,6 veces mayor de desarrollar enfermedad coronaria, avalado por un IC 95% (1,1 a 5,6) que no incluye el 1 <span class="cite">diapo 23</span>.</li>
+<li><strong>Interprete los tres rangos del RR.</strong> RR = 1: no hay asociación entre exposición y efecto; RR &gt; 1: hay asociación al factor de riesgo; RR &lt; 1: hay asociación al factor de protección <span class="cite">diapo 22</span>.</li>
+<li><strong>¿En qué momento del estudio aparece cada sesgo principal de la cohorte?</strong> Antes de iniciar el estudio: sesgo de selección (al seleccionar pacientes); durante la conducción: sesgo del entrevistador o reclutador; después de la recolección de datos: sesgo de confusión <span class="cite">diapo 25</span>.</li>
+<li><strong>¿Cómo se controla el sesgo del entrevistador o reclutador?</strong> Estandarizando la interacción del entrevistador con el paciente; un ejemplo es el encuestador ciego al estado de exposición <span class="cite">diapo 27</span>.</li>
+<li><strong>¿Cómo se controla el sesgo de confusión en un estudio de cohortes?</strong> Los factores de confusión conocidos se controlan con el diseño del estudio (casos y controles o aleatorización) o durante el análisis de datos (regresión) <span class="cite">diapo 27</span>.</li>
+<li><strong>¿Qué sesgos adicionales durante la conducción menciona el material y cómo se previenen?</strong> Sesgo en la cronología (los prospectivos lo eliminan, evitar controles históricos), sesgo de información (usar fuentes objetivas, corroborar subjetivas con historia clínica) y sesgo de seguimiento (planificar el manejo de pérdidas antes del estudio, definir bien la exposición, estratificar grupos) <span class="cite">diapo 27</span>.</li>
+<li><strong>Dé tres ejemplos de cohortes en salud ocupacional.</strong> Trabajadores del carbón expuestos a riesgo de silicosis; trabajadores expuestos a riesgo de sordera; trabajadores de lino con riesgo de linosis; también exposición a radiación <span class="cite">diapo 20</span>.</li>
+<li><strong>¿Para qué otro fin se realizan estudios de cohorte además de la etiología?</strong> También se realizan para identificar resultados terapéuticos diferentes <span class="cite">diapo 6</span>.</li>
+<li><strong>Ventajas y limitaciones del diseño de cohorte frente al transversal.</strong> El material solo lista ventajas y limitaciones de los transversales (fáciles, baratos, varios factores a la vez, pero no sirven por sí mismos para causalidad y no sirven en enfermedades raras o de corta duración); para la cohorte, la diapo 24 es separador y el detalle no está en el material; sí se afirma que el diseño prospectivo elimina el sesgo cronológico y que implica riesgos de pérdida de seguimiento y cambio en hábitos <span class="cite">diapo 7, 15, 24, 27</span>.</li>
+<li><strong>¿Por qué el estudio de cohorte es observacional según la analogía de la profesora?</strong> Porque "no le hace nada a las personas": solo observa en cada examen que le hace qué le va pasando, igual que el diseño de prevalencia, la cohorte y los casos y controles <span class="cite">diapo 11</span>.</li>
+<li><strong>¿Qué objetivos de la clase declaró la profesora?</strong> Definir diseño transversales y de cohorte, conocer las ventajas y desventajas de estos diseños y los sesgos del diseño de cohortes <span class="cite">diapo 3</span>.</li>
+</ol>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Epidemiología y Salud Pública · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en las clases del Certamen 2 y en las normas citadas. No se distribuyen los PDF ni los PPT originales.</p>
+  <p><a href="index.html">Índice del Certamen 2</a> &nbsp;·&nbsp; <a href="../index.html">Portada</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>
