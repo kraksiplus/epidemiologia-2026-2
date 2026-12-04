@@ -59,7 +59,7 @@ GROUPS = [
         "file": "02_Diagnostico.html",
         "title": "Diagnóstico de la Situación de Salud",
         "subtitle": "Componentes, etapas y caso Ñuble",
-        "alcance": "Diagnóstico de la Situación de Salud, 25 diapositivas. Doce preguntas generales.",
+        "alcance": "Diagnóstico de la Situación de Salud, 25 diapositivas. Trece preguntas generales.",
         "esqueleto": [
             "El DSS conoce la realidad de un territorio y caracteriza el nivel de salud, sus determinantes y tendencias.",
             "Sirve para conocer, comparar, priorizar y planificar; sustenta PRSP, planes comunales y RISS.",
@@ -76,7 +76,7 @@ GROUPS = [
         "file": "03_Vigilancia.html",
         "title": "Vigilancia Epidemiológica",
         "subtitle": "DS N°7/2019, EPIVIGILA y brotes",
-        "alcance": "Vigilancia Epidemiológica y Notificación Obligatoria, 65 diapositivas. Doce preguntas generales.",
+        "alcance": "Vigilancia Epidemiológica y Notificación Obligatoria, 65 diapositivas. Catorce preguntas generales.",
         "esqueleto": [
             "Vigilancia es información para la acción: sistemática, continua y oportuna.",
             "Ciclo: recolección, análisis, interpretación, difusión y acción, con retroalimentación.",
@@ -94,7 +94,7 @@ GROUPS = [
         "file": "04_Indicadores.html",
         "title": "Indicadores y Medidas de Frecuencia",
         "subtitle": "Demografía, tasas, incidencia y prevalencia",
-        "alcance": "Indicadores Demográficos y Medidas de Frecuencia, 109 diapositivas. Quince preguntas generales.",
+        "alcance": "Indicadores Demográficos y Medidas de Frecuencia, 109 diapositivas. Dieciséis preguntas generales.",
         "esqueleto": [
             "La demografía estudia tamaño, estructura, evolución y características de la población.",
             "Los números absolutos dimensionan, pero no permiten inferir riesgo; para comparar se usan razones, proporciones y tasas.",
@@ -112,7 +112,7 @@ GROUPS = [
         "file": "05_Disenos.html",
         "title": "Diseños Descriptivos y Experimentales",
         "subtitle": "Serie de casos, transversal, ENS y ensayo clínico",
-        "alcance": "Diseños Descriptivos, Transversales y Experimentales, 30 diapositivas. Doce preguntas generales.",
+        "alcance": "Diseños Descriptivos, Transversales y Experimentales, 30 diapositivas. Catorce preguntas generales.",
         "esqueleto": [
             "Tres familias: descriptivos, analíticos observacionales y experimentales.",
             "Se clasifican con dos preguntas: el investigador asigna la exposición y existe grupo de comparación.",
@@ -130,7 +130,7 @@ GROUPS = [
         "file": "06_Casos_Controles.html",
         "title": "Casos y Controles",
         "subtitle": "OR, tabla 2x2 y sesgo de recuerdo",
-        "alcance": "Diseño de Casos y Controles, 44 diapositivas. Diez preguntas generales.",
+        "alcance": "Diseño de Casos y Controles, 44 diapositivas. Doce preguntas generales.",
         "esqueleto": [
             "Es un diseño observacional y retrospectivo: parte de la enfermedad y busca la exposición.",
             "Compara casos enfermos con controles sanos, idealmente del mismo origen y con criterios explícitos.",
@@ -148,7 +148,7 @@ GROUPS = [
         "file": "07_Cohortes.html",
         "title": "Cohortes",
         "subtitle": "RR, seguimiento y salud ocupacional",
-        "alcance": "Diseño de Cohortes, 27 diapositivas. Ocho preguntas generales.",
+        "alcance": "Diseño de Cohortes, 27 diapositivas. Diez preguntas generales.",
         "esqueleto": [
             "La cohorte es un grupo con una característica común que se sigue en el tiempo.",
             "Es un diseño observacional, analítico y habitualmente prospectivo: parte de la exposición y busca el efecto.",

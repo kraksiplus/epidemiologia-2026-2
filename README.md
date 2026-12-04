@@ -18,7 +18,7 @@ Cada guía es un HTML autocontenido: funciona sin internet, guarda el tema claro
 - 353 diapositivas de las siete clases del Certamen 2.
 - Cada afirmación lleva `[diapo N]`, con el número de página del archivo original.
 - Las diapositivas sin texto extraíble se resolvieron por lectura visual y quedan citadas.
-- Cuestionario de 90 preguntas en formato QuestApp: [`c2/cuestionario.json`](c2/cuestionario.json).
+- Cuestionario de 100 preguntas en formato QuestApp: [`c2/cuestionario.json`](c2/cuestionario.json), con alternativas, suficiencia y verdadero/falso.
 
 ## Fuentes
 

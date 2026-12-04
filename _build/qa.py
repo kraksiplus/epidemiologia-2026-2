@@ -67,24 +67,35 @@ for p in MANIFEST:
 if QUIZ.exists():
     data = json.loads(QUIZ.read_text(encoding="utf-8"))
     qs = data["preguntas"]
-    if len(qs) != 90:
+    if len(qs) != 100:
         errors.append(f"cuestionario: {len(qs)} preguntas")
     ids = [q["id"] for q in qs]
-    if ids != [f"c2-{i:02d}" for i in range(1, 91)]:
+    if ids != [f"c2-{i:02d}" for i in range(1, 101)]:
         errors.append("cuestionario: ids no correlativos")
     for q in qs:
-        if len(q["alternativas"]) != 5:
-            errors.append(f"{q['id']}: {len(q['alternativas'])} alternativas")
-        if not 0 <= q["respuesta"] <= 4:
-            errors.append(f"{q['id']}: respuesta fuera de rango")
-        if q["tipo"] not in {"directa", "suficiencia", "todas-ninguna"}:
+        if q["tipo"] == "verdadero-falso":
+            if len(q["alternativas"]) != 2:
+                errors.append(f"{q['id']}: {len(q['alternativas'])} alternativas V/F")
+            if q["respuesta"] not in (0, 1):
+                errors.append(f"{q['id']}: respuesta V/F fuera de rango")
+        else:
+            if len(q["alternativas"]) != 5:
+                errors.append(f"{q['id']}: {len(q['alternativas'])} alternativas")
+            if not 0 <= q["respuesta"] <= 4:
+                errors.append(f"{q['id']}: respuesta fuera de rango")
+        if q["tipo"] not in {"directa", "suficiencia", "todas-ninguna", "verdadero-falso"}:
             errors.append(f"{q['id']}: tipo {q['tipo']}")
     from collections import Counter
-    letters = Counter(chr(65 + q["respuesta"]) for q in qs)
+    alt_qs = [q for q in qs if q["tipo"] != "verdadero-falso"]
+    vf_qs = [q for q in qs if q["tipo"] == "verdadero-falso"]
+    letters = Counter(chr(65 + q["respuesta"]) for q in alt_qs)
+    vf_letters = Counter(chr(65 + q["respuesta"]) for q in vf_qs)
     print(f"cuestionario: {len(qs)} preguntas, {len(set(q['tipo'] for q in qs))} tipos, "
-          f"respuestas {dict(sorted(letters.items()))}")
+          f"alternativas {dict(sorted(letters.items()))}, V/F {dict(sorted(vf_letters.items()))}")
     if max(letters.values()) - min(letters.values()) > 3:
         errors.append("cuestionario: respuestas desbalanceadas")
+    if max(vf_letters.values()) - min(vf_letters.values()) > 2:
+        errors.append("cuestionario: V/F desbalanceadas")
 else:
     warnings.append("cuestionario.json no encontrado")
 
